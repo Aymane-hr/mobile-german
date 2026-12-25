@@ -1,0 +1,59 @@
+{
+  "level": "A1",
+  "title": "Trennbare Verben im Präsens",
+  "description": "Übe aufstehen, einkaufen, anrufen und weitere Alltagsverben.",
+  "rule": "Bei trennbaren Verben steht das konjugierte Verb auf Position 2 und die Vorsilbe am Satzende.",
+  "tip": "Die Vorsilbe wandert im Hauptsatz ans Ende.",
+  "questions": [
+    {
+      "sentence": "Ich ___ um sechs Uhr ___.",
+      "options": [
+        "stehe … auf",
+        "aufstehe … –",
+        "steht … auf"
+      ],
+      "answer": "stehe … auf",
+      "explanation": "„Aufstehen“ wird im Hauptsatz getrennt."
+    },
+    {
+      "sentence": "Sie ___ ihre Mutter ___.",
+      "options": [
+        "ruft … an",
+        "anruft … –",
+        "rufen … an"
+      ],
+      "answer": "ruft … an",
+      "explanation": "Bei „sie“ heißt es „ruft … an“."
+    },
+    {
+      "sentence": "Wir ___ am Samstag ___.",
+      "options": [
+        "kaufen … ein",
+        "einkaufen … –",
+        "kauft … ein"
+      ],
+      "answer": "kaufen … ein",
+      "explanation": "„Einkaufen“ wird in „kaufen“ und „ein“ getrennt."
+    },
+    {
+      "sentence": "Der Film ___ um 20 Uhr ___.",
+      "options": [
+        "fängt … an",
+        "anfängt … –",
+        "fangen … an"
+      ],
+      "answer": "fängt … an",
+      "explanation": "„Anfangen“ wird getrennt: „fängt … an“."
+    },
+    {
+      "sentence": "Wann ___ du ___?",
+      "options": [
+        "kommst … zurück",
+        "zurückkommst … –",
+        "kommt … zurück"
+      ],
+      "answer": "kommst … zurück",
+      "explanation": "Bei „du“ lautet die Form „kommst“."
+    }
+  ]
+}
