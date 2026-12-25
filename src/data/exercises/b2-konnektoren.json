@@ -1,0 +1,59 @@
+{
+  "level": "B2",
+  "title": "B2-Konnektoren: während, hingegen und sofern",
+  "description": "Verbinde komplexe Aussagen präzise und logisch.",
+  "rule": "„Während“ und „sofern“ leiten Nebensätze ein. „Hingegen“ verbindet Hauptaussagen und drückt einen Gegensatz aus.",
+  "tip": "Achte auf die Verbposition: Nebensatz = Verb am Ende.",
+  "questions": [
+    {
+      "sentence": "___ viele Busse nutzen, fahren andere lieber Auto.",
+      "options": [
+        "Während",
+        "Hingegen",
+        "Sofern"
+      ],
+      "answer": "Während",
+      "explanation": "„Während“ leitet hier einen Nebensatz ein."
+    },
+    {
+      "sentence": "Die erste Lösung ist günstig. Die zweite ist ___ teurer.",
+      "options": [
+        "hingegen",
+        "während",
+        "sofern"
+      ],
+      "answer": "hingegen",
+      "explanation": "„Hingegen“ stellt zwei Hauptaussagen gegenüber."
+    },
+    {
+      "sentence": "___ du alle Unterlagen einreichst, wird der Antrag geprüft.",
+      "options": [
+        "Sofern",
+        "Hingegen",
+        "Währenddessen"
+      ],
+      "answer": "Sofern",
+      "explanation": "„Sofern“ bedeutet „falls“ und leitet einen Nebensatz ein."
+    },
+    {
+      "sentence": "Während die Nachfrage steigt, ___ das Angebot knapp.",
+      "options": [
+        "bleibt",
+        "das Angebot bleibt",
+        "bleiben"
+      ],
+      "answer": "bleibt",
+      "explanation": "Nach dem vorangestellten Nebensatz steht das Verb im Hauptsatz auf Position 2."
+    },
+    {
+      "sentence": "Wir starten, sofern alle bereit ___.",
+      "options": [
+        "sind",
+        "sein",
+        "werden"
+      ],
+      "answer": "sind",
+      "explanation": "Im sofern-Nebensatz steht das Verb am Ende."
+    }
+  ]
+}
