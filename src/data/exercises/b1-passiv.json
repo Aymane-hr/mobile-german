@@ -1,0 +1,69 @@
+{
+  "level": "B1",
+  "title": "Vorgangspassiv im Präsens und Präteritum",
+  "description": "Übe das Vorgangspassiv mit werden und dem Partizip II in Gegenwart und Vergangenheit.",
+  "rule": "Das Vorgangspassiv bildet man mit einer Form von „werden“ und dem Partizip II. Im Präsens heißt es zum Beispiel „wird repariert“, im Präteritum „wurde repariert“.",
+  "tip": "Achte auf die Zeitform und darauf, ob das Subjekt Singular oder Plural ist. Das Partizip II steht am Satzende.",
+  "questions": [
+    {
+      "sentence": "Die Straße ___ wegen der Bauarbeiten gesperrt.",
+      "options": ["wird", "werden", "wurde"],
+      "answer": "wird",
+      "explanation": "Die Aussage steht im Präsens. „Die Straße“ ist Singular, deshalb lautet die Passivform „wird gesperrt“."
+    },
+    {
+      "sentence": "Die Pakete ___ heute noch ausgeliefert.",
+      "options": ["werden", "wird", "wurden"],
+      "answer": "werden",
+      "explanation": "Die Aussage steht im Präsens und „die Pakete“ ist Plural. Daher heißt es „werden ausgeliefert“."
+    },
+    {
+      "sentence": "Das neue Museum ___ im Jahr 2010 eröffnet.",
+      "options": ["wurde", "wird", "wurden"],
+      "answer": "wurde",
+      "explanation": "Das Eröffnen fand 2010 statt, also in der Vergangenheit. Zu „das Museum“ gehört im Präteritum „wurde“."
+    },
+    {
+      "sentence": "Die Fenster ___ letzte Woche ausgetauscht.",
+      "options": ["wurden", "wurde", "werden"],
+      "answer": "wurden",
+      "explanation": "„Letzte Woche“ zeigt die Vergangenheit an. Das Subjekt „die Fenster“ ist Plural, daher steht „wurden“."
+    },
+    {
+      "sentence": "Der Antrag ___ gerade von der Mitarbeiterin geprüft.",
+      "options": ["wird", "werden", "wurde"],
+      "answer": "wird",
+      "explanation": "„Gerade“ bezeichnet hier eine Handlung im Präsens. „Der Antrag“ ist Singular: „wird geprüft“."
+    },
+    {
+      "sentence": "Die Gäste ___ gestern am Eingang begrüßt.",
+      "options": ["wurden", "wurde", "werden"],
+      "answer": "wurden",
+      "explanation": "Die Begrüßung fand gestern statt. „Die Gäste“ ist Plural, deshalb heißt es im Präteritum „wurden begrüßt“."
+    },
+    {
+      "sentence": "Im Labor ___ neue Medikamente entwickelt.",
+      "options": ["werden", "wird", "wurden"],
+      "answer": "werden",
+      "explanation": "Die Aussage beschreibt einen Vorgang in der Gegenwart. „Neue Medikamente“ ist Plural, daher steht „werden“."
+    },
+    {
+      "sentence": "Das alte Rathaus ___ vor zwei Jahren renoviert.",
+      "options": ["wurde", "wird", "wurden"],
+      "answer": "wurde",
+      "explanation": "„Vor zwei Jahren“ zeigt die Vergangenheit an. Zu dem singularischen Subjekt „das alte Rathaus“ passt „wurde“."
+    },
+    {
+      "sentence": "Die Ergebnisse ___ morgen bekannt gegeben.",
+      "options": ["werden", "wird", "wurden"],
+      "answer": "werden",
+      "explanation": "Der Satz kündigt einen Vorgang in der Gegenwart beziehungsweise Zukunft an. Das Subjekt „die Ergebnisse“ ist Plural: „werden“."
+    },
+    {
+      "sentence": "Der Fehler ___ gestern vom Techniker behoben.",
+      "options": ["wurde", "wird", "wurden"],
+      "answer": "wurde",
+      "explanation": "Der Techniker behob den Fehler gestern. Im Präteritum steht bei „der Fehler“ die Form „wurde“."
+    }
+  ]
+}

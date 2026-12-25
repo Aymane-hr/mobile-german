@@ -1,0 +1,99 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import type { Exercise } from "../types/exercise";
+
+const exerciseModules = import.meta.glob<Exercise>("../data/exercises/*.json", {
+  eager: true,
+  import: "default",
+});
+
+const exercises = Object.entries(exerciseModules)
+  .map(([path, exercise]) => ({
+    ...exercise,
+    slug: path.split("/").pop()?.replace(/\.json$/, "") ?? "",
+  }))
+  .sort((a, b) => a.level.localeCompare(b.level) || a.title.localeCompare(b.title, "de"));
+---
+
+<BaseLayout
+  title="Kostenlose Deutschübungen für A1, A2 & B1 | deutsch klar"
+  description="Lerne deutsche Grammatik mit kostenlosen interaktiven Übungen für A1, A2 und B1. Sofortiges Feedback, einfache Erklärungen und Lernen im eigenen Tempo."
+>
+  <main>
+    <section class="hero">
+      <div class="shell hero-grid">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-dot"></span>Deutsch lernen, einfach gemacht</p>
+          <h1>Deutsch üben.<br /><span>Sicherer werden.</span></h1>
+          <p class="hero-copy">
+            Grammatik muss nicht kompliziert sein. Übe in deinem Tempo, bekomme sofort Feedback und mach jeden Tag
+            einen kleinen Schritt nach vorn.
+          </p>
+          <a class="button-primary" href="#uebungen">Übungen entdecken <span aria-hidden="true">→</span></a>
+          <p class="hero-note">Kostenlos · Ohne Anmeldung · Direkt loslegen</p>
+        </div>
+        <div class="hero-card" aria-label="Vorschau einer Deutschübung">
+          <div class="hero-card-top"><span>Mini-Übung</span><span class="mini-level">A1</span></div>
+          <h2>Welcher Artikel passt?</h2>
+          <div class="hero-card-question"><span>___</span><strong>Blume</strong><span>duftet gut.</span></div>
+          <div class="hero-card-answer">Der</div>
+          <div class="hero-card-answer correct"><strong>Die</strong><span class="check-mark" aria-label="Richtig">✓</span></div>
+          <div class="hero-card-answer">Das</div>
+          <div class="card-footer"><span>Sofortiges Feedback</span><span>1 von 5</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="uebungen">
+      <div class="shell">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Finde deine nächste Übung</p>
+            <h2>Deutsch üben nach Niveau</h2>
+          </div>
+          <p>Kurze, praktische Übungen helfen dir, Grammatik Schritt für Schritt im Alltag anzuwenden.</p>
+        </div>
+        <div class="exercise-grid">
+          {exercises.map((exercise) => (
+            <a class="exercise-card" href={`/uebungen/${exercise.slug}/`}>
+              <div class="exercise-card-top">
+                <span class="level-badge">{exercise.level}</span>
+                <span class="duration">{exercise.questions.length} Fragen · ca. 3 Min.</span>
+              </div>
+              <h3>{exercise.title}</h3>
+              <p>{exercise.description}</p>
+              <span class="card-link">Übung starten <span aria-hidden="true">→</span></span>
+            </a>
+          ))}
+          {exercises.length === 0 && (
+            <p>Noch keine Übungen vorhanden. Schau bald wieder vorbei!</p>
+          )}
+        </div>
+      </div>
+    </section>
+
+    <section class="section how-section" id="so-funktionierts">
+      <div class="shell">
+        <p class="eyebrow">Lernen ohne Umwege</p>
+        <h2 class="content-heading">So einfach funktioniert’s</h2>
+        <div class="steps">
+          <article class="step">
+            <span class="step-number">1</span>
+            <h3>Passende Übung wählen</h3>
+            <p>Wähle ein Thema und starte mit einer kurzen Übung auf deinem Sprachniveau.</p>
+          </article>
+          <article class="step">
+            <span class="step-number">2</span>
+            <h3>Antwort auswählen</h3>
+            <p>Lies den Satz in Ruhe und entscheide dich für die passende Antwort.</p>
+          </article>
+          <article class="step">
+            <span class="step-number">3</span>
+            <h3>Sofort dazulernen</h3>
+            <p>Du siehst direkt, ob deine Antwort stimmt und warum die Grammatik so funktioniert.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+</BaseLayout>

@@ -1,0 +1,69 @@
+{
+  "level": "A2",
+  "title": "Dativ: Artikel und Präpositionen",
+  "description": "Übe Dativartikel und häufige Dativpräpositionen wie mit, nach, aus, zu, bei und von.",
+  "rule": "Die Präpositionen „mit“, „nach“, „aus“, „zu“, „bei“ und „von“ stehen mit dem Dativ. Der bestimmte Artikel lautet im Dativ zum Beispiel dem (maskulin/neutrum), der (feminin) und den (Plural).",
+  "tip": "Lerne diese Präpositionen zusammen mit dem Dativ. Achte außerdem auf -n am Nomen im Dativ Plural, wenn die Pluralform nicht bereits auf -n oder -s endet.",
+  "questions": [
+    {
+      "sentence": "Ich fahre mit ___ Bus zur Arbeit.",
+      "options": ["dem", "den", "der"],
+      "answer": "dem",
+      "explanation": "„Mit“ verlangt den Dativ. „Bus“ ist maskulin, deshalb heißt es „mit dem Bus“."
+    },
+    {
+      "sentence": "Nach ___ Unterricht gehen wir in die Mensa.",
+      "options": ["dem", "den", "der"],
+      "answer": "dem",
+      "explanation": "„Nach“ steht hier in der Bedeutung „im Anschluss an“ mit dem Dativ. „Unterricht“ ist maskulin: „nach dem Unterricht“."
+    },
+    {
+      "sentence": "Sie kommt aus ___ Schweiz.",
+      "options": ["der", "dem", "den"],
+      "answer": "der",
+      "explanation": "„Aus“ verlangt den Dativ. Der Ländername „Schweiz“ ist feminin: „aus der Schweiz“."
+    },
+    {
+      "sentence": "Wir gehen zu ___ Arzt in der Innenstadt.",
+      "options": ["dem", "den", "der"],
+      "answer": "dem",
+      "explanation": "„Zu“ verlangt den Dativ. „Arzt“ ist maskulin, also „zu dem Arzt“; oft sagt man verkürzt „zum Arzt“."
+    },
+    {
+      "sentence": "Am Wochenende übernachten die Kinder bei ___ Großeltern.",
+      "options": ["den", "dem", "der"],
+      "answer": "den",
+      "explanation": "„Bei“ steht mit dem Dativ. „Großeltern“ ist Plural, daher heißt es „bei den Großeltern“."
+    },
+    {
+      "sentence": "Das Paket ist von ___ Lehrer.",
+      "options": ["dem", "den", "der"],
+      "answer": "dem",
+      "explanation": "„Von“ verlangt den Dativ. „Lehrer“ ist maskulin: „von dem Lehrer“."
+    },
+    {
+      "sentence": "Ich spreche mit ___ Kollegin über das Projekt.",
+      "options": ["der", "die", "dem"],
+      "answer": "der",
+      "explanation": "„Mit“ verlangt den Dativ. Der Dativartikel des femininen Nomens „Kollegin“ ist „der“."
+    },
+    {
+      "sentence": "Nach ___ Arbeit kauft Jana noch Brot.",
+      "options": ["der", "die", "dem"],
+      "answer": "der",
+      "explanation": "„Nach“ steht in der Bedeutung „im Anschluss an“ mit dem Dativ. „Arbeit“ ist feminin: „nach der Arbeit“."
+    },
+    {
+      "sentence": "Er fährt mit ___ Freunden an den See.",
+      "options": ["den", "die", "dem"],
+      "answer": "den",
+      "explanation": "„Mit“ verlangt den Dativ. Bei „Freunde“ im Dativ Plural heißt es „den Freunden“; das Nomen erhält ein -n."
+    },
+    {
+      "sentence": "Die Ärztin kommt gerade aus ___ Krankenhaus.",
+      "options": ["dem", "der", "den"],
+      "answer": "dem",
+      "explanation": "„Aus“ verlangt den Dativ. „Krankenhaus“ ist neutral, deshalb heißt es „aus dem Krankenhaus“."
+    }
+  ]
+}

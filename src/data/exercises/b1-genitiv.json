@@ -1,0 +1,69 @@
+{
+  "level": "B1",
+  "title": "Genitiv und Präpositionen",
+  "description": "Übe Genitivartikel und häufige Präpositionen wie wegen, trotz, während und statt.",
+  "rule": "Der Genitiv zeigt oft Zugehörigkeit an und steht in der Standardsprache nach Präpositionen wie „wegen“, „trotz“, „während“ und „statt“. Maskuline und neutrale Nomen erhalten im Genitiv Singular häufig die Endung -(e)s.",
+  "tip": "Bestimme Genus und Numerus des Nomens. Achte bei maskulinen und neutralen Nomen im Singular neben dem Artikel auch auf eine mögliche Genitivendung am Nomen.",
+  "questions": [
+    {
+      "sentence": "Wegen ___ starken Regens blieb das Spiel aus.",
+      "options": ["des", "dem", "den"],
+      "answer": "des",
+      "explanation": "In der Standardsprache steht „wegen“ mit dem Genitiv. „Regen“ ist maskulin, daher lautet der Artikel „des“."
+    },
+    {
+      "sentence": "Trotz ___ Verspätung erreichte der Zug sein Ziel.",
+      "options": ["der", "die", "den"],
+      "answer": "der",
+      "explanation": "„Trotz“ steht hier mit dem Genitiv. „Verspätung“ ist feminin, daher heißt es „trotz der Verspätung“."
+    },
+    {
+      "sentence": "Während ___ Urlaubs blieb die Wohnung leer.",
+      "options": ["des", "dem", "den"],
+      "answer": "des",
+      "explanation": "„Während“ verlangt in der Standardsprache den Genitiv. „Urlaub“ ist maskulin: „während des Urlaubs“."
+    },
+    {
+      "sentence": "Statt ___ Taxis nahmen wir den Bus.",
+      "options": ["eines", "einem", "einen"],
+      "answer": "eines",
+      "explanation": "„Statt“ steht hier mit dem Genitiv. Der Genitiv Singular des maskulinen Nomens „Taxi“ lautet „eines Taxis“."
+    },
+    {
+      "sentence": "Wegen ___ Baustelle kam es zu langen Staus.",
+      "options": ["der", "die", "des"],
+      "answer": "der",
+      "explanation": "„Wegen“ steht hier mit dem Genitiv. „Baustelle“ ist feminin, daher verwendet man „der“."
+    },
+    {
+      "sentence": "Trotz ___ schlechten Wetters fand das Konzert statt.",
+      "options": ["des", "dem", "den"],
+      "answer": "des",
+      "explanation": "„Trotz“ steht in diesem Satz mit dem Genitiv. „Wetter“ ist Neutrum; der Artikel lautet „des“."
+    },
+    {
+      "sentence": "Während ___ Besprechung blieben alle Handys ausgeschaltet.",
+      "options": ["der", "die", "dem"],
+      "answer": "der",
+      "explanation": "„Während“ wird hier mit dem Genitiv verwendet. Das feminine Nomen „Besprechung“ steht mit „der“."
+    },
+    {
+      "sentence": "Statt ___ Zuges nahm Lea den früheren Bus.",
+      "options": ["des", "dem", "den"],
+      "answer": "des",
+      "explanation": "„Statt“ steht in der Standardsprache mit dem Genitiv. „Zug“ ist maskulin; im Genitiv heißt es „des Zuges“."
+    },
+    {
+      "sentence": "Wegen ___ Unfalls war die Straße gesperrt.",
+      "options": ["des", "dem", "den"],
+      "answer": "des",
+      "explanation": "„Wegen“ verlangt in der Standardsprache den Genitiv. „Unfall“ ist maskulin, also „wegen des Unfalls“."
+    },
+    {
+      "sentence": "Trotz ___ Hinweise machte er denselben Fehler noch einmal.",
+      "options": ["der", "den", "die"],
+      "answer": "der",
+      "explanation": "„Trotz“ steht hier mit dem Genitiv. Der Genitiv Plural des Nomens „Hinweise“ hat den Artikel „der“."
+    }
+  ]
+}

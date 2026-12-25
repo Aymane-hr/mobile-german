@@ -1,0 +1,39 @@
+{
+  "level": "A2",
+  "title": "Perfekt: haben oder sein?",
+  "description": "Finde das richtige Hilfsverb im Perfekt und erzähle sicher von vergangenen Erlebnissen.",
+  "rule": "Das Perfekt besteht aus einem Hilfsverb (haben oder sein) und dem Partizip II. Die meisten Verben bilden das Perfekt mit haben. Verben der Bewegung und Veränderung verwenden oft sein.",
+  "tip": "Frage dich: Gibt es eine Bewegung von A nach B oder eine Veränderung? Dann brauchst du oft sein.",
+  "questions": [
+    {
+      "sentence": "Ich ___ gestern einen Kuchen gebacken.",
+      "options": ["habe", "bin"],
+      "answer": "habe",
+      "explanation": "Backen beschreibt keine Ortsveränderung. Das Perfekt wird mit haben gebildet: Ich habe gebacken."
+    },
+    {
+      "sentence": "Wir ___ am Wochenende nach Hamburg gefahren.",
+      "options": ["haben", "sind"],
+      "answer": "sind",
+      "explanation": "Fahren beschreibt eine Bewegung von einem Ort zu einem anderen. Deshalb steht sein: Wir sind gefahren."
+    },
+    {
+      "sentence": "Maria ___ ihre Freundin angerufen.",
+      "options": ["hat", "ist"],
+      "answer": "hat",
+      "explanation": "Anrufen ist keine Bewegung oder Veränderung. Das Verb bildet das Perfekt mit haben: Maria hat angerufen."
+    },
+    {
+      "sentence": "Der Zug ___ pünktlich angekommen.",
+      "options": ["hat", "ist"],
+      "answer": "ist",
+      "explanation": "Ankommen beschreibt eine Bewegung mit einem erreichten Ziel. Deshalb verwendet man sein: Der Zug ist angekommen."
+    },
+    {
+      "sentence": "Du ___ gestern lange geschlafen.",
+      "options": ["hast", "bist"],
+      "answer": "hast",
+      "explanation": "Schlafen beschreibt hier keine Ortsveränderung. Das Perfekt lautet: Du hast geschlafen."
+    }
+  ]
+}

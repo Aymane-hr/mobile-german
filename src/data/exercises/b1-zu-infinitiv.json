@@ -1,0 +1,69 @@
+{
+  "level": "B1",
+  "title": "Infinitiv mit zu und Infinitivgruppen",
+  "description": "Übe Infinitivgruppen mit zu, um ... zu, ohne ... zu und statt ... zu sowie Sätze ohne zu.",
+  "rule": "Viele Infinitive stehen mit „zu“; in Infinitivgruppen steht „zu“ vor dem Infinitiv. Zweckangaben können mit „um ... zu“, fehlende Handlungen mit „ohne ... zu“ und Alternativen mit „statt ... zu“ gebildet werden. Nach Modalverben und einigen Verben wie „lassen“ steht der Infinitiv ohne „zu“.",
+  "tip": "Prüfe, ob ein Modalverb oder „lassen“ den Infinitiv begleitet. Bei einer Zweckangabe stehen „um“ und „zu“ um die Wortgruppe; bei „ohne“ und „statt“ steht „zu“ direkt vor dem Infinitiv.",
+  "questions": [
+    {
+      "sentence": "Ich hoffe, ___ .",
+      "options": ["die Prüfung zu bestehen", "die Prüfung bestehen", "zu die Prüfung bestehen"],
+      "answer": "die Prüfung zu bestehen",
+      "explanation": "Auf „hoffen“ kann eine Infinitivgruppe mit „zu“ folgen. Bei einem einfachen Verb steht „zu“ direkt davor."
+    },
+    {
+      "sentence": "Sie lernt jeden Abend, um ___ .",
+      "options": ["die Prüfung zu bestehen", "die Prüfung bestehen", "zu die Prüfung bestehen"],
+      "answer": "die Prüfung zu bestehen",
+      "explanation": "„Um ... zu“ bezeichnet hier den Zweck. „Zu“ steht vor dem Infinitiv „bestehen“."
+    },
+    {
+      "sentence": "Er verließ das Haus, ohne ___ .",
+      "options": ["sich zu verabschieden", "sich verabschieden", "zu sich verabschieden"],
+      "answer": "sich zu verabschieden",
+      "explanation": "„Ohne ... zu“ beschreibt eine Handlung, die nicht stattfindet. Das „zu“ steht vor dem Infinitiv „verabschieden“."
+    },
+    {
+      "sentence": "Statt ___, nahm sie ein Taxi.",
+      "options": ["auf den Bus zu warten", "auf den Bus warten", "zu auf den Bus warten"],
+      "answer": "auf den Bus zu warten",
+      "explanation": "„Statt ... zu“ leitet hier eine alternative Handlung ein. „Zu“ steht vor dem Infinitiv „warten“."
+    },
+    {
+      "sentence": "Wir müssen morgen früh ___ .",
+      "options": ["aufstehen", "aufzustehen", "zu aufstehen"],
+      "answer": "aufstehen",
+      "explanation": "Nach dem Modalverb „müssen“ steht der Infinitiv ohne „zu“ am Satzende."
+    },
+    {
+      "sentence": "Der Techniker lässt den Computer ___ .",
+      "options": ["reparieren", "zu reparieren", "repariert"],
+      "answer": "reparieren",
+      "explanation": "Nach „lassen“ steht in dieser Konstruktion der Infinitiv ohne „zu“: „lässt ... reparieren“."
+    },
+    {
+      "sentence": "Mara hat vergessen, ___ .",
+      "options": ["die Tür abzuschließen", "die Tür abschließen", "die Tür zu abschließen"],
+      "answer": "die Tür abzuschließen",
+      "explanation": "Auf „vergessen“ kann eine Infinitivgruppe mit „zu“ folgen. Bei trennbaren Verben steht „zu“ zwischen Vorsilbe und Verbstamm."
+    },
+    {
+      "sentence": "Paul ging in die Küche, um ___ .",
+      "options": ["einen Kaffee zu machen", "einen Kaffee machen", "zu einen Kaffee machen"],
+      "answer": "einen Kaffee zu machen",
+      "explanation": "„Um ... zu“ nennt den Zweck des Gangs. „Zu“ steht vor dem Infinitiv „machen“."
+    },
+    {
+      "sentence": "Die Kinder spielen draußen, ohne ___ .",
+      "options": ["laut zu sein", "laut sein", "zu laut sein"],
+      "answer": "laut zu sein",
+      "explanation": "„Ohne ... zu“ bildet eine Infinitivgruppe. „Zu“ steht vor „sein“; das Adjektiv „laut“ steht davor."
+    },
+    {
+      "sentence": "Ich versuche, den Text ___ .",
+      "options": ["zu verstehen", "verstehen", "zu verstanden"],
+      "answer": "zu verstehen",
+      "explanation": "Auf „versuchen“ folgt hier eine Infinitivgruppe mit „zu“: „zu verstehen“."
+    }
+  ]
+}

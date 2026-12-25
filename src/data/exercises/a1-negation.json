@@ -1,0 +1,57 @@
+{
+  "level": "A1",
+  "title": "Negation: nicht oder kein?",
+  "description": "Lerne den Unterschied zwischen nicht und kein in einfachen A1-Übungssätzen mit sofortigem Feedback.",
+  "rule": "„Kein“ verneint Nomen ohne Artikel oder mit unbestimmtem Artikel (ein/eine) und wird wie ein unbestimmter Artikel dekliniert. „Nicht“ verneint zum Beispiel Verben, Adjektive, Adverbien und Nomen mit bestimmtem Artikel. Seine Position hängt davon ab, welcher Satzteil verneint wird.",
+  "tip": "Frag dich: Steht ein Nomen ohne Artikel oder mit „ein/eine“? Dann nimm „kein“ in der passenden Form (zum Beispiel „keine“ oder „keinen“). In vielen anderen Fällen verwendest du „nicht“.",
+  "questions": [
+    {
+      "sentence": "Ich habe heute ___ Zeit für das Kino.",
+      "options": ["nicht", "keine", "kein"],
+      "answer": "keine",
+      "explanation": "„Zeit“ ist ein feminines Nomen (die Zeit) ohne Artikel. Deshalb verneint man es mit „keine“."
+    },
+    {
+      "sentence": "Das Wetter ist heute ___ schön.",
+      "options": ["nicht", "kein", "keine"],
+      "answer": "nicht",
+      "explanation": "Hier wird das prädikative Adjektiv „schön“ verneint. Dafür benutzt man „nicht“."
+    },
+    {
+      "sentence": "Wir trinken ___ Kaffee am Abend.",
+      "options": ["nicht", "keinen", "keine"],
+      "answer": "keinen",
+      "explanation": "„Kaffee“ ist ein maskulines Nomen (der Kaffee) im Akkusativ ohne Artikel. Deshalb braucht man „keinen“."
+    },
+    {
+      "sentence": "Er kommt morgen ___ zur Party.",
+      "options": ["nicht", "kein", "keine"],
+      "answer": "nicht",
+      "explanation": "„Nicht“ verneint hier die Aussage, dass er zur Party kommt, und steht vor der Ortsangabe."
+    },
+    {
+      "sentence": "Das ist ___ mein Buch.",
+      "options": ["nicht", "kein", "keine"],
+      "answer": "nicht",
+      "explanation": "„Mein“ ist hier bereits ein Possessivartikel. Deshalb sagt man „nicht mein Buch“; „kein“ steht nicht vor „mein“."
+    },
+    {
+      "sentence": "Sie hat ___ Bruder, aber zwei Schwestern.",
+      "options": ["nicht", "kein", "keinen"],
+      "answer": "keinen",
+      "explanation": "Nach „haben“ steht der Akkusativ. Da „Bruder“ maskulin ist (der Bruder), heißt die Verneinung „keinen“."
+    },
+    {
+      "sentence": "Ich wohne ___ in Berlin.",
+      "options": ["nicht", "kein", "keine"],
+      "answer": "nicht",
+      "explanation": "„Nicht“ verneint hier die Ortsangabe „in Berlin“ und steht davor."
+    },
+    {
+      "sentence": "Hast du Kinder? – Nein, ich habe ___ Kinder.",
+      "options": ["nicht", "kein", "keine"],
+      "answer": "keine",
+      "explanation": "„Kinder“ ist ein Nomen im Plural ohne Artikel. Die richtige Verneinung ist „keine“."
+    }
+  ]
+}

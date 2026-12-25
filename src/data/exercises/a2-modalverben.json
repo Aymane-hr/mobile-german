@@ -1,0 +1,69 @@
+{
+  "level": "A2",
+  "title": "Modalverben im Präsens und Präteritum",
+  "description": "Übe können, müssen, dürfen, sollen und wollen in der Gegenwart und Vergangenheit.",
+  "rule": "Modalverben werden nach dem Subjekt konjugiert; das Vollverb steht häufig als Infinitiv am Satzende. Im Präteritum heißen die Formen zum Beispiel konnte, musste, durfte, sollte und wollte.",
+  "tip": "Achte auf das Zeitwort und das Subjekt. Wörter wie „gestern“, „früher“ oder „letzte Woche“ helfen dir, das Präteritum zu erkennen.",
+  "questions": [
+    {
+      "sentence": "Ich ___ heute nicht lange bleiben, denn ich bin müde.",
+      "options": ["kann", "kannst", "könnt"],
+      "answer": "kann",
+      "explanation": "Das Subjekt „ich“ verlangt die Form „kann“. Das Modalverb steht konjugiert, „bleiben“ bleibt im Infinitiv."
+    },
+    {
+      "sentence": "Morgen ___ wir früh aufstehen, weil unser Zug um sechs Uhr fährt.",
+      "options": ["müssen", "müsst", "muss"],
+      "answer": "müssen",
+      "explanation": "„Wir“ verlangt im Präsens die Form „müssen“. Das Vollverb „aufstehen“ steht im Infinitiv am Satzende."
+    },
+    {
+      "sentence": "Laut dem Schild ___ ihr hier nicht parken.",
+      "options": ["dürft", "darf", "darfst"],
+      "answer": "dürft",
+      "explanation": "Das Subjekt „ihr“ verlangt „dürft“. Das Schild drückt ein Verbot aus; „parken“ steht im Infinitiv."
+    },
+    {
+      "sentence": "Der Arzt sagt, Paul ___ mehr Wasser trinken.",
+      "options": ["soll", "sollst", "sollen"],
+      "answer": "soll",
+      "explanation": "„Paul“ entspricht „er“. Im Präsens lautet die Form von „sollen“ für „er“: „soll“."
+    },
+    {
+      "sentence": "Heute ___ Lena ein neues Fahrrad kaufen.",
+      "options": ["will", "willst", "wollen"],
+      "answer": "will",
+      "explanation": "„Lena“ entspricht „sie“. Die Präsensform von „wollen“ in der 3. Person Singular ist „will“."
+    },
+    {
+      "sentence": "Als Kind ___ ich schon ohne Hilfe schwimmen.",
+      "options": ["konnte", "konntest", "konnten"],
+      "answer": "konnte",
+      "explanation": "„Als Kind“ bezeichnet hier die Vergangenheit. Im Präteritum heißt „können“ bei „ich“: „konnte“."
+    },
+    {
+      "sentence": "Letzte Woche ___ wir wegen der Prüfung jeden Abend lernen.",
+      "options": ["mussten", "musstet", "musste"],
+      "answer": "mussten",
+      "explanation": "„Letzte Woche“ zeigt die Vergangenheit; zu „wir“ gehört im Präteritum von „müssen“ die Form „mussten“."
+    },
+    {
+      "sentence": "Früher ___ mein Bruder als Kind bis zehn Uhr draußen bleiben.",
+      "options": ["durfte", "durften", "durftest"],
+      "answer": "durfte",
+      "explanation": "„Früher“ und „als Kind“ markieren die Vergangenheit. „Mein Bruder“ entspricht „er“: „durfte“."
+    },
+    {
+      "sentence": "Die Lehrerin sagte, ihr ___ die Aufgabe noch einmal lesen.",
+      "options": ["solltet", "sollten", "solltest"],
+      "answer": "solltet",
+      "explanation": "Die Aussage der Lehrerin bezieht sich auf die Vergangenheit. Die Präteritumform von „sollen“ zu „ihr“ lautet „solltet“."
+    },
+    {
+      "sentence": "Vor dem Umzug ___ wir ein größeres Haus finden.",
+      "options": ["wollten", "wolltet", "wollte"],
+      "answer": "wollten",
+      "explanation": "„Vor dem Umzug“ beschreibt hier einen vergangenen Wunsch. Zu „wir“ gehört im Präteritum von „wollen“ die Form „wollten“."
+    }
+  ]
+}

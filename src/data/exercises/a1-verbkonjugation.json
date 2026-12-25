@@ -1,0 +1,69 @@
+{
+  "level": "A1",
+  "title": "Verben im Präsens konjugieren",
+  "description": "Übe regelmäßige Verben und häufige unregelmäßige Verben wie fahren, lesen, sprechen, essen, sein und haben.",
+  "rule": "Im Präsens bekommt das Verb eine Endung passend zum Subjekt: ich oft -e, du -st, er/sie/es -t, wir -en und ihr -t. Bei einigen Verben ändert sich zusätzlich der Stammvokal, zum Beispiel fahren – du fährst.",
+  "tip": "Bestimme zuerst das Subjekt. Prüfe danach, ob das Verb für du oder er/sie/es einen Stammvokalwechsel hat.",
+  "questions": [
+    {
+      "sentence": "Ich ___ jeden Morgen Deutsch.",
+      "options": ["lerne", "lernst", "lernt"],
+      "answer": "lerne",
+      "explanation": "Bei „ich“ erhält das regelmäßige Verb „lernen“ die Endung -e: ich lerne."
+    },
+    {
+      "sentence": "Du ___ heute mit dem Bus zur Arbeit.",
+      "options": ["fahre", "fährst", "fahrt"],
+      "answer": "fährst",
+      "explanation": "Bei „fahren“ wechselt a bei „du“ zu ä. Die Endung ist -st: du fährst."
+    },
+    {
+      "sentence": "Mila ___ jeden Abend ein Buch.",
+      "options": ["lese", "liest", "lesen"],
+      "answer": "liest",
+      "explanation": "„Mila“ entspricht „sie“. Bei „lesen“ wechselt e in der 3. Person Singular zu ie: sie liest."
+    },
+    {
+      "sentence": "Du ___ sehr leise.",
+      "options": ["spreche", "sprichst", "sprecht"],
+      "answer": "sprichst",
+      "explanation": "Bei „sprechen“ wechselt e bei „du“ zu i. Die richtige Form lautet „du sprichst“."
+    },
+    {
+      "sentence": "Der Junge ___ gern Pizza.",
+      "options": ["esse", "isst", "essen"],
+      "answer": "isst",
+      "explanation": "„Der Junge“ entspricht „er“. Bei „essen“ wechselt e in der 3. Person Singular zu i: er isst."
+    },
+    {
+      "sentence": "Wir ___ heute sehr müde.",
+      "options": ["bin", "sind", "seid"],
+      "answer": "sind",
+      "explanation": "Das Verb „sein“ hat unregelmäßige Formen. Zu „wir“ gehört „sind“."
+    },
+    {
+      "sentence": "Du ___ einen Bruder.",
+      "options": ["habe", "hast", "hat"],
+      "answer": "hast",
+      "explanation": "Das Verb „haben“ wird unregelmäßig konjugiert: ich habe, du hast, er oder sie hat."
+    },
+    {
+      "sentence": "Meine Eltern ___ am Wochenende nach Wien.",
+      "options": ["fährt", "fahren", "fahrt"],
+      "answer": "fahren",
+      "explanation": "„Meine Eltern“ ist Plural und entspricht „sie“. Bei „fahren“ bleibt a in der 3. Person Plural unverändert: sie fahren."
+    },
+    {
+      "sentence": "Er ___ das Schild an der Tür.",
+      "options": ["liest", "lest", "lesen"],
+      "answer": "liest",
+      "explanation": "„Er“ steht in der 3. Person Singular. Das Verb „lesen“ erhält den Stammvokalwechsel e zu ie: er liest."
+    },
+    {
+      "sentence": "Wir ___ am Samstag unsere Freunde.",
+      "options": ["besuche", "besucht", "besuchen"],
+      "answer": "besuchen",
+      "explanation": "Bei „wir“ hat das regelmäßige Verb „besuchen“ die Endung -en: wir besuchen."
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "level": "A1",
+  "title": "Akkusativ oder Nominativ Übungen",
+  "description": "Übe den Unterschied zwischen Nominativ und Akkusativ im Deutschen mit sofortiger Korrektur und einfachen Erklärungen.",
+  "rule": "Im Akkusativ ändert sich nur der maskuline Artikel: der wird zu den, ein wird zu einen, kein wird zu keinen. Feminin (die), neutral (das) und Plural (die) bleiben gleich.",
+  "tip": "Stelle die Frage „Wen oder was?“ – wenn die Antwort ein direktes Objekt nach Verben wie haben, kaufen, suchen oder essen ist, brauchst du den Akkusativ.",
+  "questions": [
+    {
+      "sentence": "Ich kaufe ___ Apfel auf dem Markt.",
+      "options": ["ein", "einen", "eine"],
+      "answer": "einen",
+      "explanation": "„Apfel“ ist maskulin (der Apfel). Nach dem Verb „kaufen“ steht das Objekt im Akkusativ: aus „ein“ wird „einen“."
+    },
+    {
+      "sentence": "Sie trinkt morgens gern ___ Kaffee.",
+      "options": ["der", "den", "das"],
+      "answer": "den",
+      "explanation": "„Kaffee“ ist maskulin (der Kaffee). Als Akkusativobjekt zu „trinken“ wird der Artikel zu „den“."
+    },
+    {
+      "sentence": "Wir haben ___ neues Auto.",
+      "options": ["ein", "einen", "eine"],
+      "answer": "ein",
+      "explanation": "„Auto“ ist neutral (das Auto). Im Akkusativ bleibt der unbestimmte Artikel für neutrale Nomen unverändert „ein“."
+    },
+    {
+      "sentence": "Hast du ___ Stift für mich?",
+      "options": ["ein", "einen", "eine"],
+      "answer": "einen",
+      "explanation": "Nach „haben“ steht immer der Akkusativ. Da „Stift“ maskulin ist (der Stift), heißt es „einen Stift“."
+    },
+    {
+      "sentence": "Er sucht ___ Tasche im Schlafzimmer.",
+      "options": ["die", "den", "der"],
+      "answer": "die",
+      "explanation": "„Tasche“ ist feminin (die Tasche). Im Akkusativ bleibt „die“ genau gleich wie im Nominativ."
+    },
+    {
+      "sentence": "Lisa liest am Abend ___ Buch.",
+      "options": ["das", "den", "der"],
+      "answer": "das",
+      "explanation": "„Buch“ ist neutral (das Buch). Neutrale Nomen ändern ihren Artikel im Akkusativ nicht."
+    },
+    {
+      "sentence": "Ich sehe ___ Mann vor dem Supermarkt.",
+      "options": ["der", "den", "das"],
+      "answer": "den",
+      "explanation": "„Mann“ ist maskulin (der Mann). Nach „sehen“ (Wen oder was?) braucht man den Akkusativ: „den Mann“."
+    },
+    {
+      "sentence": "___ Lehrer erklärt die Grammatik sehr gut.",
+      "options": ["Der", "Den", "Das"],
+      "answer": "Der",
+      "explanation": "Hier ist „der Lehrer“ das Subjekt des Satzes (Wer erklärt?). Deshalb steht er im Nominativ, nicht im Akkusativ."
+    }
+  ]
+}

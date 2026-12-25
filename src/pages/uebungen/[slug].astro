@@ -1,0 +1,94 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Quiz from "../../components/Quiz.astro";
+import type { Exercise } from "../../types/exercise";
+
+export function getStaticPaths() {
+  const exerciseModules = import.meta.glob<Exercise>("../../data/exercises/*.json", {
+    eager: true,
+    import: "default",
+  });
+  const exercises = Object.entries(exerciseModules).map(([path, exercise]) => ({
+    ...exercise,
+    slug: path.split("/").pop()?.replace(/\.json$/, "") ?? "",
+  }));
+
+  return exercises.map(({ slug, ...exercise }) => ({
+    params: { slug },
+    props: { exercise, allExercises: exercises },
+  }));
+}
+
+const { exercise, allExercises } = Astro.props as {
+  exercise: Exercise;
+  allExercises: Array<Exercise & { slug: string }>;
+};
+
+const slug = Astro.params.slug ?? "";
+const relatedExercises = allExercises.filter((item) => item.slug !== slug);
+const title = `${exercise.title} – Deutschübung ${exercise.level} | deutsch klar`;
+const description = `${exercise.description} ${exercise.rule}`;
+const canonicalPath = `/uebungen/${slug}/`;
+const learningResourceSchema = {
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  name: exercise.title,
+  description,
+  inLanguage: "de",
+  learningResourceType: "Interactive exercise",
+  educationalLevel: exercise.level,
+  isAccessibleForFree: true,
+  teaches: exercise.rule,
+  url: new URL(canonicalPath, Astro.site).toString(),
+};
+---
+
+<BaseLayout title={title} description={description} canonicalPath={canonicalPath} ogType="article">
+  <script type="application/ld+json" set:html={JSON.stringify(learningResourceSchema).replace(/</g, "\\u003c")} />
+  <main class="page-main">
+    <div class="shell">
+      <nav class="breadcrumb" aria-label="Brotkrumennavigation">
+        <a href="/">Startseite</a>
+        <span aria-hidden="true">/</span>
+        <a href="/#uebungen">Übungen</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">{exercise.title}</span>
+      </nav>
+
+      <header class="exercise-intro">
+        <span class="level-badge">{exercise.level}</span>
+        <h1>{exercise.title}</h1>
+        <p>{exercise.description}</p>
+      </header>
+
+      <section class="rule-card" aria-label="Grammatik-Tipp">
+        <div>
+          <h2>Die Regel</h2>
+          <p>{exercise.rule}</p>
+        </div>
+        <div>
+          <h2>Merktipp</h2>
+          <p>{exercise.tip}</p>
+        </div>
+      </section>
+
+      <Quiz exercise={exercise} />
+      <!-- AdSense Unit -->
+
+      <section class="related" aria-labelledby="related-heading">
+        <h2 id="related-heading">Weitere Übungen entdecken</h2>
+        <div class="related-list">
+          {relatedExercises.map((related) => (
+            <a class="related-link" href={`/uebungen/${related.slug}/`}>
+              <span>{related.title}</span>
+              <small>{related.level} · Übung starten →</small>
+            </a>
+          ))}
+          {relatedExercises.length === 0 && (
+            <p>Neue Übungen findest du bald hier.</p>
+          )}
+        </div>
+      </section>
+    </div>
+  </main>
+</BaseLayout>

@@ -1,0 +1,69 @@
+{
+  "level": "B1",
+  "title": "Konjunktiv II: Wünsche, Bitten und Bedingungen",
+  "description": "Übe höfliche Bitten, Wünsche und irreale Bedingungen mit dem Konjunktiv II.",
+  "rule": "Der Konjunktiv II drückt unter anderem Höflichkeit, Wünsche und irreale Bedingungen aus. Häufige Formen sind „wäre“, „hätte“, „könnte“ und „sollte“; viele andere Verben bilden ihn mit „würde“ und Infinitiv.",
+  "tip": "Achte auf den Sinn des Satzes: Eine höfliche Bitte passt oft zu „könnten“, ein Wunsch zu „hätte“ oder „wäre“ und eine irreale Handlung häufig zu „würde“ plus Infinitiv.",
+  "questions": [
+    {
+      "sentence": "___ Sie mir bitte den Weg zum Bahnhof zeigen?",
+      "options": ["Könnten", "Können", "Könnt"],
+      "answer": "Könnten",
+      "explanation": "„Könnten Sie …?“ ist eine höfliche Bitte im Konjunktiv II."
+    },
+    {
+      "sentence": "Wenn ich mehr Freizeit ___, würde ich öfter kochen.",
+      "options": ["hätte", "habe", "hatte"],
+      "answer": "hätte",
+      "explanation": "Die Bedingung ist nicht oder nicht sicher erfüllt. Die irreale Bedingung mit „ich“ lautet „wenn ich mehr Freizeit hätte“."
+    },
+    {
+      "sentence": "An deiner Stelle ___ ich früher mit dem Lernen anfangen.",
+      "options": ["würde", "werde", "wurde"],
+      "answer": "würde",
+      "explanation": "Der Satz gibt einen hypothetischen Rat. Mit „ich“ bildet man ihn hier mit „würde“ und dem Infinitiv „anfangen“."
+    },
+    {
+      "sentence": "Ich ___ gern einmal die Nordlichter sehen.",
+      "options": ["würde", "werde", "wurde"],
+      "answer": "würde",
+      "explanation": "Der Satz beschreibt einen Wunsch. „Würde“ bildet hier mit dem Infinitiv „sehen“ den Konjunktiv II."
+    },
+    {
+      "sentence": "Wenn das Wetter besser ___, könnten wir draußen essen.",
+      "options": ["wäre", "ist", "war"],
+      "answer": "wäre",
+      "explanation": "Das Wetter ist in der vorgestellten Bedingung nicht besser. Der Konjunktiv II von „sein“ lautet hier „wäre“."
+    },
+    {
+      "sentence": "___ du mir kurz mit den Kisten helfen?",
+      "options": ["Könntest", "Kannst", "Konntest"],
+      "answer": "Könntest",
+      "explanation": "„Könntest du …?“ ist eine höfliche Bitte im Konjunktiv II, nicht eine Aussage über die Vergangenheit."
+    },
+    {
+      "sentence": "Wenn wir ein Auto ___, würden wir an den See fahren.",
+      "options": ["hätten", "haben", "hatten"],
+      "answer": "hätten",
+      "explanation": "Die Bedingung ist hypothetisch. Zu „wir“ gehört im Konjunktiv II von „haben“ die Form „hätten“."
+    },
+    {
+      "sentence": "Du ___ heute früher nach Hause gehen, wenn du müde bist.",
+      "options": ["solltest", "sollst", "solltest du"],
+      "answer": "solltest",
+      "explanation": "„Solltest“ formuliert hier einen vorsichtigen Rat an „du“."
+    },
+    {
+      "sentence": "Ich ___ dir gern helfen, aber ich habe gerade keine Zeit.",
+      "options": ["würde", "werde", "wurde"],
+      "answer": "würde",
+      "explanation": "„Würde helfen“ drückt eine gedachte beziehungsweise nicht verwirklichte Möglichkeit aus."
+    },
+    {
+      "sentence": "Mit mehr Übung ___ sie sicher schneller Klavier spielen.",
+      "options": ["könnte", "kann", "konnte"],
+      "answer": "könnte",
+      "explanation": "Der Satz beschreibt eine hypothetische Möglichkeit. Zu „sie“ im Singular gehört der Konjunktiv II „könnte“."
+    }
+  ]
+}

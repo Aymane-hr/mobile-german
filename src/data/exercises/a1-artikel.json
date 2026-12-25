@@ -1,0 +1,39 @@
+{
+  "level": "A1",
+  "title": "Der, die oder das? Bestimmte Artikel",
+  "description": "Übe die bestimmten Artikel der, die und das mit einfachen Wörtern aus dem Alltag.",
+  "rule": "Im Deutschen hat jedes Nomen ein grammatisches Geschlecht. Lerne neue Nomen am besten immer zusammen mit ihrem Artikel: der Tisch, die Lampe, das Buch.",
+  "tip": "Achte auf die Endung: Nomen auf -ung, -heit und -keit sind meistens feminin.",
+  "questions": [
+    {
+      "sentence": "___ Apfel ist rot.",
+      "options": ["Der", "Die", "Das"],
+      "answer": "Der",
+      "explanation": "Apfel ist maskulin. Deshalb heißt es: der Apfel."
+    },
+    {
+      "sentence": "___ Lampe steht auf dem Tisch.",
+      "options": ["Der", "Die", "Das"],
+      "answer": "Die",
+      "explanation": "Lampe ist feminin. Der richtige Artikel ist die."
+    },
+    {
+      "sentence": "___ Kind spielt im Garten.",
+      "options": ["Der", "Die", "Das"],
+      "answer": "Das",
+      "explanation": "Kind ist neutrum. Deshalb sagt man: das Kind."
+    },
+    {
+      "sentence": "___ Lehrer kommt heute aus Berlin.",
+      "options": ["Der", "Die", "Das"],
+      "answer": "Der",
+      "explanation": "Lehrer ist maskulin. Der bestimmte Artikel lautet der."
+    },
+    {
+      "sentence": "___ Zeitung liegt neben der Tür.",
+      "options": ["Der", "Die", "Das"],
+      "answer": "Die",
+      "explanation": "Nomen auf -ung sind feminin: die Zeitung."
+    }
+  ]
+}

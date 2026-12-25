@@ -1,0 +1,69 @@
+{
+  "level": "A2",
+  "title": "Nebensätze mit weil, dass und wenn",
+  "description": "Übe die Wortstellung in Nebensätzen mit weil, dass und wenn.",
+  "rule": "In einem Nebensatz mit „weil“, „dass“ oder „wenn“ steht das konjugierte Verb am Satzende. Der Nebensatz kann nach dem Hauptsatz stehen oder mit dem Hauptsatz verbunden werden.",
+  "tip": "Finde das konjugierte Verb im Nebensatz und setze es ans Ende. Bei einem trennbaren Verb steht auch die Vorsilbe am Ende beim Verb.",
+  "questions": [
+    {
+      "sentence": "Ich bleibe heute zu Hause, weil ich krank ___.",
+      "options": ["bin", "ist", "bist"],
+      "answer": "bin",
+      "explanation": "Nach „weil“ steht das konjugierte Verb am Ende des Nebensatzes. Zu „ich“ gehört „bin“."
+    },
+    {
+      "sentence": "Tom sagt, dass er morgen keine Zeit ___.",
+      "options": ["hat", "hast", "haben"],
+      "answer": "hat",
+      "explanation": "Der Nebensatz beginnt mit „dass“; das Verb steht am Ende. „Er“ verlangt die Form „hat“."
+    },
+    {
+      "sentence": "Wenn es morgen ___, bleiben wir zu Hause.",
+      "options": ["regnet", "regnen", "regnest"],
+      "answer": "regnet",
+      "explanation": "Im „wenn“-Nebensatz steht das Verb am Ende. Das Subjekt „es“ verlangt „regnet“."
+    },
+    {
+      "sentence": "Sara lernt Deutsch, weil sie in Deutschland ___.",
+      "options": ["lebt", "leben", "lebst"],
+      "answer": "lebt",
+      "explanation": "Nach „weil“ steht das Verb am Ende des Nebensatzes. „Sie“ im Singular verlangt „lebt“."
+    },
+    {
+      "sentence": "Ich weiß, dass du sehr gut ___.",
+      "options": ["kochst", "kocht", "kochen"],
+      "answer": "kochst",
+      "explanation": "Im „dass“-Nebensatz steht das Verb am Ende. Zum Subjekt „du“ passt „kochst“."
+    },
+    {
+      "sentence": "Wenn wir genug Zeit ___, besuchen wir das Museum.",
+      "options": ["haben", "hat", "hast"],
+      "answer": "haben",
+      "explanation": "Das Verb steht im „wenn“-Nebensatz am Ende. Zu „wir“ gehört die Form „haben“."
+    },
+    {
+      "sentence": "Er freut sich, weil seine Eltern heute ___.",
+      "options": ["kommen", "kommt", "kommst"],
+      "answer": "kommen",
+      "explanation": "„Seine Eltern“ ist Plural. Im „weil“-Nebensatz steht die passende Verbform „kommen“ am Ende."
+    },
+    {
+      "sentence": "Sie sagt, dass der Zug um acht Uhr ___.",
+      "options": ["ankommt", "ankommen", "ankommst"],
+      "answer": "ankommt",
+      "explanation": "Im „dass“-Nebensatz steht auch das trennbare Verb am Ende und bleibt hier zusammengeschrieben: „ankommt“."
+    },
+    {
+      "sentence": "Ich rufe dich an, wenn ich zu Hause ___.",
+      "options": ["bin", "bist", "ist"],
+      "answer": "bin",
+      "explanation": "Im „wenn“-Nebensatz steht das Verb am Ende. Bei „ich“ lautet die Form von „sein“: „bin“."
+    },
+    {
+      "sentence": "Dass er heute nicht ___, weiß ich schon.",
+      "options": ["arbeitet", "arbeiten", "arbeitest"],
+      "answer": "arbeitet",
+      "explanation": "Der Satz beginnt mit einem „dass“-Nebensatz. Sein konjugiertes Verb steht am Ende: „er arbeitet“."
+    }
+  ]
+}

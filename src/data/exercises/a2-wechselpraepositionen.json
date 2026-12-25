@@ -1,0 +1,69 @@
+{
+  "level": "A2",
+  "title": "Wechselpräpositionen: Wo oder wohin?",
+  "description": "Übe den Unterschied zwischen Ort und Richtung mit in, auf, an, unter und über.",
+  "rule": "Die Wechselpräpositionen „in“, „auf“, „an“, „unter“ und „über“ stehen bei einer Ortsangabe auf die Frage „Wo?“ mit dem Dativ. Bei einer Richtung oder einem Ziel auf die Frage „Wohin?“ stehen sie mit dem Akkusativ.",
+  "tip": "Frage „Wo?“ für einen Ort und „Wohin?“ für ein Ziel. Nicht das Verb allein, sondern die Bedeutung des Satzes zeigt, welcher Kasus passt.",
+  "questions": [
+    {
+      "sentence": "Wo liegt das Buch? Es liegt auf ___ Tisch.",
+      "options": ["dem", "den", "der"],
+      "answer": "dem",
+      "explanation": "Die Frage „Wo?“ fragt nach dem Ort. „Auf“ steht hier mit Dativ; „Tisch“ ist maskulin: „auf dem Tisch“."
+    },
+    {
+      "sentence": "Wohin legst du das Buch? Ich lege es auf ___ Tisch.",
+      "options": ["den", "dem", "der"],
+      "answer": "den",
+      "explanation": "Die Frage „Wohin?“ fragt nach dem Ziel. „Auf“ steht hier mit Akkusativ; aus „der Tisch“ wird „den Tisch“."
+    },
+    {
+      "sentence": "Wo hängt das Bild? Es hängt an ___ Wand.",
+      "options": ["der", "die", "dem"],
+      "answer": "der",
+      "explanation": "Das Bild befindet sich an einem Ort. Nach der Frage „Wo?“ steht „an“ mit Dativ: „an der Wand“."
+    },
+    {
+      "sentence": "Wohin hängst du das Bild? Ich hänge es an ___ Wand.",
+      "options": ["die", "der", "den"],
+      "answer": "die",
+      "explanation": "Das Bild wird zu einem Ziel bewegt. Nach der Frage „Wohin?“ steht „an“ mit Akkusativ: „an die Wand“."
+    },
+    {
+      "sentence": "Wo schläft die Katze? Sie schläft unter ___ Bett.",
+      "options": ["dem", "das", "den"],
+      "answer": "dem",
+      "explanation": "Die Katze befindet sich unter einem Ort. „Wo?“ verlangt hier den Dativ: „unter dem Bett“."
+    },
+    {
+      "sentence": "Wohin läuft der Hund? Er läuft unter ___ Tisch.",
+      "options": ["den", "dem", "der"],
+      "answer": "den",
+      "explanation": "Der Hund bewegt sich unter den Tisch. „Wohin?“ verlangt den Akkusativ: „unter den Tisch“."
+    },
+    {
+      "sentence": "Wo hängt die Lampe? Sie hängt über ___ Esstisch.",
+      "options": ["dem", "den", "der"],
+      "answer": "dem",
+      "explanation": "Die Frage „Wo?“ fragt nach der Position der Lampe. „Über“ steht mit Dativ: „über dem Esstisch“."
+    },
+    {
+      "sentence": "Wohin legt Ben den Schlüssel? Er legt ihn in ___ Schublade.",
+      "options": ["die", "der", "dem"],
+      "answer": "die",
+      "explanation": "Ben bewegt den Schlüssel zu einem Ziel. „Wohin?“ verlangt den Akkusativ: „in die Schublade“."
+    },
+    {
+      "sentence": "Wo steht die Vase? Sie steht auf ___ Fensterbank.",
+      "options": ["der", "die", "dem"],
+      "answer": "der",
+      "explanation": "Die Frage „Wo?“ bezeichnet einen Ort. „Fensterbank“ ist feminin und steht hier im Dativ: „auf der Fensterbank“."
+    },
+    {
+      "sentence": "Wohin stellt Mia die Vase? Sie stellt sie auf ___ Fensterbank.",
+      "options": ["die", "der", "den"],
+      "answer": "die",
+      "explanation": "Mia stellt die Vase auf ein Ziel. „Wohin?“ verlangt den Akkusativ; beim femininen Nomen lautet der Artikel „die“."
+    }
+  ]
+}

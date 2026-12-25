@@ -1,0 +1,172 @@
+---
+import type { Exercise } from "../types/exercise";
+
+interface Props {
+  exercise: Exercise;
+}
+
+const { exercise } = Astro.props;
+---
+
+<section class="quiz" data-quiz data-total={exercise.questions.length} aria-label="Interaktive Übung">
+  <div class="quiz-toolbar" aria-label="Lernfortschritt">
+    <span class="quiz-toolbar-label">Dein Fortschritt</span>
+    <span class="quiz-score" data-score aria-live="polite">Score: 0 / {exercise.questions.length}</span>
+    <div
+      class="progress-track"
+      role="progressbar"
+      aria-label="Beantwortete Fragen"
+      aria-valuemin="0"
+      aria-valuemax={exercise.questions.length}
+      aria-valuenow="0"
+      data-progress
+    >
+      <div class="progress-bar" data-progress-bar></div>
+    </div>
+  </div>
+
+  {exercise.questions.map((question, index) => (
+    <article class="question-card" data-question data-correct={question.answer}>
+      <p class="question-number">Frage {index + 1} von {exercise.questions.length}</p>
+      <p class="question-sentence">
+        {question.sentence.split("___").map((part, partIndex) => (
+          <>
+            {part}
+            {partIndex < question.sentence.split("___").length - 1 && (
+              <span class="sentence-blank" data-blank aria-label="Lücke">___</span>
+            )}
+          </>
+        ))}
+      </p>
+      <div class="option-list" aria-label={`Antwortmöglichkeiten für Frage ${index + 1}`}>
+        {question.options.map((option) => (
+          <button class="option-button" type="button" data-option={option}>{option}</button>
+        ))}
+      </div>
+      <p class="explanation" data-explanation hidden>{question.explanation}</p>
+    </article>
+  ))}
+
+  <div class="result-card" data-result hidden aria-live="polite">
+    <h2 data-result-title>Gut gemacht!</h2>
+    <p class="result-message" data-result-message></p>
+    <p class="result-score" data-result-score></p>
+    <button class="button-primary" type="button" data-retry>Noch einmal üben</button>
+  </div>
+</section>
+
+<script>
+  function initializeQuizzes() {
+    document.querySelectorAll<HTMLElement>("[data-quiz]").forEach((quiz) => {
+      if (quiz.dataset.initialized === "true") return;
+      quiz.dataset.initialized = "true";
+
+      const questions = Array.from(quiz.querySelectorAll<HTMLElement>("[data-question]"));
+      const total = Number(quiz.dataset.total);
+      const scoreElement = quiz.querySelector<HTMLElement>("[data-score]");
+      const progress = quiz.querySelector<HTMLElement>("[data-progress]");
+      const progressBar = quiz.querySelector<HTMLElement>("[data-progress-bar]");
+      const result = quiz.querySelector<HTMLElement>("[data-result]");
+      const resultTitle = quiz.querySelector<HTMLElement>("[data-result-title]");
+      const resultMessage = quiz.querySelector<HTMLElement>("[data-result-message]");
+      const resultScore = quiz.querySelector<HTMLElement>("[data-result-score]");
+      const retryButton = quiz.querySelector<HTMLButtonElement>("[data-retry]");
+
+      if (
+        !scoreElement ||
+        !progress ||
+        !progressBar ||
+        !result ||
+        !resultTitle ||
+        !resultMessage ||
+        !resultScore ||
+        !retryButton ||
+        !Number.isInteger(total) ||
+        total < 1 ||
+        questions.length !== total
+      ) {
+        throw new Error("Quiz markup is incomplete or has an invalid question count.");
+      }
+
+      let answered = 0;
+      let score = 0;
+
+      const updateProgress = () => {
+        scoreElement.textContent = `Score: ${score} / ${total}`;
+        progress.setAttribute("aria-valuenow", String(answered));
+        progressBar.style.width = `${(answered / total) * 100}%`;
+      };
+
+      const resetQuiz = () => {
+        answered = 0;
+        score = 0;
+        result.hidden = true;
+        questions.forEach((question) => {
+          question.dataset.answered = "false";
+          question.querySelectorAll<HTMLButtonElement>("[data-option]").forEach((button) => {
+            button.disabled = false;
+            button.classList.remove("is-correct", "is-incorrect");
+          });
+          const blank = question.querySelector<HTMLElement>("[data-blank]");
+          if (blank) blank.textContent = "___";
+          const explanation = question.querySelector<HTMLElement>("[data-explanation]");
+          if (explanation) explanation.hidden = true;
+        });
+        updateProgress();
+      };
+
+      questions.forEach((question) => {
+        const correctAnswer = question.dataset.correct;
+        const buttons = Array.from(question.querySelectorAll<HTMLButtonElement>("[data-option]"));
+        const blank = question.querySelector<HTMLElement>("[data-blank]");
+        const explanation = question.querySelector<HTMLElement>("[data-explanation]");
+
+        if (!correctAnswer || !blank || !explanation || buttons.length === 0) {
+          throw new Error("Quiz question is missing an answer, blank, explanation, or options.");
+        }
+
+        buttons.forEach((button) => {
+          button.addEventListener("click", () => {
+            if (question.dataset.answered === "true") return;
+            question.dataset.answered = "true";
+            answered += 1;
+            const isCorrect = button.dataset.option === correctAnswer;
+            if (isCorrect) score += 1;
+
+            buttons.forEach((option) => {
+              option.disabled = true;
+              if (option.dataset.option === correctAnswer) {
+                option.classList.add("is-correct");
+              } else if (option === button) {
+                option.classList.add("is-incorrect");
+              }
+            });
+            blank.textContent = correctAnswer;
+            explanation.hidden = false;
+            updateProgress();
+
+            if (answered === total) {
+              const percentage = Math.round((score / total) * 100);
+              resultTitle.textContent =
+                percentage === 100 ? "Fantastisch gemacht!" : percentage >= 60 ? "Gut gemacht!" : "Weiter so!";
+              resultMessage.textContent =
+                percentage === 100
+                  ? "Du hast alle Fragen richtig beantwortet. Weiter so!"
+                  : percentage >= 60
+                    ? "Du bist auf einem guten Weg. Übung macht den Meister!"
+                    : "Lies dir die Erklärungen in Ruhe durch und versuch es gleich noch einmal.";
+              resultScore.textContent = `Du hast ${score} von ${total} Fragen richtig (${percentage} %).`;
+              result.hidden = false;
+              result.scrollIntoView({ behavior: "smooth", block: "nearest" });
+            }
+          });
+        });
+      });
+
+      retryButton.addEventListener("click", resetQuiz);
+    });
+  }
+
+  initializeQuizzes();
+  document.addEventListener("astro:page-load", initializeQuizzes);
+</script>

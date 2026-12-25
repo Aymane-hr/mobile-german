@@ -1,0 +1,69 @@
+{
+  "level": "B1",
+  "title": "Relativsätze: Relativpronomen im Kasus",
+  "description": "Übe Relativpronomen im Nominativ, Akkusativ und Dativ mit klaren Beispielen.",
+  "rule": "Das Relativpronomen richtet sich in Genus und Numerus nach dem Bezugswort. Sein Kasus hängt von seiner Funktion im Relativsatz ab: zum Beispiel „der“ im Nominativ, „den“ im Akkusativ und „dem“ im Dativ.",
+  "tip": "Finde zuerst das Bezugswort und bestimme dann die Aufgabe des Relativpronomens im Nebensatz: Wer handelt, wen betrifft die Handlung oder wem gilt sie?",
+  "questions": [
+    {
+      "sentence": "Der Mann, ___ neben dem Eingang wartet, ist mein Nachbar.",
+      "options": ["der", "den", "dem"],
+      "answer": "der",
+      "explanation": "Das Relativpronomen bezieht sich auf „der Mann“ und ist das Subjekt von „wartet“. Daher steht es im Nominativ: „der“."
+    },
+    {
+      "sentence": "Die Frau, ___ ich gestern im Zug getroffen habe, wohnt in Bonn.",
+      "options": ["die", "der", "den"],
+      "answer": "die",
+      "explanation": "„Die Frau“ ist das direkte Objekt von „getroffen habe“. Das Relativpronomen steht im Akkusativ Femininum: „die“."
+    },
+    {
+      "sentence": "Das Kind, ___ dort ein Eis isst, geht in meine Klasse.",
+      "options": ["das", "dem", "den"],
+      "answer": "das",
+      "explanation": "Das Relativpronomen ist das Subjekt von „isst“ und bezieht sich auf „das Kind“. Es steht im Nominativ Neutrum: „das“."
+    },
+    {
+      "sentence": "Der Kollege, mit ___ ich das Projekt bespreche, arbeitet im Nachbarbüro.",
+      "options": ["dem", "den", "der"],
+      "answer": "dem",
+      "explanation": "Die Präposition „mit“ verlangt den Dativ. Das Bezugswort „der Kollege“ ist maskulin: „mit dem“."
+    },
+    {
+      "sentence": "Das Buch, ___ du mir empfohlen hast, ist sehr spannend.",
+      "options": ["das", "dem", "den"],
+      "answer": "das",
+      "explanation": "Das Buch ist das direkte Objekt von „empfohlen hast“. Das Relativpronomen steht im Akkusativ Neutrum: „das“."
+    },
+    {
+      "sentence": "Die Nachbarin, ___ wir beim Umzug geholfen haben, hat uns eingeladen.",
+      "options": ["der", "die", "den"],
+      "answer": "der",
+      "explanation": "Man hilft jemandem, daher steht das Relativpronomen im Dativ. Zu „die Nachbarin“ gehört „der“."
+    },
+    {
+      "sentence": "Die Kinder, ___ im Hof spielen, sind neu in der Schule.",
+      "options": ["die", "denen", "deren"],
+      "answer": "die",
+      "explanation": "Das Relativpronomen ist das Subjekt von „spielen“. Im Nominativ Plural lautet es „die“."
+    },
+    {
+      "sentence": "Die Kinder, mit ___ wir im Hof spielen, sind neu in der Schule.",
+      "options": ["denen", "die", "den"],
+      "answer": "denen",
+      "explanation": "„Mit“ verlangt den Dativ. Das Relativpronomen im Dativ Plural lautet „denen“."
+    },
+    {
+      "sentence": "Die Gäste, ___ der Kellner die Speisekarten bringt, warten am Tisch.",
+      "options": ["denen", "die", "der"],
+      "answer": "denen",
+      "explanation": "Der Kellner bringt jemandem etwas; die Gäste sind im Relativsatz das Dativobjekt. Im Dativ Plural heißt das Pronomen „denen“."
+    },
+    {
+      "sentence": "Der Film, ___ wir gestern gesehen haben, hat einen Preis gewonnen.",
+      "options": ["den", "dem", "der"],
+      "answer": "den",
+      "explanation": "Der Film ist das direkte Objekt von „gesehen haben“. Das Relativpronomen steht im Akkusativ Maskulinum: „den“."
+    }
+  ]
+}
