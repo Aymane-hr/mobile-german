@@ -1,0 +1,59 @@
+{
+  "level": "A1",
+  "title": "W-Fragen: Wer, was, wo und wann?",
+  "description": "Übe Fragewörter für Gespräche im Alltag.",
+  "rule": "W-Fragen beginnen mit einem Fragewort; das konjugierte Verb steht normalerweise auf Position 2.",
+  "tip": "Wähle das Fragewort passend zur gesuchten Information.",
+  "questions": [
+    {
+      "sentence": "___ heißt du?",
+      "options": [
+        "Wie",
+        "Wo",
+        "Wann"
+      ],
+      "answer": "Wie",
+      "explanation": "„Wie“ fragt nach dem Namen."
+    },
+    {
+      "sentence": "___ wohnst du? – In Fès.",
+      "options": [
+        "Wer",
+        "Wo",
+        "Was"
+      ],
+      "answer": "Wo",
+      "explanation": "„Wo“ fragt nach einem Ort."
+    },
+    {
+      "sentence": "___ beginnt der Kurs? – Um neun Uhr.",
+      "options": [
+        "Wann",
+        "Warum",
+        "Wie"
+      ],
+      "answer": "Wann",
+      "explanation": "„Wann“ fragt nach der Zeit."
+    },
+    {
+      "sentence": "___ lernst du Deutsch? – Für meine Arbeit.",
+      "options": [
+        "Warum",
+        "Wo",
+        "Wer"
+      ],
+      "answer": "Warum",
+      "explanation": "„Warum“ fragt nach einem Grund."
+    },
+    {
+      "sentence": "___ ist das? – Mein Bruder.",
+      "options": [
+        "Wer",
+        "Was",
+        "Wie viel"
+      ],
+      "answer": "Wer",
+      "explanation": "„Wer“ fragt nach einer Person."
+    }
+  ]
+}
