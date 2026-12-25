@@ -1,0 +1,59 @@
+{
+  "level": "B1",
+  "title": "Indirekte Fragen",
+  "description": "Bilde höfliche Fragen mit Fragewort oder ob.",
+  "rule": "In indirekten Fragen steht das konjugierte Verb am Ende. Ja/Nein-Fragen werden mit „ob“ eingeleitet.",
+  "tip": "Nach „Ich möchte wissen“ folgt ein Nebensatz.",
+  "questions": [
+    {
+      "sentence": "Wo der Bahnhof ___, weiß ich nicht.",
+      "options": [
+        "ist",
+        "ist er",
+        "sein"
+      ],
+      "answer": "ist",
+      "explanation": "Das Verb steht am Ende der indirekten Frage."
+    },
+    {
+      "sentence": "Ich möchte wissen, ___ du Zeit hast.",
+      "options": [
+        "ob",
+        "wann",
+        "wo"
+      ],
+      "answer": "ob",
+      "explanation": "Bei einer Ja/Nein-Frage verwendet man „ob“."
+    },
+    {
+      "sentence": "Weißt du, wann der Zug ___?",
+      "options": [
+        "abfährt",
+        "fährt ab",
+        "abfahren"
+      ],
+      "answer": "abfährt",
+      "explanation": "Das trennbare Verb bleibt im Nebensatz zusammen."
+    },
+    {
+      "sentence": "Erklären Sie mir, warum der Kurs ___.",
+      "options": [
+        "ausfällt",
+        "fällt aus",
+        "ausfallen"
+      ],
+      "answer": "ausfällt",
+      "explanation": "Das trennbare Verb steht am Ende des Nebensatzes."
+    },
+    {
+      "sentence": "Ich frage mich, wie lange die Fahrt ___.",
+      "options": [
+        "dauert",
+        "dauert sie",
+        "dauern"
+      ],
+      "answer": "dauert",
+      "explanation": "Das Verb „dauert“ steht am Ende."
+    }
+  ]
+}
