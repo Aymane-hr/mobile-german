@@ -1,0 +1,59 @@
+{
+  "level": "B2",
+  "title": "Nominalisierung von Verben",
+  "description": "Verwende Verben als Nomen und achte auf Großschreibung.",
+  "rule": "Bei der Nominalisierung wird ein Verb als Nomen verwendet und großgeschrieben: beim Lesen, nach dem Essen, zum Lernen.",
+  "tip": "Nach „beim“ steht oft der nominalisierte Infinitiv mit -en.",
+  "questions": [
+    {
+      "sentence": "Beim ___ höre ich Musik.",
+      "options": [
+        "Lernen",
+        "lernen",
+        "gelernt"
+      ],
+      "answer": "Lernen",
+      "explanation": "Nach „beim“ wird der nominalisierte Infinitiv großgeschrieben."
+    },
+    {
+      "sentence": "Nach dem ___ gingen alle nach Hause.",
+      "options": [
+        "Essen",
+        "essen",
+        "gegessen"
+      ],
+      "answer": "Essen",
+      "explanation": "„Essen“ ist hier ein Nomen."
+    },
+    {
+      "sentence": "Das regelmäßige ___ ist wichtig.",
+      "options": [
+        "Üben",
+        "üben",
+        "geübt"
+      ],
+      "answer": "Üben",
+      "explanation": "Der nominalisierte Infinitiv steht als Subjekt."
+    },
+    {
+      "sentence": "Vor dem ___ wasche ich die Hände.",
+      "options": [
+        "Kochen",
+        "kochen",
+        "gekocht"
+      ],
+      "answer": "Kochen",
+      "explanation": "Nach „vor dem“ steht hier ein Nomen."
+    },
+    {
+      "sentence": "Er hat Spaß am ___.",
+      "options": [
+        "Schwimmen",
+        "schwimmen",
+        "geschwommen"
+      ],
+      "answer": "Schwimmen",
+      "explanation": "Die feste Verbindung lautet „Spaß am Schwimmen“."
+    }
+  ]
+}
