@@ -1,0 +1,59 @@
+{
+  "level": "B2",
+  "title": "Passiv mit Modalverben",
+  "description": "Bilde Passivsätze mit müssen, können und sollen.",
+  "rule": "Das Vorgangspassiv mit Modalverb wird mit Modalverb + Partizip II + werden im Infinitiv gebildet.",
+  "tip": "Das Modalverb wird konjugiert; „werden“ steht am Satzende.",
+  "questions": [
+    {
+      "sentence": "Der Bericht muss heute ___.",
+      "options": [
+        "geschrieben werden",
+        "werden geschrieben",
+        "geschrieben wird"
+      ],
+      "answer": "geschrieben werden",
+      "explanation": "Nach „muss“ folgen Partizip II und „werden“."
+    },
+    {
+      "sentence": "Die Daten können online ___ werden.",
+      "options": [
+        "gespeichert",
+        "speichern",
+        "gespeichert sein"
+      ],
+      "answer": "gespeichert",
+      "explanation": "Das Partizip II steht vor „werden“."
+    },
+    {
+      "sentence": "Die Regeln sollen ___ werden.",
+      "options": [
+        "beachtet",
+        "beachten",
+        "beachteten"
+      ],
+      "answer": "beachtet",
+      "explanation": "Das Partizip II lautet „beachtet“."
+    },
+    {
+      "sentence": "Die Rechnung muss ___ werden.",
+      "options": [
+        "bezahlt",
+        "bezahlen",
+        "bezahlt ist"
+      ],
+      "answer": "bezahlt",
+      "explanation": "Die Passivkonstruktion lautet „muss bezahlt werden“."
+    },
+    {
+      "sentence": "Hier darf nicht ___ werden.",
+      "options": [
+        "geraucht",
+        "rauchen",
+        "geraucht sein"
+      ],
+      "answer": "geraucht",
+      "explanation": "Unpersönliches Passiv: „Es darf nicht geraucht werden“."
+    }
+  ]
+}
