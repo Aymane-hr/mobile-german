@@ -1,0 +1,59 @@
+{
+  "level": "B1",
+  "title": "Damit oder um … zu",
+  "description": "Formuliere Ziele und Absichten mit passenden Konstruktionen.",
+  "rule": "„Um … zu“ passt normalerweise bei gleichem Subjekt. „Damit“ wird verwendet, wenn die Subjekte unterschiedlich sind.",
+  "tip": "Vergleiche die Subjekte in beiden Teilsätzen.",
+  "questions": [
+    {
+      "sentence": "Ich lerne viel, ___ die Prüfung zu bestehen.",
+      "options": [
+        "um",
+        "damit",
+        "weil"
+      ],
+      "answer": "um",
+      "explanation": "Das Subjekt bleibt „ich“; deshalb passt „um … zu“."
+    },
+    {
+      "sentence": "Ich spreche langsam, ___ du mich verstehst.",
+      "options": [
+        "damit",
+        "um",
+        "obwohl"
+      ],
+      "answer": "damit",
+      "explanation": "Die Subjekte sind verschieden: ich spreche, du verstehst."
+    },
+    {
+      "sentence": "Sie spart Geld, ___ ein Auto zu kaufen.",
+      "options": [
+        "um",
+        "damit",
+        "dass"
+      ],
+      "answer": "um",
+      "explanation": "Das Subjekt bleibt „sie“."
+    },
+    {
+      "sentence": "Der Lehrer erklärt es, ___ alle es verstehen.",
+      "options": [
+        "damit",
+        "um",
+        "weil"
+      ],
+      "answer": "damit",
+      "explanation": "Lehrer und Lernende sind unterschiedliche Subjekte."
+    },
+    {
+      "sentence": "Wir fahren früh los, ___ pünktlich anzukommen.",
+      "options": [
+        "um",
+        "damit",
+        "ob"
+      ],
+      "answer": "um",
+      "explanation": "Das Subjekt ist in beiden Handlungen „wir“."
+    }
+  ]
+}
