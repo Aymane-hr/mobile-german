@@ -1,0 +1,59 @@
+{
+  "level": "B2",
+  "title": "Konjunktiv I in der indirekten Rede",
+  "description": "Erkenne typische Formen der indirekten Rede.",
+  "rule": "Der Konjunktiv I gibt Aussagen anderer Personen indirekt wieder: Er sagt, er sei krank.",
+  "tip": "Wichtige Formen: sein → sei, haben → habe, werden → werde.",
+  "questions": [
+    {
+      "sentence": "Der Sprecher sagt, er ___ verhindert.",
+      "options": [
+        "sei",
+        "ist",
+        "war"
+      ],
+      "answer": "sei",
+      "explanation": "Konjunktiv I von „sein“ bei „er“ lautet „sei“."
+    },
+    {
+      "sentence": "Die Ministerin erklärt, sie ___ neue Maßnahmen.",
+      "options": [
+        "plane",
+        "plant",
+        "plante"
+      ],
+      "answer": "plane",
+      "explanation": "Konjunktiv I von „planen“ lautet „plane“."
+    },
+    {
+      "sentence": "Der Zeuge berichtet, er ___ nichts gesehen.",
+      "options": [
+        "habe",
+        "hat",
+        "hatte"
+      ],
+      "answer": "habe",
+      "explanation": "Konjunktiv I von „haben“ lautet „habe“."
+    },
+    {
+      "sentence": "Die Firma teilt mit, sie ___ expandieren.",
+      "options": [
+        "werde",
+        "wird",
+        "würde"
+      ],
+      "answer": "werde",
+      "explanation": "Konjunktiv I von „werden“ lautet „werde“."
+    },
+    {
+      "sentence": "Die Expertin sagt, die Lage ___ stabil.",
+      "options": [
+        "sei",
+        "ist",
+        "war"
+      ],
+      "answer": "sei",
+      "explanation": "„Sei“ ist die Konjunktiv-I-Form von „sein“."
+    }
+  ]
+}
