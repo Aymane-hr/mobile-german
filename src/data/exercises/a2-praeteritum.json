@@ -1,0 +1,59 @@
+{
+  "level": "A2",
+  "title": "Präteritum: haben, sein und Modalverben",
+  "description": "Trainiere häufige Vergangenheitsformen.",
+  "rule": "„Haben“ und „sein“ sowie Modalverben werden im Alltag oft im Präteritum verwendet: hatte, war, konnte, musste.",
+  "tip": "Bei Modalverben steht das Vollverb im Infinitiv am Satzende.",
+  "questions": [
+    {
+      "sentence": "Gestern ___ ich sehr müde.",
+      "options": [
+        "war",
+        "bin",
+        "gewesen"
+      ],
+      "answer": "war",
+      "explanation": "Das Präteritum von „sein“ bei „ich“ lautet „war“."
+    },
+    {
+      "sentence": "Als Kind ___ er einen Hund.",
+      "options": [
+        "hatte",
+        "hat",
+        "haben"
+      ],
+      "answer": "hatte",
+      "explanation": "Das Präteritum von „haben“ bei „er“ lautet „hatte“."
+    },
+    {
+      "sentence": "Wir ___ lange arbeiten.",
+      "options": [
+        "mussten",
+        "müssen",
+        "gemusst"
+      ],
+      "answer": "mussten",
+      "explanation": "Das Präteritum von „müssen“ bei „wir“ lautet „mussten“."
+    },
+    {
+      "sentence": "Sie ___ gut schwimmen.",
+      "options": [
+        "konnte",
+        "kann",
+        "gekonnt"
+      ],
+      "answer": "konnte",
+      "explanation": "Das Präteritum von „können“ bei „sie“ lautet „konnte“."
+    },
+    {
+      "sentence": "Ich ___ früher Arzt werden.",
+      "options": [
+        "wollte",
+        "will",
+        "gewollt"
+      ],
+      "answer": "wollte",
+      "explanation": "Das Präteritum von „wollen“ bei „ich“ lautet „wollte“."
+    }
+  ]
+}
