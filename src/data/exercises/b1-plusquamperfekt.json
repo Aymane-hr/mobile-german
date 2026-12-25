@@ -1,0 +1,59 @@
+{
+  "level": "B1",
+  "title": "Plusquamperfekt",
+  "description": "Beschreibe, was vor einem anderen Ereignis passiert war.",
+  "rule": "Das Plusquamperfekt bildet man mit „hatte“ oder „war“ im Präteritum und dem Partizip II.",
+  "tip": "Bei Verben der Bewegung steht häufig „sein“.",
+  "questions": [
+    {
+      "sentence": "Als ich ankam, ___ der Film schon ___.",
+      "options": [
+        "hatte … begonnen",
+        "war … beginnen",
+        "hat … begonnen"
+      ],
+      "answer": "hatte … begonnen",
+      "explanation": "„Beginnen“ bildet das Plusquamperfekt mit „hatte“ + Partizip II."
+    },
+    {
+      "sentence": "Sie war müde, weil sie schlecht ___.",
+      "options": [
+        "geschlafen hatte",
+        "hat geschlafen",
+        "schlafen hatte"
+      ],
+      "answer": "geschlafen hatte",
+      "explanation": "Im Nebensatz steht „hatte“ am Ende."
+    },
+    {
+      "sentence": "Nachdem wir gegessen ___, gingen wir los.",
+      "options": [
+        "hatten",
+        "haben",
+        "waren"
+      ],
+      "answer": "hatten",
+      "explanation": "„Essen“ bildet das Plusquamperfekt mit „hatten“."
+    },
+    {
+      "sentence": "Er ___ schon nach Hause gegangen.",
+      "options": [
+        "war",
+        "hatte",
+        "ist"
+      ],
+      "answer": "war",
+      "explanation": "„Gehen“ bildet das Plusquamperfekt mit „war“."
+    },
+    {
+      "sentence": "Ich konnte nicht zahlen, weil ich Geld ___.",
+      "options": [
+        "vergessen hatte",
+        "hatte vergessen",
+        "vergesse"
+      ],
+      "answer": "vergessen hatte",
+      "explanation": "Im Nebensatz steht die Verbgruppe am Ende."
+    }
+  ]
+}
