@@ -1,0 +1,59 @@
+{
+  "level": "A2",
+  "title": "Reflexive Verben",
+  "description": "Übe reflexive Pronomen im Akkusativ und Dativ.",
+  "rule": "Reflexive Verben verwenden ein Reflexivpronomen. Bei einem zusätzlichen Akkusativobjekt steht das Reflexivpronomen häufig im Dativ.",
+  "tip": "Frage, ob bereits ein Akkusativobjekt im Satz steht.",
+  "questions": [
+    {
+      "sentence": "Ich interessiere ___ für Technik.",
+      "options": [
+        "mich",
+        "mir",
+        "dich"
+      ],
+      "answer": "mich",
+      "explanation": "„Sich interessieren für“ verlangt Akkusativ."
+    },
+    {
+      "sentence": "Du musst ___ ausruhen.",
+      "options": [
+        "dich",
+        "dir",
+        "sich"
+      ],
+      "answer": "dich",
+      "explanation": "Bei „sich ausruhen“ steht das Reflexivpronomen im Akkusativ."
+    },
+    {
+      "sentence": "Ich ziehe ___ eine Jacke an.",
+      "options": [
+        "mir",
+        "mich",
+        "mein"
+      ],
+      "answer": "mir",
+      "explanation": "„Eine Jacke“ ist das Akkusativobjekt; deshalb steht „mir“ im Dativ."
+    },
+    {
+      "sentence": "Wir freuen ___ auf den Urlaub.",
+      "options": [
+        "uns",
+        "unser",
+        "euch"
+      ],
+      "answer": "uns",
+      "explanation": "Bei „wir“ lautet das Reflexivpronomen „uns“."
+    },
+    {
+      "sentence": "Ihr müsst ___ beeilen.",
+      "options": [
+        "euch",
+        "uns",
+        "sich"
+      ],
+      "answer": "euch",
+      "explanation": "Bei „ihr“ lautet das Reflexivpronomen „euch“."
+    }
+  ]
+}
