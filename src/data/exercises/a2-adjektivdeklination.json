@@ -1,0 +1,59 @@
+{
+  "level": "A2",
+  "title": "Adjektivdeklination mit bestimmtem Artikel",
+  "description": "Wähle die richtige Adjektivendung nach der, die oder das.",
+  "rule": "Nach dem bestimmten Artikel bekommt das Adjektiv meist -e oder -en. Im Dativ steht sehr häufig -en.",
+  "tip": "Prüfe zuerst Kasus und Genus des Nomens.",
+  "questions": [
+    {
+      "sentence": "Der ___ Mann hilft mir.",
+      "options": [
+        "freundliche",
+        "freundlichen",
+        "freundlicher"
+      ],
+      "answer": "freundliche",
+      "explanation": "Maskulin Nominativ nach „der“: Endung -e."
+    },
+    {
+      "sentence": "Ich sehe den ___ Hund.",
+      "options": [
+        "kleinen",
+        "kleine",
+        "kleiner"
+      ],
+      "answer": "kleinen",
+      "explanation": "Maskulin Akkusativ nach „den“: Endung -en."
+    },
+    {
+      "sentence": "Sie spricht mit der ___ Lehrerin.",
+      "options": [
+        "neuen",
+        "neue",
+        "neuer"
+      ],
+      "answer": "neuen",
+      "explanation": "Feminin Dativ nach „der“: Endung -en."
+    },
+    {
+      "sentence": "Das ___ Kind spielt.",
+      "options": [
+        "müde",
+        "müden",
+        "müder"
+      ],
+      "answer": "müde",
+      "explanation": "Neutrum Nominativ nach „das“: Endung -e."
+    },
+    {
+      "sentence": "Wir besuchen die ___ Nachbarn.",
+      "options": [
+        "alten",
+        "alte",
+        "altes"
+      ],
+      "answer": "alten",
+      "explanation": "Plural Akkusativ nach „die“: Endung -en."
+    }
+  ]
+}
