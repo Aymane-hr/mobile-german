@@ -1,0 +1,59 @@
+{
+  "level": "A1",
+  "title": "Uhrzeit und Tageszeiten",
+  "description": "Wiederhole Uhrzeiten und typische Zeitangaben.",
+  "rule": "Vor einer genauen Uhrzeit steht „um“. Tageszeiten verwendet man oft mit „am“; die feste Form lautet „in der Nacht“.",
+  "tip": "Merke: um + Uhrzeit, am + Tageszeit.",
+  "questions": [
+    {
+      "sentence": "Der Zug fährt ___ 7 Uhr ab.",
+      "options": [
+        "um",
+        "am",
+        "in"
+      ],
+      "answer": "um",
+      "explanation": "Vor einer konkreten Uhrzeit steht „um“."
+    },
+    {
+      "sentence": "Ich trinke ___ Morgen Kaffee.",
+      "options": [
+        "am",
+        "um",
+        "in"
+      ],
+      "answer": "am",
+      "explanation": "Es heißt „am Morgen“."
+    },
+    {
+      "sentence": "Der Film beginnt ___ Abend.",
+      "options": [
+        "am",
+        "um",
+        "zu"
+      ],
+      "answer": "am",
+      "explanation": "Es heißt „am Abend“."
+    },
+    {
+      "sentence": "Wir schlafen ___ der Nacht.",
+      "options": [
+        "in",
+        "am",
+        "um"
+      ],
+      "answer": "in",
+      "explanation": "Die feste Verbindung lautet „in der Nacht“."
+    },
+    {
+      "sentence": "Der Termin ist ___ Montag.",
+      "options": [
+        "am",
+        "um",
+        "in"
+      ],
+      "answer": "am",
+      "explanation": "Bei Wochentagen verwendet man „am“."
+    }
+  ]
+}
