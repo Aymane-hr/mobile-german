@@ -1,0 +1,59 @@
+{
+  "level": "A1",
+  "title": "Satzstellung: Verb auf Position 2",
+  "description": "Trainiere die Wortstellung in deutschen Hauptsätzen.",
+  "rule": "Im Aussagesatz steht das konjugierte Verb auf Position 2. Beginnt der Satz mit einer Zeitangabe, folgt danach das Verb und dann das Subjekt.",
+  "tip": "Zähle Satzteile: Heute (1) lerne (2) ich Deutsch.",
+  "questions": [
+    {
+      "sentence": "Heute ___ ich Deutsch.",
+      "options": [
+        "lerne",
+        "ich lerne",
+        "lernen"
+      ],
+      "answer": "lerne",
+      "explanation": "Nach der Zeitangabe steht das Verb auf Position 2."
+    },
+    {
+      "sentence": "Am Wochenende ___ wir Freunde.",
+      "options": [
+        "besuchen",
+        "wir besuchen",
+        "besucht"
+      ],
+      "answer": "besuchen",
+      "explanation": "Das Verb folgt direkt auf die Zeitangabe."
+    },
+    {
+      "sentence": "Meine Schwester ___ in Fès.",
+      "options": [
+        "arbeitet",
+        "arbeiten",
+        "arbeitest"
+      ],
+      "answer": "arbeitet",
+      "explanation": "Bei „meine Schwester“ verwendet man „arbeitet“."
+    },
+    {
+      "sentence": "Um acht Uhr ___ der Zug ab.",
+      "options": [
+        "fährt",
+        "fahren",
+        "fährst"
+      ],
+      "answer": "fährt",
+      "explanation": "Das Verb steht nach der vorangestellten Zeitangabe."
+    },
+    {
+      "sentence": "Morgen ___ mein Vater nach Rabat.",
+      "options": [
+        "fährt",
+        "fahre",
+        "fahren"
+      ],
+      "answer": "fährt",
+      "explanation": "Bei „mein Vater“ lautet die Form „fährt“."
+    }
+  ]
+}
