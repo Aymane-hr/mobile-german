@@ -1,0 +1,59 @@
+{
+  "level": "B1",
+  "title": "Obwohl und trotzdem",
+  "description": "Drücke Gegensätze mit Nebensatz und Hauptsatz aus.",
+  "rule": "„Obwohl“ leitet einen Nebensatz ein; das Verb steht am Ende. „Trotzdem“ steht im Hauptsatz und das Verb bleibt auf Position 2.",
+  "tip": "Nach „obwohl“ kommt das Verb ans Ende; nach „trotzdem“ folgt das Verb direkt.",
+  "questions": [
+    {
+      "sentence": "___ es regnet, gehen wir spazieren.",
+      "options": [
+        "Obwohl",
+        "Trotzdem",
+        "Deshalb"
+      ],
+      "answer": "Obwohl",
+      "explanation": "„Obwohl“ leitet den Gegensatz als Nebensatz ein."
+    },
+    {
+      "sentence": "Es regnet. ___ gehen wir spazieren.",
+      "options": [
+        "Obwohl",
+        "Trotzdem",
+        "Weil"
+      ],
+      "answer": "Trotzdem",
+      "explanation": "„Trotzdem“ steht hier auf Position 1 im Hauptsatz."
+    },
+    {
+      "sentence": "Obwohl er krank ___, arbeitet er.",
+      "options": [
+        "ist",
+        "sein",
+        "warum"
+      ],
+      "answer": "ist",
+      "explanation": "Im obwohl-Nebensatz steht das Verb am Ende."
+    },
+    {
+      "sentence": "Sie hat wenig Zeit. Trotzdem ___ sie uns.",
+      "options": [
+        "besucht",
+        "sie besucht",
+        "besuchen"
+      ],
+      "answer": "besucht",
+      "explanation": "Nach „trotzdem“ auf Position 1 folgt das Verb auf Position 2."
+    },
+    {
+      "sentence": "Obwohl ich müde bin, ___ ich weiter.",
+      "options": [
+        "lerne",
+        "ich lerne",
+        "lernen"
+      ],
+      "answer": "lerne",
+      "explanation": "Nach dem Nebensatz steht das Verb im Hauptsatz auf Position 2."
+    }
+  ]
+}
