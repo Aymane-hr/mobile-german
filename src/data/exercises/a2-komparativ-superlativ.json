@@ -1,0 +1,59 @@
+{
+  "level": "A2",
+  "title": "Komparativ und Superlativ",
+  "description": "Vergleiche Dinge und Personen mit passenden Adjektivformen.",
+  "rule": "Der Komparativ wird oft mit -er gebildet und steht häufig mit „als“. Der Superlativ steht prädikativ mit „am … -sten“.",
+  "tip": "Bei manchen kurzen Adjektiven gibt es einen Umlaut: alt – älter – am ältesten.",
+  "questions": [
+    {
+      "sentence": "Mein Bruder ist ___ als ich.",
+      "options": [
+        "größer",
+        "groß",
+        "am größten"
+      ],
+      "answer": "größer",
+      "explanation": "Mit „als“ steht hier der Komparativ."
+    },
+    {
+      "sentence": "Heute ist es ___ als gestern.",
+      "options": [
+        "kälter",
+        "am kältesten",
+        "kalt"
+      ],
+      "answer": "kälter",
+      "explanation": "„Kälter“ ist der Komparativ von „kalt“."
+    },
+    {
+      "sentence": "Sara läuft von allen ___.",
+      "options": [
+        "am schnellsten",
+        "schneller",
+        "schnell"
+      ],
+      "answer": "am schnellsten",
+      "explanation": "Der prädikative Superlativ lautet „am schnellsten“."
+    },
+    {
+      "sentence": "Der Zug ist ___ als der Bus.",
+      "options": [
+        "bequemer",
+        "am bequemsten",
+        "bequem"
+      ],
+      "answer": "bequemer",
+      "explanation": "„Bequem“ bildet den Komparativ mit -er."
+    },
+    {
+      "sentence": "Das ist die ___ Aufgabe.",
+      "options": [
+        "leichteste",
+        "leichter",
+        "am leicht"
+      ],
+      "answer": "leichteste",
+      "explanation": "Vor einem Nomen verwendet man „die leichteste Aufgabe“."
+    }
+  ]
+}
