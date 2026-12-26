@@ -3,12 +3,14 @@ import type { Exercise } from "../types/exercise";
 
 interface Props {
   exercise: Exercise;
+  slug: string;
+  nextSlug: string;
 }
 
-const { exercise } = Astro.props;
+const { exercise, slug, nextSlug } = Astro.props;
 ---
 
-<section class="quiz" data-quiz data-total={exercise.questions.length} aria-label="Interaktive Übung">
+<section class="quiz" data-quiz data-slug={slug} data-total={exercise.questions.length} aria-label="Interaktive Übung">
   <div class="quiz-toolbar" aria-label="Lernfortschritt">
     <span class="quiz-toolbar-label">Dein Fortschritt</span>
     <span class="quiz-score" data-score aria-live="polite">Score: 0 / {exercise.questions.length}</span>
@@ -52,6 +54,8 @@ const { exercise } = Astro.props;
     <p class="result-message" data-result-message></p>
     <p class="result-score" data-result-score></p>
     <button class="button-primary" type="button" data-retry>Noch einmal üben</button>
+    <button class="button-secondary" type="button" data-retry-wrong>Nur Fehler wiederholen</button>
+    <a class="button-secondary" href={`/uebungen/${nextSlug}/`}>Nächste Übung</a>
   </div>
 </section>
 
@@ -72,7 +76,10 @@ const { exercise } = Astro.props;
       const resultScore = quiz.querySelector<HTMLElement>("[data-result-score]");
       const retryButton = quiz.querySelector<HTMLButtonElement>("[data-retry]");
 
+      const retryWrong = quiz.querySelector<HTMLButtonElement>("[data-retry-wrong]");
+
       if (
+        !retryWrong ||
         !scoreElement ||
         !progress ||
         !progressBar ||
@@ -110,12 +117,14 @@ const { exercise } = Astro.props;
         });
       };
 
-      const resetQuiz = () => {
+      const resetQuiz = (onlyWrong = false) => {
         shuffleOptions();
-        answered = 0;
-        score = 0;
+        if (!onlyWrong) score = 0;
+        answered = score;
         result.hidden = true;
         questions.forEach((question) => {
+          question.hidden = onlyWrong && question.dataset.right === "true";
+          if (question.hidden) return;
           question.dataset.answered = "false";
           question.querySelectorAll<HTMLButtonElement>("[data-option]").forEach((button) => {
             button.disabled = false;
@@ -145,6 +154,7 @@ const { exercise } = Astro.props;
             answered += 1;
             const isCorrect = button.dataset.option === correctAnswer;
             if (isCorrect) score += 1;
+            question.dataset.right = String(isCorrect);
 
             buttons.forEach((option) => {
               option.disabled = true;
@@ -170,6 +180,13 @@ const { exercise } = Astro.props;
                     ? "Du bist auf einem guten Weg. Übung macht den Meister!"
                     : "Lies dir die Erklärungen in Ruhe durch und versuch es gleich noch einmal.";
               resultScore.textContent = `Du hast ${score} von ${total} Fragen richtig (${percentage} %).`;
+              retryWrong.hidden = score === total;
+              try {
+                const best = JSON.parse(localStorage.getItem("dk-progress") ?? "{}");
+                const key = quiz.dataset.slug ?? "";
+                best[key] = Math.max(score, best[key] ?? 0);
+                localStorage.setItem("dk-progress", JSON.stringify(best));
+              } catch {}
               result.hidden = false;
               result.scrollIntoView({ behavior: "smooth", block: "nearest" });
             }
@@ -178,7 +195,8 @@ const { exercise } = Astro.props;
       });
 
       shuffleOptions();
-      retryButton.addEventListener("click", resetQuiz);
+      retryButton.addEventListener("click", () => resetQuiz());
+      retryWrong.addEventListener("click", () => resetQuiz(true));
     });
   }
 

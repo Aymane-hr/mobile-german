@@ -53,9 +53,14 @@ const exercises = Object.entries(exerciseModules)
           </div>
           <p>Kurze, praktische Übungen helfen dir, Grammatik Schritt für Schritt im Alltag anzuwenden.</p>
         </div>
+        <div class="level-links level-filter" role="group" aria-label="Nach Niveau filtern">
+          {["Alle", "A1", "A2", "B1", "B2"].map((level) => (
+            <button type="button" class="level-link" data-filter={level} aria-pressed={level === "Alle" ? "true" : "false"}>{level}</button>
+          ))}
+        </div>
         <div class="exercise-grid">
           {exercises.map((exercise) => (
-            <a class="exercise-card" href={`/uebungen/${exercise.slug}/`}>
+            <a class="exercise-card" href={`/uebungen/${exercise.slug}/`} data-level={exercise.level} data-slug={exercise.slug} data-total={exercise.questions.length}>
               <div class="exercise-card-top">
                 <span class="level-badge">{exercise.level}</span>
                 <span class="duration">{exercise.questions.length} Fragen · ca. 3 Min.</span>
@@ -96,4 +101,24 @@ const exercises = Object.entries(exerciseModules)
       </div>
     </section>
   </main>
+  <script>
+    const cards = document.querySelectorAll<HTMLElement>(".exercise-card");
+    const filters = document.querySelectorAll<HTMLButtonElement>("[data-filter]");
+    filters.forEach((button) => {
+      button.addEventListener("click", () => {
+        const level = button.dataset.filter;
+        filters.forEach((other) => other.setAttribute("aria-pressed", String(other === button)));
+        cards.forEach((card) => (card.hidden = level !== "Alle" && card.dataset.level !== level));
+      });
+    });
+
+    try {
+      const best = JSON.parse(localStorage.getItem("dk-progress") ?? "{}");
+      cards.forEach((card) => {
+        const score = best[card.dataset.slug ?? ""];
+        const link = card.querySelector(".card-link");
+        if (typeof score === "number" && link) link.textContent = `✓ ${score}/${card.dataset.total} – noch einmal üben`;
+      });
+    } catch {}
+  </script>
 </BaseLayout>

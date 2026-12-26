@@ -929,3 +929,22 @@ a:focus-visible {
     transition-duration: 0.01ms !important;
   }
 }
+
+.level-filter {
+  margin: 0 0 18px;
+}
+
+.level-filter .level-link {
+  cursor: pointer;
+}
+
+.level-link[aria-pressed="true"] {
+  border-color: var(--green);
+  background: var(--green);
+  color: white;
+}
+
+.result-card .button-primary,
+.result-card .button-secondary {
+  margin: 4px;
+}

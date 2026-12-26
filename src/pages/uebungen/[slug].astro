@@ -26,6 +26,8 @@ const { exercise, allExercises } = Astro.props as {
 
 const slug = Astro.params.slug ?? "";
 const relatedExercises = allExercises.filter((item) => item.slug !== slug);
+const ordered = [...allExercises].sort((a, b) => a.level.localeCompare(b.level) || a.title.localeCompare(b.title, "de"));
+const nextSlug = ordered[(ordered.findIndex((item) => item.slug === slug) + 1) % ordered.length]!.slug;
 const title = `${exercise.title} – Deutschübung ${exercise.level} | deutsch klar`;
 const description = `${exercise.description} ${exercise.rule}`;
 const canonicalPath = `/uebungen/${slug}/`;
@@ -72,7 +74,7 @@ const learningResourceSchema = {
         </div>
       </section>
 
-      <Quiz exercise={exercise} />
+      <Quiz exercise={exercise} slug={slug} nextSlug={nextSlug} />
       <!-- AdSense Unit -->
 
       <section class="related" aria-labelledby="related-heading">
