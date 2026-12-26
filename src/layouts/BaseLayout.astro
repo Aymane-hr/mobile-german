@@ -6,6 +6,8 @@ interface Props {
   description: string;
   canonicalPath?: string;
   ogType?: "website" | "article";
+  noindex?: boolean;
+  schemaJson?: Record<string, unknown>;
 }
 
 const {
@@ -13,6 +15,8 @@ const {
   description,
   canonicalPath = Astro.url.pathname,
   ogType = "website",
+  noindex = false,
+  schemaJson,
 } = Astro.props;
 const canonicalUrl = new URL(canonicalPath, Astro.site ?? Astro.url).toString();
 ---
@@ -24,7 +28,7 @@ const canonicalUrl = new URL(canonicalPath, Astro.site ?? Astro.url).toString();
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="generator" content={Astro.generator} />
     <meta name="description" content={description} />
-    <meta name="robots" content="index, follow" />
+    <meta name="robots" content={noindex ? "noindex, follow" : "index, follow"} />
     <link rel="canonical" href={canonicalUrl} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta property="og:type" content={ogType} />
@@ -34,6 +38,12 @@ const canonicalUrl = new URL(canonicalPath, Astro.site ?? Astro.url).toString();
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonicalUrl} />
     <meta name="theme-color" content="#fbfcfa" />
+    {schemaJson && (
+      <script
+        type="application/ld+json"
+        set:html={JSON.stringify(schemaJson).replace(/</g, "\\u003c")}
+      />
+    )}
     <title>{title}</title>
   </head>
   <body>
@@ -55,6 +65,12 @@ const canonicalUrl = new URL(canonicalPath, Astro.site ?? Astro.url).toString();
         <p><a class="footer-brand" href="/">deutsch klar</a> · Deutsch üben, Schritt für Schritt.</p>
         <p>Gratis lernen. In deinem Tempo.</p>
       </div>
+      <nav class="shell footer-nav" aria-label="Weitere Informationen">
+        <a href="/ueber-uns/">Über uns</a>
+        <a href="/kontakt/">Kontakt</a>
+        <a href="/datenschutz/">Datenschutz</a>
+        <a href="/impressum/">Impressum</a>
+      </nav>
       <!-- AdSense Unit -->
     </footer>
   </body>

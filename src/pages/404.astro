@@ -1,0 +1,32 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout
+  title="Seite nicht gefunden | deutsch klar"
+  description="Diese Seite wurde leider nicht gefunden. Entdecke kostenlose Deutschübungen für A1 bis B2."
+  noindex={true}
+>
+  <main class="page-main">
+    <div class="shell content-page">
+      <header class="exercise-intro">
+        <span class="level-badge">404</span>
+        <h1>Seite nicht gefunden</h1>
+        <p>Diese Seite gibt es leider nicht (mehr). Vielleicht findest du hier eine passende Übung.</p>
+      </header>
+
+      <a class="button-primary" href="/">Zur Startseite <span aria-hidden="true">→</span></a>
+
+      <section class="content-card" aria-labelledby="levels-heading">
+        <h2 id="levels-heading">Übungen nach Niveau</h2>
+        <p>Wähle ein Niveau und starte direkt mit einer Grammatikübung.</p>
+        <nav class="level-links" aria-label="Übungen nach Sprachniveau">
+          <a class="level-link" href="/uebungen/a1-artikel/">A1 <span aria-hidden="true">→</span></a>
+          <a class="level-link" href="/uebungen/a2-dativ/">A2 <span aria-hidden="true">→</span></a>
+          <a class="level-link" href="/uebungen/b1-passiv/">B1 <span aria-hidden="true">→</span></a>
+          <a class="level-link" href="/uebungen/b2-konjunktiv1/">B2 <span aria-hidden="true">→</span></a>
+        </nav>
+      </section>
+    </div>
+  </main>
+</BaseLayout>

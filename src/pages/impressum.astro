@@ -1,0 +1,59 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<!-- TODO: Pflichtangaben und rechtliche Anforderungen vor Veröffentlichung für das Ziel-Land prüfen. -->
+<BaseLayout
+  title="Impressum | deutsch klar"
+  description="Anbieter- und Kontaktangaben zu deutsch klar."
+>
+  <main class="page-main">
+    <div class="shell content-page">
+      <nav class="breadcrumb" aria-label="Brotkrumennavigation">
+        <a href="/">Startseite</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Impressum</span>
+      </nav>
+
+      <header class="exercise-intro">
+        <h1>Impressum</h1>
+        <p>Angaben zum Betreiber dieser Website:</p>
+      </header>
+
+      <div class="content-prose">
+        <section>
+          <h2>Betreiber und Kontakt</h2>
+          <address>
+            <strong class="placeholder">[VOLLSTÄNDIGER NAME]</strong><br />
+            <span class="placeholder">[STRASSE UND HAUSNUMMER]</span><br />
+            <span class="placeholder">[PLZ UND ORT]</span><br />
+            <span class="placeholder">[LAND]</span>
+          </address>
+          <p class="contact-details">
+            E-Mail:
+            <a class="placeholder" href="mailto:[E-MAIL-ADRESSE]">[E-MAIL-ADRESSE]</a><br />
+            Telefon (optional): <span class="placeholder">[TELEFONNUMMER]</span>
+          </p>
+        </section>
+
+        <section>
+          <h2>Externe Links</h2>
+          <p>
+            Diese Website kann Links zu externen Angeboten enthalten. Auf deren Inhalte und Datenverarbeitung
+            haben wir nach dem Verlassen dieser Website keinen unmittelbaren Einfluss. Für die Inhalte der
+            verlinkten Seiten sind deren jeweilige Betreiber verantwortlich.
+          </p>
+        </section>
+
+        <section>
+          <h2>Verantwortung für eigene Inhalte</h2>
+          <p>
+            Die Inhalte dieser Website werden mit Sorgfalt erstellt und vor Veröffentlichung geprüft. Bitte
+            ergänze hier die für den Betreiber und das Ziel-Land erforderlichen Angaben zur inhaltlichen
+            Verantwortung und prüfe sie rechtlich, bevor du die Website veröffentlichst.
+          </p>
+        </section>
+      </div>
+    </div>
+  </main>
+</BaseLayout>

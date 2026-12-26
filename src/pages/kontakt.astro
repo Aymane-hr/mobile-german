@@ -1,0 +1,36 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout
+  title="Kontakt | deutsch klar"
+  description="Kontaktiere deutsch klar, um einen Grammatikfehler zu melden oder neue Themen für Deutschübungen vorzuschlagen."
+>
+  <main class="page-main">
+    <div class="shell content-page">
+      <nav class="breadcrumb" aria-label="Brotkrumennavigation">
+        <a href="/">Startseite</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Kontakt</span>
+      </nav>
+
+      <header class="exercise-intro">
+        <p class="eyebrow">Wir freuen uns auf deine Nachricht</p>
+        <h1>Kontakt</h1>
+        <p>Hast du einen Fehler entdeckt oder eine Idee für eine neue Übung? Schreib uns gern eine E-Mail.</p>
+      </header>
+
+      <section class="content-card" aria-labelledby="email-heading">
+        <h2 id="email-heading">Schreib uns</h2>
+        <p>
+          E-Mail:
+          <a class="placeholder" href="mailto:[E-MAIL-ADRESSE]">[E-MAIL-ADRESSE]</a>
+        </p>
+        <p>
+          Bitte ersetze den Platzhalter durch eine erreichbare Adresse, bevor du die Website veröffentlichst.
+          Hinweise zu Grammatikfehlern und Vorschläge für neue Themen sind willkommen.
+        </p>
+      </section>
+    </div>
+  </main>
+</BaseLayout>

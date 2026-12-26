@@ -1,0 +1,128 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<!-- TODO: Vor dem Launch vervollständigen und für Hosting, eingesetzte Dienste und Ziel-Land rechtlich prüfen lassen. -->
+<BaseLayout
+  title="Datenschutzerklärung | deutsch klar"
+  description="Informationen zur Verarbeitung personenbezogener Daten bei der Nutzung von deutsch klar."
+>
+  <main class="page-main">
+    <div class="shell content-page">
+      <nav class="breadcrumb" aria-label="Brotkrumennavigation">
+        <a href="/">Startseite</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Datenschutz</span>
+      </nav>
+
+      <header class="exercise-intro">
+        <h1>Datenschutzerklärung</h1>
+        <p>Bitte lies diese Vorlage vor der Veröffentlichung sorgfältig gegen und ergänze alle markierten Angaben.</p>
+      </header>
+
+      <div class="content-prose">
+        <section>
+          <h2>1. Verantwortliche Stelle</h2>
+          <p>
+            Verantwortlich für die Verarbeitung personenbezogener Daten im Zusammenhang mit dieser Website ist:
+          </p>
+          <ul>
+            <li><strong class="placeholder">[NAME / VERANTWORTLICHER]</strong></li>
+            <li><strong class="placeholder">[ADRESSE]</strong></li>
+            <li>
+              E-Mail:
+              <a class="placeholder" href="mailto:[E-MAIL-ADRESSE]">[E-MAIL-ADRESSE]</a>
+            </li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>2. Allgemeine Hinweise zum Datenschutz</h2>
+          <p>
+            Diese Website stellt statisch ausgelieferte Deutschübungen bereit. Personenbezogene Daten werden
+            verarbeitet, soweit dies beim technischen Aufruf der Website oder bei einer Kontaktaufnahme per
+            E-Mail erforderlich ist. Die konkreten Abläufe hängen auch von der eingesetzten Hosting- und
+            E-Mail-Infrastruktur ab und müssen vor Veröffentlichung ergänzt und geprüft werden.
+          </p>
+          <p>
+            Diese Vorlage ist eine allgemeine Information und keine Rechtsberatung. Sie ersetzt keine Prüfung
+            der tatsächlichen Datenverarbeitung und der für den Betreiber geltenden rechtlichen Anforderungen.
+          </p>
+        </section>
+
+        <section>
+          <h2>3. Server-Protokolldateien</h2>
+          <p>
+            Beim Abruf einer Website können beim Hosting-Anbieter technisch notwendige Server-Protokolle
+            entstehen. Dazu können insbesondere IP-Adresse, Zeitpunkt des Zugriffs, angefragte Adresse,
+            übertragene Datenmenge, Referrer, Browser- und Betriebssystemangaben sowie Statusmeldungen gehören.
+            Welche Daten tatsächlich gespeichert werden, wie lange sie gespeichert bleiben und auf welcher
+            Grundlage dies geschieht, ist mit dem Anbieter zu klären.
+          </p>
+          <p>
+            Hosting-Anbieter: <strong class="placeholder">[HOSTING-ANBIETER]</strong>.
+            Ergänze hier die Angaben zu Protokolldaten, Speicherfristen und Kontaktmöglichkeiten des Anbieters.
+          </p>
+        </section>
+
+        <section>
+          <h2>4. Kontaktaufnahme per E-Mail</h2>
+          <p>
+            Wenn du uns per E-Mail kontaktierst, verarbeiten wir die Angaben aus deiner Nachricht und die
+            dazugehörigen Kontaktdaten, um die Anfrage zu lesen und zu beantworten. Bitte sende keine besonders
+            vertraulichen Informationen, die für deine Anfrage nicht erforderlich sind. Ergänze vor dem Launch,
+            wie lange Nachrichten aufbewahrt werden und wer Zugriff darauf hat.
+          </p>
+        </section>
+
+        <section>
+          <h2>5. Cookies, lokaler Speicher und Nutzungsanalyse</h2>
+          <p>
+            Der aktuelle Anwendungscode verwendet nach derzeitigem Stand keine Cookies, kein localStorage und
+            kein sessionStorage, um Quizantworten oder persönliche Einstellungen zu speichern. Quizfortschritt
+            und Antworten bleiben nur während der geöffneten Seite im Arbeitsspeicher und werden beim Neuladen
+            nicht wiederhergestellt. Der Hosting-Anbieter kann unabhängig davon technische Server-Protokolle
+            führen (siehe Abschnitt 3).
+          </p>
+          <p>
+            Im aktuellen Projektcode ist kein Analyse- oder Trackingdienst eingebunden. Prüfe die tatsächliche
+            Bereitstellung zusätzlich auf Dienste, Skripte oder Funktionen, die durch Hosting, Erweiterungen
+            oder spätere Änderungen hinzukommen.
+          </p>
+        </section>
+
+        <section>
+          <h2>6. Externe Links</h2>
+          <p>
+            Diese Website kann auf externe Websites verlinken. Beim Anklicken verlässt du unser Angebot;
+            für die Verarbeitung deiner Daten auf der Zielseite ist deren Betreiber verantwortlich. Bitte
+            informiere dich dort über die jeweils geltenden Datenschutzhinweise.
+          </p>
+        </section>
+
+        <section>
+          <h2>7. Deine Rechte</h2>
+          <p>
+            Je nach anwendbarem Datenschutzrecht können dir Rechte auf Auskunft, Berichtigung, Löschung,
+            Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch zustehen. Außerdem kann ein
+            Beschwerderecht bei einer zuständigen Datenschutzaufsichtsbehörde bestehen. Für Anfragen oder zur
+            Klärung, welche Rechte im Einzelfall gelten, wende dich an die oben genannte verantwortliche Stelle.
+            Die zuständige Behörde und die konkreten Anforderungen sind vor Veröffentlichung für das Ziel-Land
+            zu prüfen.
+          </p>
+        </section>
+
+        <section class="inactive-notice" aria-labelledby="ads-privacy-heading">
+          <h2 id="ads-privacy-heading">Optionale Hinweise zu Werbung und Einwilligungen – derzeit inaktiv</h2>
+          <p>
+            Derzeit ist in diesem Projekt kein Google AdSense-Code und kein Consent-Management-Dienst
+            eingebunden. Diesen Abschnitt erst aktivieren und konkretisieren, wenn Werbung oder weitere
+            einwilligungsbedürftige Dienste tatsächlich eingesetzt werden. Anbieter, Datenflüsse, Zwecke,
+            Speicherdauer und erforderliche Auswahlmöglichkeiten müssen dann vor der Aktivierung geprüft und
+            transparent beschrieben werden.
+          </p>
+        </section>
+      </div>
+    </div>
+  </main>
+</BaseLayout>

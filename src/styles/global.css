@@ -689,9 +689,129 @@ a:focus-visible {
   margin: 0;
 }
 
+.footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 22px;
+  margin-top: 16px;
+  color: #536159;
+  font-size: 0.84rem;
+}
+
+.footer-nav a:hover,
+.content-prose a:hover {
+  color: var(--green);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .footer-brand {
   color: var(--ink);
   font-weight: 700;
+}
+
+.content-page {
+  max-width: 760px;
+}
+
+.content-page .exercise-intro {
+  margin-bottom: 30px;
+}
+
+.content-prose {
+  display: grid;
+  gap: 16px;
+}
+
+.content-prose > section,
+.content-card {
+  padding: clamp(18px, 4vw, 26px);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: white;
+}
+
+.content-prose h2,
+.content-card h2 {
+  margin: 0 0 10px;
+  font-size: 1.16rem;
+  letter-spacing: -0.035em;
+}
+
+.content-prose h3 {
+  margin: 16px 0 7px;
+  font-size: 1rem;
+}
+
+.content-prose p,
+.content-prose li,
+.content-card p {
+  color: #46534c;
+  font-size: 0.96rem;
+  line-height: 1.75;
+}
+
+.content-prose p,
+.content-card p {
+  margin: 0;
+}
+
+.content-prose p + p,
+.content-prose ul + p {
+  margin-top: 12px;
+}
+
+.content-prose ul {
+  display: grid;
+  gap: 7px;
+  margin: 12px 0 0;
+  padding-left: 22px;
+}
+
+.content-card {
+  margin-top: 20px;
+  border-color: #d7e9dc;
+  background: #f4f9f5;
+}
+
+.content-card p + p {
+  margin-top: 9px;
+}
+
+.placeholder {
+  color: #814900;
+  font-weight: 720;
+}
+
+.page-actions,
+.level-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.level-link {
+  display: inline-flex;
+  min-height: 42px;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 13px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: white;
+  color: var(--green);
+  font-size: 0.9rem;
+  font-weight: 680;
+}
+
+.level-link:hover {
+  border-color: #b9ddc9;
+  background: #f4faf6;
+}
+
+.inactive-notice {
+  border-style: dashed !important;
 }
 
 @media (max-width: 760px) {
@@ -794,6 +914,10 @@ a:focus-visible {
     align-items: flex-start;
     flex-direction: column;
     gap: 9px;
+  }
+
+  .footer-nav {
+    gap: 11px 18px;
   }
 }
 
