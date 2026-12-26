@@ -948,3 +948,11 @@ a:focus-visible {
 .result-card .button-secondary {
   margin: 4px;
 }
+
+.option-button.is-correct::before {
+  content: "✓ ";
+}
+
+.option-button.is-incorrect::before {
+  content: "✗ ";
+}

@@ -25,9 +25,13 @@ const { exercise, allExercises } = Astro.props as {
 };
 
 const slug = Astro.params.slug ?? "";
-const relatedExercises = allExercises.filter((item) => item.slug !== slug);
 const ordered = [...allExercises].sort((a, b) => a.level.localeCompare(b.level) || a.title.localeCompare(b.title, "de"));
-const nextSlug = ordered[(ordered.findIndex((item) => item.slug === slug) + 1) % ordered.length]!.slug;
+const current = ordered.findIndex((item) => item.slug === slug);
+const rotated = [...ordered.slice(current + 1), ...ordered.slice(0, current)];
+const nextSlug = rotated[0]!.slug;
+const relatedExercises = [...rotated]
+  .sort((a, b) => Number(b.level === exercise.level) - Number(a.level === exercise.level))
+  .slice(0, 4);
 const title = `${exercise.title} – Deutschübung ${exercise.level} | deutsch klar`;
 const description = `${exercise.description} ${exercise.rule}`;
 const canonicalPath = `/uebungen/${slug}/`;
