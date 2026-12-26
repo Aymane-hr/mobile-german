@@ -13,9 +13,9 @@
     },
     {
       "sentence": "Sie trinkt morgens gern ___ Kaffee.",
-      "options": ["der", "den", "das"],
-      "answer": "den",
-      "explanation": "„Kaffee“ ist maskulin (der Kaffee). Als Akkusativobjekt zu „trinken“ wird der Artikel zu „den“."
+      "options": ["ein", "einen", "eine"],
+      "answer": "einen",
+      "explanation": "„Kaffee“ ist maskulin (der Kaffee). Als Akkusativobjekt zu „trinken“ heißt es „einen“."
     },
     {
       "sentence": "Wir haben ___ neues Auto.",

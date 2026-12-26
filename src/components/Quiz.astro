@@ -97,7 +97,21 @@ const { exercise } = Astro.props;
         progressBar.style.width = `${(answered / total) * 100}%`;
       };
 
+      const shuffleOptions = () => {
+        questions.forEach((question) => {
+          const list = question.querySelector(".option-list");
+          if (!list) return;
+          const items = Array.from(list.children);
+          for (let i = items.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [items[i], items[j]] = [items[j]!, items[i]!];
+          }
+          list.append(...items);
+        });
+      };
+
       const resetQuiz = () => {
+        shuffleOptions();
         answered = 0;
         score = 0;
         result.hidden = true;
@@ -107,8 +121,7 @@ const { exercise } = Astro.props;
             button.disabled = false;
             button.classList.remove("is-correct", "is-incorrect");
           });
-          const blank = question.querySelector<HTMLElement>("[data-blank]");
-          if (blank) blank.textContent = "___";
+          question.querySelectorAll<HTMLElement>("[data-blank]").forEach((blank) => (blank.textContent = "___"));
           const explanation = question.querySelector<HTMLElement>("[data-explanation]");
           if (explanation) explanation.hidden = true;
         });
@@ -118,10 +131,10 @@ const { exercise } = Astro.props;
       questions.forEach((question) => {
         const correctAnswer = question.dataset.correct;
         const buttons = Array.from(question.querySelectorAll<HTMLButtonElement>("[data-option]"));
-        const blank = question.querySelector<HTMLElement>("[data-blank]");
+        const blanks = Array.from(question.querySelectorAll<HTMLElement>("[data-blank]"));
         const explanation = question.querySelector<HTMLElement>("[data-explanation]");
 
-        if (!correctAnswer || !blank || !explanation || buttons.length === 0) {
+        if (!correctAnswer || blanks.length === 0 || !explanation || buttons.length === 0) {
           throw new Error("Quiz question is missing an answer, blank, explanation, or options.");
         }
 
@@ -141,7 +154,8 @@ const { exercise } = Astro.props;
                 option.classList.add("is-incorrect");
               }
             });
-            blank.textContent = correctAnswer;
+            const parts = blanks.length > 1 ? correctAnswer.split("…").map((p) => p.trim()) : [correctAnswer];
+            blanks.forEach((blank, i) => (blank.textContent = parts[i] ?? ""));
             explanation.hidden = false;
             updateProgress();
 
@@ -163,6 +177,7 @@ const { exercise } = Astro.props;
         });
       });
 
+      shuffleOptions();
       retryButton.addEventListener("click", resetQuiz);
     });
   }

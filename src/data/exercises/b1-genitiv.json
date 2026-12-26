@@ -6,7 +6,7 @@
   "tip": "Bestimme Genus und Numerus des Nomens. Achte bei maskulinen und neutralen Nomen im Singular neben dem Artikel auch auf eine mögliche Genitivendung am Nomen.",
   "questions": [
     {
-      "sentence": "Wegen ___ starken Regens blieb das Spiel aus.",
+      "sentence": "Wegen ___ starken Regens fiel das Spiel aus.",
       "options": ["des", "dem", "den"],
       "answer": "des",
       "explanation": "In der Standardsprache steht „wegen“ mit dem Genitiv. „Regen“ ist maskulin, daher lautet der Artikel „des“."

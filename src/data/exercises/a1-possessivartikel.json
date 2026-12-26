@@ -18,7 +18,7 @@
       "explanation": "„Schwester“ ist feminin und hier das Subjekt im Nominativ. Deshalb lautet der Possessivartikel „deine“."
     },
     {
-      "sentence": "Wir besuchen ___ Onkel am Sonntag. (wir)",
+      "sentence": "Wir besuchen ___ Onkel Karl am Sonntag. (wir)",
       "options": ["unser", "unseren", "unsere"],
       "answer": "unseren",
       "explanation": "„Onkel“ ist maskulin und das direkte Objekt zu „besuchen“, also Akkusativ. Daher heißt es „unseren Onkel“."
@@ -30,10 +30,10 @@
       "explanation": "„Tasche“ ist feminin und steht im Akkusativ. Bei einem femininen Nomen lautet die Form „deine Tasche“."
     },
     {
-      "sentence": "Lukas sucht ___ Schlüssel. (er)",
+      "sentence": "Lukas sucht ___ Rucksack. (er)",
       "options": ["sein", "seinen", "seine"],
       "answer": "seinen",
-      "explanation": "„Schlüssel“ ist hier maskulin und Akkusativobjekt zu „sucht“. Die passende Form ist „seinen Schlüssel“."
+      "explanation": "„Rucksack“ ist hier maskulin und Akkusativobjekt zu „sucht“. Die passende Form ist „seinen Rucksack“."
     },
     {
       "sentence": "Lena besucht ___ Eltern am Wochenende. (sie)",
@@ -48,7 +48,7 @@
       "explanation": "„Hund“ ist maskulin und das Subjekt im Nominativ. Deshalb heißt es „unser Hund“."
     },
     {
-      "sentence": "Anna sagt: ___ Fahrrad ist neu. (sie)",
+      "sentence": "Anna hat Glück: ___ Fahrrad ist neu. (sie)",
       "options": ["Ihr", "Ihren", "Ihre"],
       "answer": "Ihr",
       "explanation": "„Fahrrad“ ist neutral und das Subjekt im Nominativ. Der Possessivartikel von Anna lautet „ihr Fahrrad“."

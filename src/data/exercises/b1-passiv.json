@@ -6,7 +6,7 @@
   "tip": "Achte auf die Zeitform und darauf, ob das Subjekt Singular oder Plural ist. Das Partizip II steht am Satzende.",
   "questions": [
     {
-      "sentence": "Die Straße ___ wegen der Bauarbeiten gesperrt.",
+      "sentence": "Die Straße ___ ab morgen wegen der Bauarbeiten gesperrt.",
       "options": ["wird", "werden", "wurde"],
       "answer": "wird",
       "explanation": "Die Aussage steht im Präsens. „Die Straße“ ist Singular, deshalb lautet die Passivform „wird gesperrt“."
@@ -30,10 +30,10 @@
       "explanation": "„Letzte Woche“ zeigt die Vergangenheit an. Das Subjekt „die Fenster“ ist Plural, daher steht „wurden“."
     },
     {
-      "sentence": "Der Antrag ___ gerade von der Mitarbeiterin geprüft.",
+      "sentence": "Der Antrag ___ im Moment von der Mitarbeiterin geprüft.",
       "options": ["wird", "werden", "wurde"],
       "answer": "wird",
-      "explanation": "„Gerade“ bezeichnet hier eine Handlung im Präsens. „Der Antrag“ ist Singular: „wird geprüft“."
+      "explanation": "„Im Moment“ bezeichnet hier eine Handlung im Präsens. „Der Antrag“ ist Singular: „wird geprüft“."
     },
     {
       "sentence": "Die Gäste ___ gestern am Eingang begrüßt.",
@@ -42,7 +42,7 @@
       "explanation": "Die Begrüßung fand gestern statt. „Die Gäste“ ist Plural, deshalb heißt es im Präteritum „wurden begrüßt“."
     },
     {
-      "sentence": "Im Labor ___ neue Medikamente entwickelt.",
+      "sentence": "Im Labor ___ zurzeit neue Medikamente entwickelt.",
       "options": ["werden", "wird", "wurden"],
       "answer": "werden",
       "explanation": "Die Aussage beschreibt einen Vorgang in der Gegenwart. „Neue Medikamente“ ist Plural, daher steht „werden“."

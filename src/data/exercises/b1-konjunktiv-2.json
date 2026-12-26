@@ -7,7 +7,7 @@
   "questions": [
     {
       "sentence": "___ Sie mir bitte den Weg zum Bahnhof zeigen?",
-      "options": ["Könnten", "Können", "Könnt"],
+      "options": ["Könnten", "Könntest", "Könnt"],
       "answer": "Könnten",
       "explanation": "„Könnten Sie …?“ ist eine höfliche Bitte im Konjunktiv II."
     },
@@ -37,7 +37,7 @@
     },
     {
       "sentence": "___ du mir kurz mit den Kisten helfen?",
-      "options": ["Könntest", "Kannst", "Konntest"],
+      "options": ["Könntest", "Könnten", "Könnt"],
       "answer": "Könntest",
       "explanation": "„Könntest du …?“ ist eine höfliche Bitte im Konjunktiv II, nicht eine Aussage über die Vergangenheit."
     },
@@ -61,7 +61,7 @@
     },
     {
       "sentence": "Mit mehr Übung ___ sie sicher schneller Klavier spielen.",
-      "options": ["könnte", "kann", "konnte"],
+      "options": ["könnte", "könntest", "könnt"],
       "answer": "könnte",
       "explanation": "Der Satz beschreibt eine hypothetische Möglichkeit. Zu „sie“ im Singular gehört der Konjunktiv II „könnte“."
     }

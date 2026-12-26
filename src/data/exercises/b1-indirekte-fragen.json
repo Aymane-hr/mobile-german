@@ -17,11 +17,7 @@
     },
     {
       "sentence": "Ich möchte wissen, ___ du Zeit hast.",
-      "options": [
-        "ob",
-        "wann",
-        "wo"
-      ],
+      "options": ["ob", "wer", "was"],
       "answer": "ob",
       "explanation": "Bei einer Ja/Nein-Frage verwendet man „ob“."
     },
