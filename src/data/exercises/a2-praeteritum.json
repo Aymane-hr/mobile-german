@@ -54,6 +54,11 @@
       ],
       "answer": "wollte",
       "explanation": "Das Präteritum von „wollen“ bei „ich“ lautet „wollte“."
-    }
+    },
+    {"sentence": "Gestern ___ wir zu Hause.", "options": ["waren", "war", "wart"], "answer": "waren", "explanation": "„sein“: wir waren."},
+    {"sentence": "Als Kind ___ ich eine Katze.", "options": ["hatte", "hatten", "hattest"], "answer": "hatte", "explanation": "„haben“: ich hatte."},
+    {"sentence": "Er ___ gestern nicht kommen.", "options": ["konnte", "konntest", "konnten"], "answer": "konnte", "explanation": "„können“: er konnte."},
+    {"sentence": "___ du am Montag krank?", "options": ["Warst", "War", "Wart"], "answer": "Warst", "explanation": "„sein“: du warst."},
+    {"sentence": "Früher ___ ihr früh aufstehen.", "options": ["musstet", "musste", "mussten"], "answer": "musstet", "explanation": "„müssen“: ihr musstet."}
   ]
 }

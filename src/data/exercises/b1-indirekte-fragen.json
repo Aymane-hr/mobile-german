@@ -50,6 +50,11 @@
       ],
       "answer": "dauert",
       "explanation": "Das Verb „dauert“ steht am Ende."
-    }
+    },
+    {"sentence": "Weißt du, ___ er wohnt?", "options": ["wo", "wer", "was"], "answer": "wo", "explanation": "Gefragt wird nach dem Ort."},
+    {"sentence": "Ich frage mich, ___ sie kommt.", "options": ["ob", "wer", "was"], "answer": "ob", "explanation": "Ja/Nein-Frage: „ob“."},
+    {"sentence": "Kannst du mir sagen, wie spät ___?", "options": ["es ist", "ist es", "es sein"], "answer": "es ist", "explanation": "Das Verb steht am Ende."},
+    {"sentence": "Er will wissen, warum du Deutsch ___.", "options": ["lernst", "lernen", "du lernst"], "answer": "lernst", "explanation": "Das Verb passt zu „du“ und steht am Ende."},
+    {"sentence": "Ich weiß nicht, ___ das Buch gehört.", "options": ["wem", "wer", "wen"], "answer": "wem", "explanation": "„gehören“ verlangt den Dativ."}
   ]
 }

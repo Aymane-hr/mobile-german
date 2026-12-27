@@ -54,6 +54,11 @@
       ],
       "answer": "kommst … zurück",
       "explanation": "Bei „du“ lautet die Form „kommst“.", "explanationAr": "مع du الصيغة kommst."
-    }
+    },
+    {"sentence": "Er ___ am Abend ___.", "options": ["sieht … fern", "fernsieht … –", "seht … fern"], "answer": "sieht … fern", "explanation": "„Fernsehen“ ist trennbar: er sieht fern.", "explanationAr": "fernsehen فعل منفصل: er sieht fern."},
+    {"sentence": "Ich ___ die Tür ___.", "options": ["mache … auf", "aufmache … –", "macht … auf"], "answer": "mache … auf", "explanation": "„Aufmachen“: ich mache auf.", "explanationAr": "aufmachen: ich mache auf."},
+    {"sentence": "Der Bus ___ um acht Uhr ___.", "options": ["fährt … ab", "abfährt … –", "fahrt … ab"], "answer": "fährt … ab", "explanation": "„Abfahren“: er fährt ab.", "explanationAr": "abfahren: er fährt ab."},
+    {"sentence": "Wir ___ heute das Zimmer ___.", "options": ["räumen … auf", "aufräumen … –", "räumt … auf"], "answer": "räumen … auf", "explanation": "„Aufräumen“: wir räumen auf.", "explanationAr": "aufräumen: wir räumen auf."},
+    {"sentence": "___ du heute Abend ___?", "options": ["Kommst … mit", "Mitkommst … –", "Kommt … mit"], "answer": "Kommst … mit", "explanation": "„Mitkommen“: du kommst mit.", "explanationAr": "mitkommen: du kommst mit."}
   ]
 }

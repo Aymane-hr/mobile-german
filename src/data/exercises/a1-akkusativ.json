@@ -52,6 +52,8 @@
       "options": ["Der", "Den", "Das"],
       "answer": "Der",
       "explanation": "Hier ist „der Lehrer“ das Subjekt des Satzes (Wer erklärt?). Deshalb steht er im Nominativ, nicht im Akkusativ.", "explanationAr": "der Lehrer هو فاعل الجملة (من يشرح؟)، لذلك هو في Nominativ."
-    }
+    },
+    {"sentence": "Er hat ___ Hund.", "options": ["einen", "ein", "eine"], "answer": "einen", "explanation": "„Hund“ ist maskulin: einen Hund.", "explanationAr": "Hund مذكر: einen."},
+    {"sentence": "Ich trage ___ Koffer.", "options": ["einen", "ein", "eine"], "answer": "einen", "explanation": "„Koffer“ ist maskulin: einen Koffer.", "explanationAr": "Koffer مذكر: einen."}
   ]
 }

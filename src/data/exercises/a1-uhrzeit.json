@@ -54,6 +54,11 @@
       ],
       "answer": "am",
       "explanation": "Bei Wochentagen verwendet man „am“.", "explanationAr": "مع أيام الأسبوع نستعمل am."
-    }
+    },
+    {"sentence": "Die Schule beginnt ___ 8 Uhr.", "options": ["um", "am", "in"], "answer": "um", "explanation": "Vor der Uhrzeit steht „um“.", "explanationAr": "قبل الساعة تأتي um."},
+    {"sentence": "___ Freitag habe ich frei.", "options": ["Am", "Um", "Im"], "answer": "Am", "explanation": "Wochentage stehen mit „am“.", "explanationAr": "أيام الأسبوع مع am."},
+    {"sentence": "___ Sommer ist es heiß.", "options": ["Im", "Am", "Um"], "answer": "Im", "explanation": "Jahreszeiten stehen mit „im“.", "explanationAr": "فصول السنة مع im."},
+    {"sentence": "Er hat ___ Mai Geburtstag.", "options": ["im", "am", "um"], "answer": "im", "explanation": "Monate stehen mit „im“.", "explanationAr": "الشهور مع im."},
+    {"sentence": "___ Nachmittag lerne ich.", "options": ["Am", "Um", "In"], "answer": "Am", "explanation": "Tageszeit: am Nachmittag.", "explanationAr": "وقت اليوم: am Nachmittag."}
   ]
 }

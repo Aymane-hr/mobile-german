@@ -54,6 +54,11 @@
       ],
       "answer": "euch",
       "explanation": "Bei „ihr“ lautet das Reflexivpronomen „euch“."
-    }
+    },
+    {"sentence": "Wir freuen ___ auf die Ferien.", "options": ["uns", "sich", "unser"], "answer": "uns", "explanation": "Zu „wir“ gehört „uns“."},
+    {"sentence": "Er muss ___ beeilen.", "options": ["sich", "ihn", "ihm"], "answer": "sich", "explanation": "Zu „er“ gehört „sich“."},
+    {"sentence": "Setzt ___ bitte!", "options": ["euch", "sich", "dir"], "answer": "euch", "explanation": "Imperativ Plural: setzt euch."},
+    {"sentence": "Ich putze ___ die Zähne.", "options": ["mir", "mich", "sich"], "answer": "mir", "explanation": "Mit Akkusativobjekt steht der Dativ „mir“."},
+    {"sentence": "Erinnerst du ___ an den Film?", "options": ["dich", "dir", "sich"], "answer": "dich", "explanation": "Zu „du“ gehört hier „dich“."}
   ]
 }

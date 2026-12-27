@@ -54,6 +54,11 @@
       ],
       "answer": "Schwimmen",
       "explanation": "Die feste Verbindung lautet „Spaß am Schwimmen“."
-    }
+    },
+    {"sentence": "entscheiden → eine schnelle ___", "options": ["Entscheidung", "Entscheidheit", "Entscheidkeit"], "answer": "Entscheidung", "explanation": "Viele Verben bilden das Nomen mit -ung."},
+    {"sentence": "Nach der ___ (ankommen) rief sie an.", "options": ["Ankunft", "Ankommung", "Ankommheit"], "answer": "Ankunft", "explanation": "ankommen – die Ankunft."},
+    {"sentence": "Die ___ (abfahren) des Zuges ist um acht.", "options": ["Abfahrt", "Abfahrung", "Abfahrheit"], "answer": "Abfahrt", "explanation": "abfahren – die Abfahrt."},
+    {"sentence": "diskutieren → eine lange ___", "options": ["Diskussion", "Diskutierung", "Diskutierheit"], "answer": "Diskussion", "explanation": "diskutieren – die Diskussion."},
+    {"sentence": "Beim ___ (lesen) brauche ich Ruhe.", "options": ["Lesen", "lesen", "Lesung"], "answer": "Lesen", "explanation": "Nach „beim“ steht der nominalisierte Infinitiv."}
   ]
 }

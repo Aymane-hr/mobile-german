@@ -54,6 +54,11 @@
       ],
       "answer": "fährt",
       "explanation": "Bei „mein Vater“ lautet die Form „fährt“.", "explanationAr": "مع mein Vater الصيغة هي fährt."
-    }
+    },
+    {"sentence": "Dann ___ nach Hause.", "options": ["gehe ich", "ich gehe", "ich gehen"], "answer": "gehe ich", "explanation": "Nach „dann“ kommt das Verb, danach das Subjekt.", "explanationAr": "بعد dann يأتي الفعل ثم الفاعل."},
+    {"sentence": "Morgen ___ Fußball.", "options": ["spielen wir", "wir spielen", "wir spielt"], "answer": "spielen wir", "explanation": "Das Verb steht auf Position 2.", "explanationAr": "الفعل في المرتبة الثانية."},
+    {"sentence": "Um neun Uhr ___ den Kurs.", "options": ["beginnt sie", "sie beginnt", "sie beginnen"], "answer": "beginnt sie", "explanation": "Nach der Zeitangabe folgt sofort das Verb.", "explanationAr": "بعد ظرف الزمان يأتي الفعل مباشرة."},
+    {"sentence": "Am Abend ___ ein Buch.", "options": ["liest er", "er liest", "er lesen"], "answer": "liest er", "explanation": "Zeitangabe, Verb, Subjekt.", "explanationAr": "ظرف الزمان ثم الفعل ثم الفاعل."},
+    {"sentence": "Jetzt ___ Kaffee.", "options": ["trinke ich", "ich trinke", "ich trinkt"], "answer": "trinke ich", "explanation": "Nach „jetzt“ steht das Verb.", "explanationAr": "بعد jetzt يأتي الفعل."}
   ]
 }

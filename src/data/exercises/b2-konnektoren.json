@@ -54,6 +54,11 @@
       ],
       "answer": "sind",
       "explanation": "Im sofern-Nebensatz steht das Verb am Ende."
-    }
+    },
+    {"sentence": "___ du Zeit hast, kannst du mitkommen.", "options": ["Sofern", "Hingegen", "Trotzdem"], "answer": "Sofern", "explanation": "„Sofern“ nennt eine Bedingung."},
+    {"sentence": "Anna liebt Kaffee, ___ Tom nur Tee trinkt.", "options": ["während", "hingegen", "deshalb"], "answer": "während", "explanation": "„Während“ drückt einen Gegensatz aus."},
+    {"sentence": "Im Norden regnet es. Im Süden ___ scheint die Sonne.", "options": ["hingegen", "während", "sofern"], "answer": "hingegen", "explanation": "„Hingegen“ ist ein Adverb."},
+    {"sentence": "Wir kommen, ___ das Wetter gut bleibt.", "options": ["sofern", "hingegen", "deshalb"], "answer": "sofern", "explanation": "Bedingung: „sofern“."},
+    {"sentence": "___ er arbeitete, schliefen die Kinder.", "options": ["Während", "Hingegen", "Dennoch"], "answer": "Während", "explanation": "„Während“ kann auch Gleichzeitigkeit ausdrücken."}
   ]
 }

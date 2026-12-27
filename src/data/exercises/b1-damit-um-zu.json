@@ -54,6 +54,11 @@
       ],
       "answer": "um",
       "explanation": "Das Subjekt ist in beiden Handlungen „wir“."
-    }
+    },
+    {"sentence": "Er spart Geld, ___ ein Auto zu kaufen.", "options": ["um", "damit", "für"], "answer": "um", "explanation": "um … zu + Infinitiv."},
+    {"sentence": "Ich rufe an, ___ du Bescheid weißt.", "options": ["damit", "um", "zu"], "answer": "damit", "explanation": "Neues Subjekt: „damit“."},
+    {"sentence": "Sie lernt Deutsch, um in Berlin ___ studieren.", "options": ["zu", "um", "für"], "answer": "zu", "explanation": "um … zu + Infinitiv."},
+    {"sentence": "Wir fahren früh los, ___ wir nicht zu spät kommen.", "options": ["damit", "um", "zu"], "answer": "damit", "explanation": "Mit eigenem Subjekt steht „damit“."},
+    {"sentence": "Er geht in die Küche, um Tee ___.", "options": ["zu kochen", "kochen", "kocht"], "answer": "zu kochen", "explanation": "Nach „um“ steht „zu“ + Infinitiv."}
   ]
 }

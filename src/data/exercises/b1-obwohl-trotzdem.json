@@ -54,6 +54,11 @@
       ],
       "answer": "lerne",
       "explanation": "Nach dem Nebensatz steht das Verb im Hauptsatz auf Position 2."
-    }
+    },
+    {"sentence": "___ er krank ist, arbeitet er.", "options": ["Obwohl", "Trotzdem", "Deshalb"], "answer": "Obwohl", "explanation": "„Obwohl“ leitet einen Nebensatz ein."},
+    {"sentence": "Er ist krank. ___ arbeitet er.", "options": ["Trotzdem", "Obwohl", "Weil"], "answer": "Trotzdem", "explanation": "Nach „trotzdem“ folgt das Verb."},
+    {"sentence": "Sie geht spazieren, ___ es kalt ist.", "options": ["obwohl", "trotzdem", "deshalb"], "answer": "obwohl", "explanation": "Das Verb steht am Ende: „obwohl“."},
+    {"sentence": "Ich habe viel gelernt. ___ war die Prüfung schwer.", "options": ["Trotzdem", "Obwohl", "Dass"], "answer": "Trotzdem", "explanation": "Ein Gegensatz im Hauptsatz: „trotzdem“."},
+    {"sentence": "Obwohl ich müde bin, ___ ich nicht.", "options": ["schlafe", "ich schlafe", "schlafen"], "answer": "schlafe", "explanation": "Nach dem Nebensatz steht zuerst das Verb."}
   ]
 }

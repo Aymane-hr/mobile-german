@@ -52,6 +52,8 @@
       "options": ["nicht", "kein", "keine"],
       "answer": "keine",
       "explanation": "„Kinder“ ist ein Nomen im Plural ohne Artikel. Die richtige Verneinung ist „keine“.", "explanationAr": "Kinder جمع بلا أداة، لذلك keine."
-    }
+    },
+    {"sentence": "Ich habe ___ Auto.", "options": ["kein", "keine", "keinen"], "answer": "kein", "explanation": "„Auto“ ist neutral: kein Auto.", "explanationAr": "Auto محايد: kein."},
+    {"sentence": "Er raucht ___.", "options": ["nicht", "kein", "keine"], "answer": "nicht", "explanation": "Ein Verb verneint man mit „nicht“.", "explanationAr": "ننفي الفعل بـ nicht."}
   ]
 }

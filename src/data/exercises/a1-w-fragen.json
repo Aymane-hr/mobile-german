@@ -54,6 +54,11 @@
       ],
       "answer": "Wer",
       "explanation": "„Wer“ fragt nach einer Person.", "explanationAr": "Wer تسأل عن الشخص."
-    }
+    },
+    {"sentence": "___ kommst du? – Aus Marokko.", "options": ["Woher", "Wohin", "Wo"], "answer": "Woher", "explanation": "„Woher“ fragt nach der Herkunft.", "explanationAr": "Woher تسأل عن المصدر: من أين؟"},
+    {"sentence": "___ gehst du? – In die Schule.", "options": ["Wohin", "Woher", "Wer"], "answer": "Wohin", "explanation": "„Wohin“ fragt nach der Richtung.", "explanationAr": "Wohin تسأل عن الوجهة: إلى أين؟"},
+    {"sentence": "___ alt bist du? – Zwanzig.", "options": ["Wie", "Was", "Wer"], "answer": "Wie", "explanation": "Man fragt: Wie alt?", "explanationAr": "نقول Wie alt للسؤال عن العمر."},
+    {"sentence": "___ kostet das? – Fünf Euro.", "options": ["Was", "Wer", "Wo"], "answer": "Was", "explanation": "„Was kostet das?“ fragt nach dem Preis.", "explanationAr": "Was kostet das تسأل عن الثمن."},
+    {"sentence": "___ Kinder hast du? – Zwei.", "options": ["Wie viele", "Wie", "Was"], "answer": "Wie viele", "explanation": "„Wie viele“ fragt nach der Anzahl.", "explanationAr": "Wie viele تسأل عن العدد."}
   ]
 }

@@ -54,6 +54,11 @@
       ],
       "answer": "alten",
       "explanation": "Plural Akkusativ nach „die“: Endung -en."
-    }
+    },
+    {"sentence": "Ich trage einen ___ Mantel.", "options": ["warmen", "warme", "warmer"], "answer": "warmen", "explanation": "Maskulin Akkusativ nach „einen“: -en."},
+    {"sentence": "Das ist eine ___ Idee.", "options": ["gute", "guten", "gutes"], "answer": "gute", "explanation": "Feminin Nominativ nach „eine“: -e."},
+    {"sentence": "Er fährt ein ___ Auto.", "options": ["rotes", "roter", "roten"], "answer": "rotes", "explanation": "Neutral Akkusativ nach „ein“: -es."},
+    {"sentence": "Wir wohnen in der ___ Stadt.", "options": ["alten", "alte", "alter"], "answer": "alten", "explanation": "Dativ nach „der“: -en."},
+    {"sentence": "Der ___ Hund schläft.", "options": ["kleine", "kleinen", "kleines"], "answer": "kleine", "explanation": "Maskulin Nominativ nach „der“: -e."}
   ]
 }

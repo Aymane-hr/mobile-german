@@ -54,6 +54,11 @@
       ],
       "answer": "leichteste",
       "explanation": "Vor einem Nomen verwendet man „die leichteste Aufgabe“."
-    }
+    },
+    {"sentence": "Das Flugzeug ist ___ als das Auto.", "options": ["schneller", "schnell", "am schnellsten"], "answer": "schneller", "explanation": "Vor „als“ steht der Komparativ."},
+    {"sentence": "Anna ist ___ als Tom.", "options": ["älter", "alter", "am ältesten"], "answer": "älter", "explanation": "„alt“ bekommt im Komparativ einen Umlaut."},
+    {"sentence": "Ich trinke ___ Tee als Kaffee.", "options": ["lieber", "gerner", "am liebsten"], "answer": "lieber", "explanation": "gern – lieber – am liebsten."},
+    {"sentence": "Dieser Berg ist am ___.", "options": ["höchsten", "hohsten", "höher"], "answer": "höchsten", "explanation": "hoch – höher – am höchsten."},
+    {"sentence": "Heute ist es so ___ wie gestern.", "options": ["kalt", "kälter", "am kältesten"], "answer": "kalt", "explanation": "Bei „so … wie“ steht die Grundform."}
   ]
 }

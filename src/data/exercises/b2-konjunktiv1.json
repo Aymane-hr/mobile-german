@@ -54,6 +54,11 @@
       ],
       "answer": "sei",
       "explanation": "„Sei“ ist die Konjunktiv-I-Form von „sein“."
-    }
+    },
+    {"sentence": "Er sagt, er ___ keine Zeit. (haben)", "options": ["habe", "haben", "habest"], "answer": "habe", "explanation": "Konjunktiv I, 3. Person: er habe."},
+    {"sentence": "Sie sagt, sie ___ krank. (sein)", "options": ["sei", "seien", "seist"], "answer": "sei", "explanation": "Konjunktiv I: sie sei."},
+    {"sentence": "Er behauptet, er ___ alles. (wissen)", "options": ["wisse", "wissest", "wissen"], "answer": "wisse", "explanation": "Konjunktiv I: er wisse."},
+    {"sentence": "Sie erklärt, sie ___ morgen kommen. (können)", "options": ["könne", "können", "könnest"], "answer": "könne", "explanation": "Konjunktiv I: sie könne."},
+    {"sentence": "Der Chef sagt, die Firma ___ neue Leute. (suchen)", "options": ["suche", "suchest", "suchen"], "answer": "suche", "explanation": "Konjunktiv I: sie suche."}
   ]
 }

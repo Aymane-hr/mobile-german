@@ -54,6 +54,11 @@
       ],
       "answer": "geraucht",
       "explanation": "Unpersönliches Passiv: „Es darf nicht geraucht werden“."
-    }
+    },
+    {"sentence": "Das Fenster muss ___ werden.", "options": ["geschlossen", "schließen", "schloss"], "answer": "geschlossen", "explanation": "Modalverb + Partizip II + werden."},
+    {"sentence": "Die Rechnung kann online ___ werden.", "options": ["bezahlt", "bezahlen", "bezahlte"], "answer": "bezahlt", "explanation": "Passiv braucht das Partizip II."},
+    {"sentence": "Hier darf nicht geraucht ___.", "options": ["werden", "wird", "worden"], "answer": "werden", "explanation": "Nach dem Modalverb steht „werden“."},
+    {"sentence": "Die Aufgaben ___ bis Freitag erledigt werden.", "options": ["müssen", "muss", "musst"], "answer": "müssen", "explanation": "Plural: die Aufgaben müssen."},
+    {"sentence": "Der Antrag soll heute ___.", "options": ["geprüft werden", "prüfen werden", "geprüft wird"], "answer": "geprüft werden", "explanation": "Partizip II + werden."}
   ]
 }

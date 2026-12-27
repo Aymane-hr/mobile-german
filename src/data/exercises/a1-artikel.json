@@ -34,6 +34,11 @@
       "options": ["Der", "Die", "Das"],
       "answer": "Die",
       "explanation": "Nomen auf -ung sind feminin: die Zeitung.", "explanationAr": "الأسماء المنتهية بـ ung مؤنثة: die Zeitung."
-    }
+    },
+    {"sentence": "___ Tisch ist neu.", "options": ["Der", "Die", "Das"], "answer": "Der", "explanation": "„Tisch“ ist maskulin: der Tisch.", "explanationAr": "Tisch مذكر: der."},
+    {"sentence": "___ Haus ist groß.", "options": ["Das", "Der", "Die"], "answer": "Das", "explanation": "„Haus“ ist neutral: das Haus.", "explanationAr": "Haus محايد: das."},
+    {"sentence": "___ Wohnung ist hell.", "options": ["Die", "Der", "Das"], "answer": "Die", "explanation": "Nomen auf -ung sind feminin.", "explanationAr": "الأسماء المنتهية بـ ung مؤنثة."},
+    {"sentence": "___ Freiheit ist wichtig.", "options": ["Die", "Der", "Das"], "answer": "Die", "explanation": "Nomen auf -heit sind feminin.", "explanationAr": "الأسماء المنتهية بـ heit مؤنثة."},
+    {"sentence": "___ Mädchen liest ein Buch.", "options": ["Das", "Die", "Der"], "answer": "Das", "explanation": "Nomen auf -chen sind neutral.", "explanationAr": "الأسماء المنتهية بـ chen محايدة."}
   ]
 }

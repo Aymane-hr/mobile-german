@@ -54,6 +54,11 @@
       ],
       "answer": "vergessen hatte",
       "explanation": "Im Nebensatz steht die Verbgruppe am Ende."
-    }
+    },
+    {"sentence": "Nachdem er gegessen ___, ging er schlafen.", "options": ["hatte", "hat", "wird"], "answer": "hatte", "explanation": "Vorher passiert: Plusquamperfekt mit „hatte“."},
+    {"sentence": "Als wir ankamen, ___ der Zug schon abgefahren.", "options": ["war", "hatte", "wird"], "answer": "war", "explanation": "„Abfahren“ braucht „sein“."},
+    {"sentence": "Sie hatte den Brief ___, bevor er anrief.", "options": ["gelesen", "lesen", "las"], "answer": "gelesen", "explanation": "Plusquamperfekt: hatte + Partizip II."},
+    {"sentence": "Nachdem sie angekommen ___, rief sie mich an.", "options": ["war", "hatte", "wurde"], "answer": "war", "explanation": "„Ankommen“ braucht „sein“."},
+    {"sentence": "Ich ___ das nie gesehen, bevor ich nach Berlin kam.", "options": ["hatte", "war", "wurde"], "answer": "hatte", "explanation": "„Sehen“ braucht „haben“."}
   ]
 }

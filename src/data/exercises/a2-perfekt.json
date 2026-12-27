@@ -7,33 +7,38 @@
   "questions": [
     {
       "sentence": "Ich ___ gestern einen Kuchen gebacken.",
-      "options": ["habe", "bin"],
+      "options": ["habe", "bin", "hat"],
       "answer": "habe",
       "explanation": "Backen beschreibt keine Ortsveränderung. Das Perfekt wird mit haben gebildet: Ich habe gebacken."
     },
     {
       "sentence": "Wir ___ am Wochenende nach Hamburg gefahren.",
-      "options": ["haben", "sind"],
+      "options": ["haben", "sind", "seid"],
       "answer": "sind",
       "explanation": "Fahren beschreibt eine Bewegung von einem Ort zu einem anderen. Deshalb steht sein: Wir sind gefahren."
     },
     {
       "sentence": "Maria ___ ihre Freundin angerufen.",
-      "options": ["hat", "ist"],
+      "options": ["hat", "ist", "habt"],
       "answer": "hat",
       "explanation": "Anrufen ist keine Bewegung oder Veränderung. Das Verb bildet das Perfekt mit haben: Maria hat angerufen."
     },
     {
       "sentence": "Der Zug ___ pünktlich angekommen.",
-      "options": ["hat", "ist"],
+      "options": ["hat", "ist", "sind"],
       "answer": "ist",
       "explanation": "Ankommen beschreibt eine Bewegung mit einem erreichten Ziel. Deshalb verwendet man sein: Der Zug ist angekommen."
     },
     {
       "sentence": "Du ___ gestern lange geschlafen.",
-      "options": ["hast", "bist"],
+      "options": ["hast", "bist", "hat"],
       "answer": "hast",
       "explanation": "Schlafen beschreibt hier keine Ortsveränderung. Das Perfekt lautet: Du hast geschlafen."
-    }
+    },
+    {"sentence": "Ich ___ gestern Pizza gegessen.", "options": ["habe", "bin", "hat"], "answer": "habe", "explanation": "„Essen“ bildet das Perfekt mit „haben“."},
+    {"sentence": "Er ___ nach Köln gefahren.", "options": ["ist", "hat", "bist"], "answer": "ist", "explanation": "Bewegung zu einem Ziel: „sein“."},
+    {"sentence": "Wir haben lange ___.", "options": ["gearbeitet", "arbeiten", "gearbeiten"], "answer": "gearbeitet", "explanation": "Partizip II: gearbeitet."},
+    {"sentence": "Sie ___ um sieben Uhr aufgestanden.", "options": ["ist", "hat", "bin"], "answer": "ist", "explanation": "„Aufstehen“ bildet das Perfekt mit „sein“."},
+    {"sentence": "Hast du den Film ___?", "options": ["gesehen", "sehen", "geseht"], "answer": "gesehen", "explanation": "Partizip II von „sehen“: gesehen."}
   ]
 }
