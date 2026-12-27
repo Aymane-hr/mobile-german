@@ -1,0 +1,121 @@
+{
+  "level": "A1",
+  "title": "Modalverben für Anfänger: können, müssen, wollen",
+  "description": "Übe die wichtigsten Modalverben im Präsens.",
+  "rule": "Das Modalverb steht auf Position 2 und passt zum Subjekt. Das zweite Verb steht als Infinitiv am Satzende.",
+  "tip": "Bei „ich“ und „er/sie/es“ haben Modalverben die gleiche Form: ich kann, er kann.",
+  "ruleAr": "الفعل المساعد (Modalverb) يأتي في المرتبة الثانية ويتصرف حسب الفاعل، والفعل الثاني يأتي في المصدر آخر الجملة.",
+  "tipAr": "مع ich وer/sie/es الصيغة واحدة: ich kann, er kann.",
+  "questions": [
+    {
+      "sentence": "Ich ___ gut schwimmen.",
+      "options": [
+        "kann",
+        "kannst",
+        "können"
+      ],
+      "answer": "kann",
+      "explanation": "ich kann.",
+      "explanationAr": "مع ich نقول kann."
+    },
+    {
+      "sentence": "Du ___ heute lange arbeiten.",
+      "options": [
+        "musst",
+        "muss",
+        "müssen"
+      ],
+      "answer": "musst",
+      "explanation": "du musst.",
+      "explanationAr": "مع du نقول musst."
+    },
+    {
+      "sentence": "Er ___ einen Kaffee trinken.",
+      "options": [
+        "will",
+        "willst",
+        "wollen"
+      ],
+      "answer": "will",
+      "explanation": "er will.",
+      "explanationAr": "مع er نقول will."
+    },
+    {
+      "sentence": "Wir ___ hier nicht parken.",
+      "options": [
+        "dürfen",
+        "darf",
+        "dürft"
+      ],
+      "answer": "dürfen",
+      "explanation": "wir dürfen.",
+      "explanationAr": "مع wir نقول dürfen."
+    },
+    {
+      "sentence": "Ihr ___ jetzt gehen.",
+      "options": [
+        "könnt",
+        "kann",
+        "können"
+      ],
+      "answer": "könnt",
+      "explanation": "ihr könnt.",
+      "explanationAr": "مع ihr نقول könnt."
+    },
+    {
+      "sentence": "Anna ___ Ärztin werden.",
+      "options": [
+        "möchte",
+        "möchtest",
+        "möchten"
+      ],
+      "answer": "möchte",
+      "explanation": "Anna (sie) möchte.",
+      "explanationAr": "Anna أي sie: möchte."
+    },
+    {
+      "sentence": "___ du mir helfen?",
+      "options": [
+        "Kannst",
+        "Kann",
+        "Können"
+      ],
+      "answer": "Kannst",
+      "explanation": "du kannst.",
+      "explanationAr": "مع du نقول kannst."
+    },
+    {
+      "sentence": "Die Kinder ___ im Garten spielen.",
+      "options": [
+        "wollen",
+        "will",
+        "wollt"
+      ],
+      "answer": "wollen",
+      "explanation": "Plural: sie wollen.",
+      "explanationAr": "الجمع: wollen."
+    },
+    {
+      "sentence": "Ich kann gut ___.",
+      "options": [
+        "kochen",
+        "koche",
+        "gekocht"
+      ],
+      "answer": "kochen",
+      "explanation": "Das zweite Verb steht im Infinitiv.",
+      "explanationAr": "الفعل الثاني يبقى في المصدر."
+    },
+    {
+      "sentence": "Er muss heute früh ___.",
+      "options": [
+        "aufstehen",
+        "steht auf",
+        "aufsteht"
+      ],
+      "answer": "aufstehen",
+      "explanation": "Trennbare Verben bleiben im Infinitiv zusammen.",
+      "explanationAr": "الفعل المنفصل يبقى متصلا في المصدر."
+    }
+  ]
+}

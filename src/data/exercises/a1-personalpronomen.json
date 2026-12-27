@@ -1,0 +1,121 @@
+{
+  "level": "A1",
+  "title": "Personalpronomen: er, sie, es, ihn, mich",
+  "description": "Übe die Personalpronomen im Nominativ und Akkusativ.",
+  "rule": "Das Pronomen ersetzt ein Nomen. Nominativ: ich, du, er, sie, es, wir, ihr, sie. Akkusativ: mich, dich, ihn, sie, es, uns, euch, sie.",
+  "tip": "Achte auf den Artikel: der → er/ihn, die → sie, das → es.",
+  "ruleAr": "الضمير يعوض الاسم. للفاعل: ich, du, er. وللمفعول به: mich, dich, ihn.",
+  "tipAr": "انتبه للأداة: der تعني er أو ihn، وdie تعني sie، وdas تعني es.",
+  "questions": [
+    {
+      "sentence": "Tom ist hier. ___ ist nett.",
+      "options": [
+        "Er",
+        "Sie",
+        "Es"
+      ],
+      "answer": "Er",
+      "explanation": "Tom: er.",
+      "explanationAr": "Tom مذكر: er."
+    },
+    {
+      "sentence": "Anna kommt aus Fès. ___ spricht Arabisch.",
+      "options": [
+        "Sie",
+        "Er",
+        "Es"
+      ],
+      "answer": "Sie",
+      "explanation": "Anna: sie.",
+      "explanationAr": "Anna مؤنث: sie."
+    },
+    {
+      "sentence": "Das Kind weint. ___ hat Hunger.",
+      "options": [
+        "Es",
+        "Er",
+        "Sie"
+      ],
+      "answer": "Es",
+      "explanation": "das Kind: es.",
+      "explanationAr": "das Kind: es."
+    },
+    {
+      "sentence": "Der Tisch ist neu. ___ ist schön.",
+      "options": [
+        "Er",
+        "Es",
+        "Sie"
+      ],
+      "answer": "Er",
+      "explanation": "der Tisch: er.",
+      "explanationAr": "der Tisch: er."
+    },
+    {
+      "sentence": "Peter und ich lernen. ___ sind fleißig.",
+      "options": [
+        "Wir",
+        "Ihr",
+        "Ich"
+      ],
+      "answer": "Wir",
+      "explanation": "Peter und ich: wir.",
+      "explanationAr": "أنا وPeter: wir."
+    },
+    {
+      "sentence": "Ich suche meinen Schlüssel. Siehst du ___?",
+      "options": [
+        "ihn",
+        "er",
+        "es"
+      ],
+      "answer": "ihn",
+      "explanation": "Akkusativ von „er“: ihn.",
+      "explanationAr": "مفعول به من er: ihn."
+    },
+    {
+      "sentence": "Wo ist die Tasche? Ich finde ___ nicht.",
+      "options": [
+        "sie",
+        "ihn",
+        "es"
+      ],
+      "answer": "sie",
+      "explanation": "die Tasche: sie.",
+      "explanationAr": "die Tasche: sie."
+    },
+    {
+      "sentence": "Das Buch ist gut. Ich lese ___ gern.",
+      "options": [
+        "es",
+        "ihn",
+        "sie"
+      ],
+      "answer": "es",
+      "explanation": "das Buch: es.",
+      "explanationAr": "das Buch: es."
+    },
+    {
+      "sentence": "Kannst du ___ hören? (ich)",
+      "options": [
+        "mich",
+        "ich",
+        "mir"
+      ],
+      "answer": "mich",
+      "explanation": "Akkusativ von „ich“: mich.",
+      "explanationAr": "مفعول به من ich: mich."
+    },
+    {
+      "sentence": "Das Geschenk ist für ___. (du)",
+      "options": [
+        "dich",
+        "du",
+        "dir"
+      ],
+      "answer": "dich",
+      "explanation": "Nach „für“ steht Akkusativ: dich.",
+      "explanationAr": "بعد für يأتي Akkusativ: dich."
+    }
+  ]
+}

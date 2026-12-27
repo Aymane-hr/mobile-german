@@ -1,0 +1,121 @@
+{
+  "level": "A1",
+  "title": "Plural: aus eins mach viele",
+  "description": "Übe die Pluralformen häufiger Nomen.",
+  "rule": "Es gibt mehrere Pluralendungen: -e, -en, -n, -er, -s oder keine Endung. Manchmal kommt ein Umlaut dazu. Der bestimmte Artikel im Plural ist immer „die“.",
+  "tip": "Lerne jedes Nomen mit Artikel und Plural: der Stuhl, die Stühle.",
+  "ruleAr": "للجمع عدة نهايات: e وen وn وer وs أو بلا نهاية، وقد يضاف Umlaut. أداة التعريف في الجمع دائما die.",
+  "tipAr": "احفظ كل اسم مع أداته وجمعه.",
+  "questions": [
+    {
+      "sentence": "ein Buch, zwei ___",
+      "options": [
+        "Bücher",
+        "Buchs",
+        "Bucher"
+      ],
+      "answer": "Bücher",
+      "explanation": "das Buch, die Bücher.",
+      "explanationAr": "جمع Buch هو Bücher."
+    },
+    {
+      "sentence": "ein Tisch, zwei ___",
+      "options": [
+        "Tische",
+        "Tischen",
+        "Tischs"
+      ],
+      "answer": "Tische",
+      "explanation": "der Tisch, die Tische.",
+      "explanationAr": "جمع Tisch هو Tische."
+    },
+    {
+      "sentence": "eine Lampe, drei ___",
+      "options": [
+        "Lampen",
+        "Lampes",
+        "Lämpe"
+      ],
+      "answer": "Lampen",
+      "explanation": "die Lampe, die Lampen.",
+      "explanationAr": "جمع Lampe هو Lampen."
+    },
+    {
+      "sentence": "ein Kind, vier ___",
+      "options": [
+        "Kinder",
+        "Kinde",
+        "Kinds"
+      ],
+      "answer": "Kinder",
+      "explanation": "das Kind, die Kinder.",
+      "explanationAr": "جمع Kind هو Kinder."
+    },
+    {
+      "sentence": "ein Auto, zwei ___",
+      "options": [
+        "Autos",
+        "Auten",
+        "Autoen"
+      ],
+      "answer": "Autos",
+      "explanation": "das Auto, die Autos.",
+      "explanationAr": "جمع Auto هو Autos."
+    },
+    {
+      "sentence": "eine Frau, zwei ___",
+      "options": [
+        "Frauen",
+        "Fraue",
+        "Fräuer"
+      ],
+      "answer": "Frauen",
+      "explanation": "die Frau, die Frauen.",
+      "explanationAr": "جمع Frau هو Frauen."
+    },
+    {
+      "sentence": "ein Apfel, fünf ___",
+      "options": [
+        "Äpfel",
+        "Apfels",
+        "Apfeln"
+      ],
+      "answer": "Äpfel",
+      "explanation": "der Apfel, die Äpfel.",
+      "explanationAr": "جمع Apfel هو Äpfel."
+    },
+    {
+      "sentence": "ein Stuhl, sechs ___",
+      "options": [
+        "Stühle",
+        "Stuhlen",
+        "Stühler"
+      ],
+      "answer": "Stühle",
+      "explanation": "der Stuhl, die Stühle.",
+      "explanationAr": "جمع Stuhl هو Stühle."
+    },
+    {
+      "sentence": "eine Stadt, zwei ___",
+      "options": [
+        "Städte",
+        "Stadte",
+        "Stadten"
+      ],
+      "answer": "Städte",
+      "explanation": "die Stadt, die Städte.",
+      "explanationAr": "جمع Stadt هو Städte."
+    },
+    {
+      "sentence": "ein Lehrer, drei ___",
+      "options": [
+        "Lehrer",
+        "Lehrers",
+        "Lehrern"
+      ],
+      "answer": "Lehrer",
+      "explanation": "der Lehrer, die Lehrer.",
+      "explanationAr": "جمع Lehrer لا يتغير."
+    }
+  ]
+}

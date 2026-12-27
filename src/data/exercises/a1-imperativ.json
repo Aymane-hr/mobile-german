@@ -1,0 +1,121 @@
+{
+  "level": "A1",
+  "title": "Imperativ: Bitten und Anweisungen",
+  "description": "Übe die Befehlsform für du, ihr und Sie.",
+  "rule": "Du-Form: meist der Verbstamm ohne „du“ (Komm!). Ihr-Form: wie im Präsens ohne „ihr“ (Kommt!). Sie-Form: Verb + Sie (Kommen Sie!).",
+  "tip": "Verben mit e → i/ie behalten den Wechsel: Lies! Nimm! Hilf!",
+  "ruleAr": "مع du نستعمل جذر الفعل بلا ضمير، ومع ihr صيغة المضارع بلا ضمير، ومع Sie الفعل ثم Sie.",
+  "tipAr": "الأفعال التي تتغير فيها e إلى i أو ie تحتفظ بالتغيير: Lies! Nimm!",
+  "questions": [
+    {
+      "sentence": "___ bitte die Tür, Tom!",
+      "options": [
+        "Schließ",
+        "Schließt",
+        "Schließen"
+      ],
+      "answer": "Schließ",
+      "explanation": "Eine Person (du): Schließ!",
+      "explanationAr": "شخص واحد (du): Schließ."
+    },
+    {
+      "sentence": "___ leise, Kinder!",
+      "options": [
+        "Seid",
+        "Sei",
+        "Sind"
+      ],
+      "answer": "Seid",
+      "explanation": "„sein“ bei ihr: seid.",
+      "explanationAr": "sein مع ihr: seid."
+    },
+    {
+      "sentence": "___ Sie bitte Platz!",
+      "options": [
+        "Nehmen",
+        "Nehmt",
+        "Nimm"
+      ],
+      "answer": "Nehmen",
+      "explanation": "Höflich: Nehmen Sie.",
+      "explanationAr": "صيغة الاحترام: Nehmen Sie."
+    },
+    {
+      "sentence": "___ das Buch, Lisa!",
+      "options": [
+        "Lies",
+        "Les",
+        "Lest"
+      ],
+      "answer": "Lies",
+      "explanation": "lesen: du liest, also „Lies!“.",
+      "explanationAr": "مع du تصير e حرف ie: Lies."
+    },
+    {
+      "sentence": "___ mir bitte, Paul!",
+      "options": [
+        "Hilf",
+        "Helf",
+        "Helft"
+      ],
+      "answer": "Hilf",
+      "explanation": "helfen: Hilf!",
+      "explanationAr": "helfen تصير Hilf."
+    },
+    {
+      "sentence": "___ schnell, ihr zwei!",
+      "options": [
+        "Kommt",
+        "Komm",
+        "Kommst"
+      ],
+      "answer": "Kommt",
+      "explanation": "ihr: Kommt!",
+      "explanationAr": "مع ihr: Kommt."
+    },
+    {
+      "sentence": "___ Sie bitte langsam!",
+      "options": [
+        "Sprechen",
+        "Sprecht",
+        "Sprich"
+      ],
+      "answer": "Sprechen",
+      "explanation": "Höflich: Sprechen Sie.",
+      "explanationAr": "صيغة الاحترام: Sprechen Sie."
+    },
+    {
+      "sentence": "___ nicht so viel, Max!",
+      "options": [
+        "Iss",
+        "Ess",
+        "Esst"
+      ],
+      "answer": "Iss",
+      "explanation": "essen: Iss!",
+      "explanationAr": "essen تصير Iss."
+    },
+    {
+      "sentence": "___ Sie bitte pünktlich!",
+      "options": [
+        "Seien",
+        "Seid",
+        "Sind"
+      ],
+      "answer": "Seien",
+      "explanation": "„sein“ bei Sie: Seien Sie.",
+      "explanationAr": "sein مع Sie: Seien."
+    },
+    {
+      "sentence": "Steh bitte ___!",
+      "options": [
+        "auf",
+        "aufstehen",
+        "steh"
+      ],
+      "answer": "auf",
+      "explanation": "Die Vorsilbe steht am Ende.",
+      "explanationAr": "البادئة تأتي في الآخر."
+    }
+  ]
+}
