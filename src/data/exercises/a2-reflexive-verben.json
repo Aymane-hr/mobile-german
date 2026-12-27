@@ -3,7 +3,7 @@
   "title": "Reflexive Verben",
   "description": "Übe reflexive Pronomen im Akkusativ und Dativ.",
   "rule": "Reflexive Verben verwenden ein Reflexivpronomen. Bei einem zusätzlichen Akkusativobjekt steht das Reflexivpronomen häufig im Dativ.",
-  "tip": "Frage, ob bereits ein Akkusativobjekt im Satz steht.",
+  "tip": "Frage, ob bereits ein Akkusativobjekt im Satz steht.", "ruleAr": "الأفعال المنعكسة تأتي مع ضمير منعكس، وإذا وجد مفعول به آخر يكون الضمير غالبا في Dativ.", "tipAr": "انظر هل في الجملة مفعول به في Akkusativ.",
   "questions": [
     {
       "sentence": "Ich interessiere ___ für Technik.",
@@ -13,7 +13,7 @@
         "dich"
       ],
       "answer": "mich",
-      "explanation": "„Sich interessieren für“ verlangt Akkusativ."
+      "explanation": "„Sich interessieren für“ verlangt Akkusativ.", "explanationAr": "sich interessieren für يتطلب Akkusativ: mich."
     },
     {
       "sentence": "Du musst ___ ausruhen.",
@@ -23,7 +23,7 @@
         "sich"
       ],
       "answer": "dich",
-      "explanation": "Bei „sich ausruhen“ steht das Reflexivpronomen im Akkusativ."
+      "explanation": "Bei „sich ausruhen“ steht das Reflexivpronomen im Akkusativ.", "explanationAr": "مع sich ausruhen يكون الضمير في Akkusativ: dich."
     },
     {
       "sentence": "Ich ziehe ___ eine Jacke an.",
@@ -33,7 +33,7 @@
         "mein"
       ],
       "answer": "mir",
-      "explanation": "„Eine Jacke“ ist das Akkusativobjekt; deshalb steht „mir“ im Dativ."
+      "explanation": "„Eine Jacke“ ist das Akkusativobjekt; deshalb steht „mir“ im Dativ.", "explanationAr": "eine Jacke هو المفعول به، لذلك mir في Dativ."
     },
     {
       "sentence": "Wir freuen ___ auf den Urlaub.",
@@ -43,7 +43,7 @@
         "euch"
       ],
       "answer": "uns",
-      "explanation": "Bei „wir“ lautet das Reflexivpronomen „uns“."
+      "explanation": "Bei „wir“ lautet das Reflexivpronomen „uns“.", "explanationAr": "مع wir الضمير هو uns."
     },
     {
       "sentence": "Ihr müsst ___ beeilen.",
@@ -53,12 +53,12 @@
         "sich"
       ],
       "answer": "euch",
-      "explanation": "Bei „ihr“ lautet das Reflexivpronomen „euch“."
+      "explanation": "Bei „ihr“ lautet das Reflexivpronomen „euch“.", "explanationAr": "مع ihr الضمير هو euch."
     },
-    {"sentence": "Wir freuen ___ auf die Ferien.", "options": ["uns", "sich", "unser"], "answer": "uns", "explanation": "Zu „wir“ gehört „uns“."},
-    {"sentence": "Er muss ___ beeilen.", "options": ["sich", "ihn", "ihm"], "answer": "sich", "explanation": "Zu „er“ gehört „sich“."},
-    {"sentence": "Setzt ___ bitte!", "options": ["euch", "sich", "dir"], "answer": "euch", "explanation": "Imperativ Plural: setzt euch."},
-    {"sentence": "Ich putze ___ die Zähne.", "options": ["mir", "mich", "sich"], "answer": "mir", "explanation": "Mit Akkusativobjekt steht der Dativ „mir“."},
-    {"sentence": "Erinnerst du ___ an den Film?", "options": ["dich", "dir", "sich"], "answer": "dich", "explanation": "Zu „du“ gehört hier „dich“."}
+    {"sentence": "Wir freuen ___ auf die Ferien.", "options": ["uns", "sich", "unser"], "answer": "uns", "explanation": "Zu „wir“ gehört „uns“.", "explanationAr": "مع wir الضمير هو uns."},
+    {"sentence": "Er muss ___ beeilen.", "options": ["sich", "ihn", "ihm"], "answer": "sich", "explanation": "Zu „er“ gehört „sich“.", "explanationAr": "مع er الضمير هو sich."},
+    {"sentence": "Setzt ___ bitte!", "options": ["euch", "sich", "dir"], "answer": "euch", "explanation": "Imperativ Plural: setzt euch.", "explanationAr": "الأمر للجمع: setzt euch."},
+    {"sentence": "Ich putze ___ die Zähne.", "options": ["mir", "mich", "sich"], "answer": "mir", "explanation": "Mit Akkusativobjekt steht der Dativ „mir“.", "explanationAr": "مع وجود مفعول به نستعمل mir."},
+    {"sentence": "Erinnerst du ___ an den Film?", "options": ["dich", "dir", "sich"], "answer": "dich", "explanation": "Zu „du“ gehört hier „dich“.", "explanationAr": "مع du هنا نقول dich."}
   ]
 }

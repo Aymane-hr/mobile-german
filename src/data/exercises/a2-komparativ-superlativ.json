@@ -3,7 +3,7 @@
   "title": "Komparativ und Superlativ",
   "description": "Vergleiche Dinge und Personen mit passenden Adjektivformen.",
   "rule": "Der Komparativ wird oft mit -er gebildet und steht häufig mit „als“. Der Superlativ steht prädikativ mit „am … -sten“.",
-  "tip": "Bei manchen kurzen Adjektiven gibt es einen Umlaut: alt – älter – am ältesten.",
+  "tip": "Bei manchen kurzen Adjektiven gibt es einen Umlaut: alt – älter – am ältesten.", "ruleAr": "صيغة المقارنة تكون غالبا بإضافة er ومعها als. وصيغة التفضيل بعد الفعل: am … sten.", "tipAr": "بعض الصفات القصيرة تأخذ Umlaut: alt – älter – am ältesten.",
   "questions": [
     {
       "sentence": "Mein Bruder ist ___ als ich.",
@@ -13,7 +13,7 @@
         "am größten"
       ],
       "answer": "größer",
-      "explanation": "Mit „als“ steht hier der Komparativ."
+      "explanation": "Mit „als“ steht hier der Komparativ.", "explanationAr": "مع als نستعمل صيغة المقارنة."
     },
     {
       "sentence": "Heute ist es ___ als gestern.",
@@ -23,7 +23,7 @@
         "kalt"
       ],
       "answer": "kälter",
-      "explanation": "„Kälter“ ist der Komparativ von „kalt“."
+      "explanation": "„Kälter“ ist der Komparativ von „kalt“.", "explanationAr": "kälter هي صيغة المقارنة من kalt."
     },
     {
       "sentence": "Sara läuft von allen ___.",
@@ -33,7 +33,7 @@
         "schnell"
       ],
       "answer": "am schnellsten",
-      "explanation": "Der prädikative Superlativ lautet „am schnellsten“."
+      "explanation": "Der prädikative Superlativ lautet „am schnellsten“.", "explanationAr": "صيغة التفضيل هنا: am schnellsten."
     },
     {
       "sentence": "Der Zug ist ___ als der Bus.",
@@ -43,7 +43,7 @@
         "bequem"
       ],
       "answer": "bequemer",
-      "explanation": "„Bequem“ bildet den Komparativ mit -er."
+      "explanation": "„Bequem“ bildet den Komparativ mit -er.", "explanationAr": "bequem تأخذ er في المقارنة."
     },
     {
       "sentence": "Das ist die ___ Aufgabe.",
@@ -53,12 +53,12 @@
         "am leicht"
       ],
       "answer": "leichteste",
-      "explanation": "Vor einem Nomen verwendet man „die leichteste Aufgabe“."
+      "explanation": "Vor einem Nomen verwendet man „die leichteste Aufgabe“.", "explanationAr": "قبل الاسم نقول die leichteste Aufgabe."
     },
-    {"sentence": "Das Flugzeug ist ___ als das Auto.", "options": ["schneller", "schnell", "am schnellsten"], "answer": "schneller", "explanation": "Vor „als“ steht der Komparativ."},
-    {"sentence": "Anna ist ___ als Tom.", "options": ["älter", "alter", "am ältesten"], "answer": "älter", "explanation": "„alt“ bekommt im Komparativ einen Umlaut."},
-    {"sentence": "Ich trinke ___ Tee als Kaffee.", "options": ["lieber", "gerner", "am liebsten"], "answer": "lieber", "explanation": "gern – lieber – am liebsten."},
-    {"sentence": "Dieser Berg ist am ___.", "options": ["höchsten", "hohsten", "höher"], "answer": "höchsten", "explanation": "hoch – höher – am höchsten."},
-    {"sentence": "Heute ist es so ___ wie gestern.", "options": ["kalt", "kälter", "am kältesten"], "answer": "kalt", "explanation": "Bei „so … wie“ steht die Grundform."}
+    {"sentence": "Das Flugzeug ist ___ als das Auto.", "options": ["schneller", "schnell", "am schnellsten"], "answer": "schneller", "explanation": "Vor „als“ steht der Komparativ.", "explanationAr": "قبل als تأتي صيغة المقارنة."},
+    {"sentence": "Anna ist ___ als Tom.", "options": ["älter", "alter", "am ältesten"], "answer": "älter", "explanation": "„alt“ bekommt im Komparativ einen Umlaut.", "explanationAr": "alt تأخذ Umlaut: älter."},
+    {"sentence": "Ich trinke ___ Tee als Kaffee.", "options": ["lieber", "gerner", "am liebsten"], "answer": "lieber", "explanation": "gern – lieber – am liebsten.", "explanationAr": "gern ثم lieber ثم am liebsten."},
+    {"sentence": "Dieser Berg ist am ___.", "options": ["höchsten", "hohsten", "höher"], "answer": "höchsten", "explanation": "hoch – höher – am höchsten.", "explanationAr": "hoch ثم höher ثم am höchsten."},
+    {"sentence": "Heute ist es so ___ wie gestern.", "options": ["kalt", "kälter", "am kältesten"], "answer": "kalt", "explanation": "Bei „so … wie“ steht die Grundform.", "explanationAr": "مع so … wie تبقى الصفة في أصلها."}
   ]
 }

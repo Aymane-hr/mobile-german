@@ -3,7 +3,7 @@
   "title": "Adjektivdeklination mit bestimmtem Artikel",
   "description": "Wähle die richtige Adjektivendung nach der, die oder das.",
   "rule": "Nach dem bestimmten Artikel bekommt das Adjektiv meist -e oder -en. Im Dativ steht sehr häufig -en.",
-  "tip": "Prüfe zuerst Kasus und Genus des Nomens.",
+  "tip": "Prüfe zuerst Kasus und Genus des Nomens.", "ruleAr": "بعد أداة التعريف تأخذ الصفة غالبا النهاية e أو en. وفي Dativ تكون النهاية en.", "tipAr": "حدد أولا حالة الاسم وجنسه.",
   "questions": [
     {
       "sentence": "Der ___ Mann hilft mir.",
@@ -13,7 +13,7 @@
         "freundlicher"
       ],
       "answer": "freundliche",
-      "explanation": "Maskulin Nominativ nach „der“: Endung -e."
+      "explanation": "Maskulin Nominativ nach „der“: Endung -e.", "explanationAr": "مذكر Nominativ بعد der: النهاية e."
     },
     {
       "sentence": "Ich sehe den ___ Hund.",
@@ -23,7 +23,7 @@
         "kleiner"
       ],
       "answer": "kleinen",
-      "explanation": "Maskulin Akkusativ nach „den“: Endung -en."
+      "explanation": "Maskulin Akkusativ nach „den“: Endung -en.", "explanationAr": "مذكر Akkusativ بعد den: النهاية en."
     },
     {
       "sentence": "Sie spricht mit der ___ Lehrerin.",
@@ -33,7 +33,7 @@
         "neuer"
       ],
       "answer": "neuen",
-      "explanation": "Feminin Dativ nach „der“: Endung -en."
+      "explanation": "Feminin Dativ nach „der“: Endung -en.", "explanationAr": "مؤنث Dativ بعد der: النهاية en."
     },
     {
       "sentence": "Das ___ Kind spielt.",
@@ -43,7 +43,7 @@
         "müder"
       ],
       "answer": "müde",
-      "explanation": "Neutrum Nominativ nach „das“: Endung -e."
+      "explanation": "Neutrum Nominativ nach „das“: Endung -e.", "explanationAr": "محايد Nominativ بعد das: النهاية e."
     },
     {
       "sentence": "Wir besuchen die ___ Nachbarn.",
@@ -53,12 +53,12 @@
         "altes"
       ],
       "answer": "alten",
-      "explanation": "Plural Akkusativ nach „die“: Endung -en."
+      "explanation": "Plural Akkusativ nach „die“: Endung -en.", "explanationAr": "جمع Akkusativ بعد die: النهاية en."
     },
-    {"sentence": "Ich trage einen ___ Mantel.", "options": ["warmen", "warme", "warmer"], "answer": "warmen", "explanation": "Maskulin Akkusativ nach „einen“: -en."},
-    {"sentence": "Das ist eine ___ Idee.", "options": ["gute", "guten", "gutes"], "answer": "gute", "explanation": "Feminin Nominativ nach „eine“: -e."},
-    {"sentence": "Er fährt ein ___ Auto.", "options": ["rotes", "roter", "roten"], "answer": "rotes", "explanation": "Neutral Akkusativ nach „ein“: -es."},
-    {"sentence": "Wir wohnen in der ___ Stadt.", "options": ["alten", "alte", "alter"], "answer": "alten", "explanation": "Dativ nach „der“: -en."},
-    {"sentence": "Der ___ Hund schläft.", "options": ["kleine", "kleinen", "kleines"], "answer": "kleine", "explanation": "Maskulin Nominativ nach „der“: -e."}
+    {"sentence": "Ich trage einen ___ Mantel.", "options": ["warmen", "warme", "warmer"], "answer": "warmen", "explanation": "Maskulin Akkusativ nach „einen“: -en.", "explanationAr": "مذكر Akkusativ بعد einen: النهاية en."},
+    {"sentence": "Das ist eine ___ Idee.", "options": ["gute", "guten", "gutes"], "answer": "gute", "explanation": "Feminin Nominativ nach „eine“: -e.", "explanationAr": "مؤنث Nominativ بعد eine: النهاية e."},
+    {"sentence": "Er fährt ein ___ Auto.", "options": ["rotes", "roter", "roten"], "answer": "rotes", "explanation": "Neutral Akkusativ nach „ein“: -es.", "explanationAr": "محايد Akkusativ بعد ein: النهاية es."},
+    {"sentence": "Wir wohnen in der ___ Stadt.", "options": ["alten", "alte", "alter"], "answer": "alten", "explanation": "Dativ nach „der“: -en.", "explanationAr": "Dativ بعد der: النهاية en."},
+    {"sentence": "Der ___ Hund schläft.", "options": ["kleine", "kleinen", "kleines"], "answer": "kleine", "explanation": "Maskulin Nominativ nach „der“: -e.", "explanationAr": "مذكر Nominativ بعد der: النهاية e."}
   ]
 }

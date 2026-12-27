@@ -3,42 +3,42 @@
   "title": "Perfekt: haben oder sein?",
   "description": "Finde das richtige Hilfsverb im Perfekt und erzähle sicher von vergangenen Erlebnissen.",
   "rule": "Das Perfekt besteht aus einem Hilfsverb (haben oder sein) und dem Partizip II. Die meisten Verben bilden das Perfekt mit haben. Verben der Bewegung und Veränderung verwenden oft sein.",
-  "tip": "Frage dich: Gibt es eine Bewegung von A nach B oder eine Veränderung? Dann brauchst du oft sein.",
+  "tip": "Frage dich: Gibt es eine Bewegung von A nach B oder eine Veränderung? Dann brauchst du oft sein.", "ruleAr": "يتكون Perfekt من فعل مساعد (haben أو sein) وPartizip II. أغلب الأفعال مع haben، وأفعال الحركة والتحول غالبا مع sein.", "tipAr": "اسأل: هل هناك انتقال من مكان إلى آخر أو تغير في الحالة؟ إذن غالبا sein.",
   "questions": [
     {
       "sentence": "Ich ___ gestern einen Kuchen gebacken.",
       "options": ["habe", "bin", "hat"],
       "answer": "habe",
-      "explanation": "Backen beschreibt keine Ortsveränderung. Das Perfekt wird mit haben gebildet: Ich habe gebacken."
+      "explanation": "Backen beschreibt keine Ortsveränderung. Das Perfekt wird mit haben gebildet: Ich habe gebacken.", "explanationAr": "الخبز ليس انتقالا، لذلك haben."
     },
     {
       "sentence": "Wir ___ am Wochenende nach Hamburg gefahren.",
       "options": ["haben", "sind", "seid"],
       "answer": "sind",
-      "explanation": "Fahren beschreibt eine Bewegung von einem Ort zu einem anderen. Deshalb steht sein: Wir sind gefahren."
+      "explanation": "Fahren beschreibt eine Bewegung von einem Ort zu einem anderen. Deshalb steht sein: Wir sind gefahren.", "explanationAr": "السفر حركة من مكان إلى آخر، لذلك sein."
     },
     {
       "sentence": "Maria ___ ihre Freundin angerufen.",
       "options": ["hat", "ist", "habt"],
       "answer": "hat",
-      "explanation": "Anrufen ist keine Bewegung oder Veränderung. Das Verb bildet das Perfekt mit haben: Maria hat angerufen."
+      "explanation": "Anrufen ist keine Bewegung oder Veränderung. Das Verb bildet das Perfekt mit haben: Maria hat angerufen.", "explanationAr": "anrufen ليس حركة، لذلك haben."
     },
     {
       "sentence": "Der Zug ___ pünktlich angekommen.",
       "options": ["hat", "ist", "sind"],
       "answer": "ist",
-      "explanation": "Ankommen beschreibt eine Bewegung mit einem erreichten Ziel. Deshalb verwendet man sein: Der Zug ist angekommen."
+      "explanation": "Ankommen beschreibt eine Bewegung mit einem erreichten Ziel. Deshalb verwendet man sein: Der Zug ist angekommen.", "explanationAr": "ankommen حركة وصلت إلى غايتها، لذلك sein."
     },
     {
       "sentence": "Du ___ gestern lange geschlafen.",
       "options": ["hast", "bist", "hat"],
       "answer": "hast",
-      "explanation": "Schlafen beschreibt hier keine Ortsveränderung. Das Perfekt lautet: Du hast geschlafen."
+      "explanation": "Schlafen beschreibt hier keine Ortsveränderung. Das Perfekt lautet: Du hast geschlafen.", "explanationAr": "النوم ليس انتقالا، لذلك haben."
     },
-    {"sentence": "Ich ___ gestern Pizza gegessen.", "options": ["habe", "bin", "hat"], "answer": "habe", "explanation": "„Essen“ bildet das Perfekt mit „haben“."},
-    {"sentence": "Er ___ nach Köln gefahren.", "options": ["ist", "hat", "bist"], "answer": "ist", "explanation": "Bewegung zu einem Ziel: „sein“."},
-    {"sentence": "Wir haben lange ___.", "options": ["gearbeitet", "arbeiten", "gearbeiten"], "answer": "gearbeitet", "explanation": "Partizip II: gearbeitet."},
-    {"sentence": "Sie ___ um sieben Uhr aufgestanden.", "options": ["ist", "hat", "bin"], "answer": "ist", "explanation": "„Aufstehen“ bildet das Perfekt mit „sein“."},
-    {"sentence": "Hast du den Film ___?", "options": ["gesehen", "sehen", "geseht"], "answer": "gesehen", "explanation": "Partizip II von „sehen“: gesehen."}
+    {"sentence": "Ich ___ gestern Pizza gegessen.", "options": ["habe", "bin", "hat"], "answer": "habe", "explanation": "„Essen“ bildet das Perfekt mit „haben“.", "explanationAr": "essen يأخذ haben."},
+    {"sentence": "Er ___ nach Köln gefahren.", "options": ["ist", "hat", "bist"], "answer": "ist", "explanation": "Bewegung zu einem Ziel: „sein“.", "explanationAr": "حركة نحو وجهة: sein."},
+    {"sentence": "Wir haben lange ___.", "options": ["gearbeitet", "arbeiten", "gearbeiten"], "answer": "gearbeitet", "explanation": "Partizip II: gearbeitet.", "explanationAr": "Partizip II من arbeiten هو gearbeitet."},
+    {"sentence": "Sie ___ um sieben Uhr aufgestanden.", "options": ["ist", "hat", "bin"], "answer": "ist", "explanation": "„Aufstehen“ bildet das Perfekt mit „sein“.", "explanationAr": "aufstehen يأخذ sein."},
+    {"sentence": "Hast du den Film ___?", "options": ["gesehen", "sehen", "geseht"], "answer": "gesehen", "explanation": "Partizip II von „sehen“: gesehen.", "explanationAr": "Partizip II من sehen هو gesehen."}
   ]
 }

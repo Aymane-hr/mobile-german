@@ -3,7 +3,7 @@
   "title": "Präteritum: haben, sein und Modalverben",
   "description": "Trainiere häufige Vergangenheitsformen.",
   "rule": "„Haben“ und „sein“ sowie Modalverben werden im Alltag oft im Präteritum verwendet: hatte, war, konnte, musste.",
-  "tip": "Bei Modalverben steht das Vollverb im Infinitiv am Satzende.",
+  "tip": "Bei Modalverben steht das Vollverb im Infinitiv am Satzende.", "ruleAr": "الأفعال haben وsein والأفعال المساعدة تستعمل غالبا في الماضي البسيط: hatte وwar وkonnte وmusste.", "tipAr": "مع الأفعال المساعدة يأتي الفعل الأساسي في المصدر آخر الجملة.",
   "questions": [
     {
       "sentence": "Gestern ___ ich sehr müde.",
@@ -13,7 +13,7 @@
         "gewesen"
       ],
       "answer": "war",
-      "explanation": "Das Präteritum von „sein“ bei „ich“ lautet „war“."
+      "explanation": "Das Präteritum von „sein“ bei „ich“ lautet „war“.", "explanationAr": "ماضي sein مع ich هو war."
     },
     {
       "sentence": "Als Kind ___ er einen Hund.",
@@ -23,7 +23,7 @@
         "haben"
       ],
       "answer": "hatte",
-      "explanation": "Das Präteritum von „haben“ bei „er“ lautet „hatte“."
+      "explanation": "Das Präteritum von „haben“ bei „er“ lautet „hatte“.", "explanationAr": "ماضي haben مع er هو hatte."
     },
     {
       "sentence": "Gestern ___ wir lange arbeiten.",
@@ -33,7 +33,7 @@
         "gemusst"
       ],
       "answer": "mussten",
-      "explanation": "Das Präteritum von „müssen“ bei „wir“ lautet „mussten“."
+      "explanation": "Das Präteritum von „müssen“ bei „wir“ lautet „mussten“.", "explanationAr": "ماضي müssen مع wir هو mussten."
     },
     {
       "sentence": "Schon als Kind ___ sie gut schwimmen.",
@@ -43,7 +43,7 @@
         "gekonnt"
       ],
       "answer": "konnte",
-      "explanation": "Das Präteritum von „können“ bei „sie“ lautet „konnte“."
+      "explanation": "Das Präteritum von „können“ bei „sie“ lautet „konnte“.", "explanationAr": "ماضي können مع sie هو konnte."
     },
     {
       "sentence": "Ich ___ früher Arzt werden.",
@@ -53,12 +53,12 @@
         "gewollt"
       ],
       "answer": "wollte",
-      "explanation": "Das Präteritum von „wollen“ bei „ich“ lautet „wollte“."
+      "explanation": "Das Präteritum von „wollen“ bei „ich“ lautet „wollte“.", "explanationAr": "ماضي wollen مع ich هو wollte."
     },
-    {"sentence": "Gestern ___ wir zu Hause.", "options": ["waren", "war", "wart"], "answer": "waren", "explanation": "„sein“: wir waren."},
-    {"sentence": "Als Kind ___ ich eine Katze.", "options": ["hatte", "hatten", "hattest"], "answer": "hatte", "explanation": "„haben“: ich hatte."},
-    {"sentence": "Er ___ gestern nicht kommen.", "options": ["konnte", "konntest", "konnten"], "answer": "konnte", "explanation": "„können“: er konnte."},
-    {"sentence": "___ du am Montag krank?", "options": ["Warst", "War", "Wart"], "answer": "Warst", "explanation": "„sein“: du warst."},
-    {"sentence": "Früher ___ ihr früh aufstehen.", "options": ["musstet", "musste", "mussten"], "answer": "musstet", "explanation": "„müssen“: ihr musstet."}
+    {"sentence": "Gestern ___ wir zu Hause.", "options": ["waren", "war", "wart"], "answer": "waren", "explanation": "„sein“: wir waren.", "explanationAr": "مع wir نقول waren."},
+    {"sentence": "Als Kind ___ ich eine Katze.", "options": ["hatte", "hatten", "hattest"], "answer": "hatte", "explanation": "„haben“: ich hatte.", "explanationAr": "مع ich نقول hatte."},
+    {"sentence": "Er ___ gestern nicht kommen.", "options": ["konnte", "konntest", "konnten"], "answer": "konnte", "explanation": "„können“: er konnte.", "explanationAr": "مع er نقول konnte."},
+    {"sentence": "___ du am Montag krank?", "options": ["Warst", "War", "Wart"], "answer": "Warst", "explanation": "„sein“: du warst.", "explanationAr": "مع du نقول warst."},
+    {"sentence": "Früher ___ ihr früh aufstehen.", "options": ["musstet", "musste", "mussten"], "answer": "musstet", "explanation": "„müssen“: ihr musstet.", "explanationAr": "مع ihr نقول musstet."}
   ]
 }
