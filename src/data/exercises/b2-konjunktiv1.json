@@ -3,7 +3,7 @@
   "title": "Konjunktiv I in der indirekten Rede",
   "description": "Erkenne typische Formen der indirekten Rede.",
   "rule": "Der Konjunktiv I gibt Aussagen anderer Personen indirekt wieder: Er sagt, er sei krank. Setze in dieser Übung den Konjunktiv I ein.",
-  "tip": "Wichtige Formen: sein → sei, haben → habe, werden → werde.",
+  "tip": "Wichtige Formen: sein → sei, haben → habe, werden → werde.", "ruleAr": "ينقل Konjunktiv I كلام الآخرين بشكل غير مباشر: Er sagt, er sei krank. استعمله في هذا التمرين.", "tipAr": "أهم الصيغ: sein تصير sei، وhaben تصير habe، وwerden تصير werde.",
   "questions": [
     {
       "sentence": "Der Sprecher sagt, er ___ verhindert.",
@@ -13,7 +13,7 @@
         "war"
       ],
       "answer": "sei",
-      "explanation": "Konjunktiv I von „sein“ bei „er“ lautet „sei“."
+      "explanation": "Konjunktiv I von „sein“ bei „er“ lautet „sei“.", "explanationAr": "صيغة sein مع er هي sei."
     },
     {
       "sentence": "Die Ministerin erklärt, sie ___ neue Maßnahmen.",
@@ -23,7 +23,7 @@
         "plante"
       ],
       "answer": "plane",
-      "explanation": "Konjunktiv I von „planen“ lautet „plane“."
+      "explanation": "Konjunktiv I von „planen“ lautet „plane“.", "explanationAr": "صيغة planen هي plane."
     },
     {
       "sentence": "Der Zeuge berichtet, er ___ nichts gesehen.",
@@ -33,7 +33,7 @@
         "hatte"
       ],
       "answer": "habe",
-      "explanation": "Konjunktiv I von „haben“ lautet „habe“."
+      "explanation": "Konjunktiv I von „haben“ lautet „habe“.", "explanationAr": "صيغة haben هي habe."
     },
     {
       "sentence": "Die Firma teilt mit, sie ___ expandieren.",
@@ -43,7 +43,7 @@
         "würde"
       ],
       "answer": "werde",
-      "explanation": "Konjunktiv I von „werden“ lautet „werde“."
+      "explanation": "Konjunktiv I von „werden“ lautet „werde“.", "explanationAr": "صيغة werden هي werde."
     },
     {
       "sentence": "Die Expertin sagt, die Lage ___ stabil.",
@@ -53,12 +53,12 @@
         "war"
       ],
       "answer": "sei",
-      "explanation": "„Sei“ ist die Konjunktiv-I-Form von „sein“."
+      "explanation": "„Sei“ ist die Konjunktiv-I-Form von „sein“.", "explanationAr": "sei هي صيغة Konjunktiv I من sein."
     },
-    {"sentence": "Er sagt, er ___ keine Zeit. (haben)", "options": ["habe", "haben", "habest"], "answer": "habe", "explanation": "Konjunktiv I, 3. Person: er habe."},
-    {"sentence": "Sie sagt, sie ___ krank. (sein)", "options": ["sei", "seien", "seist"], "answer": "sei", "explanation": "Konjunktiv I: sie sei."},
-    {"sentence": "Er behauptet, er ___ alles. (wissen)", "options": ["wisse", "wissest", "wissen"], "answer": "wisse", "explanation": "Konjunktiv I: er wisse."},
-    {"sentence": "Sie erklärt, sie ___ morgen kommen. (können)", "options": ["könne", "können", "könnest"], "answer": "könne", "explanation": "Konjunktiv I: sie könne."},
-    {"sentence": "Der Chef sagt, die Firma ___ neue Leute. (suchen)", "options": ["suche", "suchest", "suchen"], "answer": "suche", "explanation": "Konjunktiv I: sie suche."}
+    {"sentence": "Er sagt, er ___ keine Zeit. (haben)", "options": ["habe", "haben", "habest"], "answer": "habe", "explanation": "Konjunktiv I, 3. Person: er habe.", "explanationAr": "مع er نقول habe."},
+    {"sentence": "Sie sagt, sie ___ krank. (sein)", "options": ["sei", "seien", "seist"], "answer": "sei", "explanation": "Konjunktiv I: sie sei.", "explanationAr": "مع sie نقول sei."},
+    {"sentence": "Er behauptet, er ___ alles. (wissen)", "options": ["wisse", "wissest", "wissen"], "answer": "wisse", "explanation": "Konjunktiv I: er wisse.", "explanationAr": "مع er نقول wisse."},
+    {"sentence": "Sie erklärt, sie ___ morgen kommen. (können)", "options": ["könne", "können", "könnest"], "answer": "könne", "explanation": "Konjunktiv I: sie könne.", "explanationAr": "مع sie نقول könne."},
+    {"sentence": "Der Chef sagt, die Firma ___ neue Leute. (suchen)", "options": ["suche", "suchest", "suchen"], "answer": "suche", "explanation": "Konjunktiv I: sie suche.", "explanationAr": "مع sie (die Firma) نقول suche."}
   ]
 }

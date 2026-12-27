@@ -3,7 +3,7 @@
   "title": "Passiv mit Modalverben",
   "description": "Bilde Passivsätze mit müssen, können und sollen.",
   "rule": "Das Vorgangspassiv mit Modalverb wird mit Modalverb + Partizip II + werden im Infinitiv gebildet.",
-  "tip": "Das Modalverb wird konjugiert; „werden“ steht am Satzende.",
+  "tip": "Das Modalverb wird konjugiert; „werden“ steht am Satzende.", "ruleAr": "المبني للمجهول مع فعل مساعد: الفعل المساعد ثم Partizip II ثم werden في المصدر.", "tipAr": "الفعل المساعد يتصرف، وwerden تأتي في آخر الجملة.",
   "questions": [
     {
       "sentence": "Der Bericht muss heute ___.",
@@ -13,7 +13,7 @@
         "geschrieben wird"
       ],
       "answer": "geschrieben werden",
-      "explanation": "Nach „muss“ folgen Partizip II und „werden“."
+      "explanation": "Nach „muss“ folgen Partizip II und „werden“.", "explanationAr": "بعد muss يأتي Partizip II ثم werden."
     },
     {
       "sentence": "Die Daten können online ___ werden.",
@@ -23,7 +23,7 @@
         "gespeichert sein"
       ],
       "answer": "gespeichert",
-      "explanation": "Das Partizip II steht vor „werden“."
+      "explanation": "Das Partizip II steht vor „werden“.", "explanationAr": "Partizip II يأتي قبل werden."
     },
     {
       "sentence": "Die Regeln sollen ___ werden.",
@@ -33,7 +33,7 @@
         "beachteten"
       ],
       "answer": "beachtet",
-      "explanation": "Das Partizip II lautet „beachtet“."
+      "explanation": "Das Partizip II lautet „beachtet“.", "explanationAr": "Partizip II من beachten هو beachtet."
     },
     {
       "sentence": "Die Rechnung muss ___ werden.",
@@ -43,7 +43,7 @@
         "bezahlt ist"
       ],
       "answer": "bezahlt",
-      "explanation": "Die Passivkonstruktion lautet „muss bezahlt werden“."
+      "explanation": "Die Passivkonstruktion lautet „muss bezahlt werden“.", "explanationAr": "الصيغة هي: muss bezahlt werden."
     },
     {
       "sentence": "Hier darf nicht ___ werden.",
@@ -53,12 +53,12 @@
         "geraucht sein"
       ],
       "answer": "geraucht",
-      "explanation": "Unpersönliches Passiv: „Es darf nicht geraucht werden“."
+      "explanation": "Unpersönliches Passiv: „Es darf nicht geraucht werden“.", "explanationAr": "مبني للمجهول بلا فاعل محدد."
     },
-    {"sentence": "Das Fenster muss ___ werden.", "options": ["geschlossen", "schließen", "schloss"], "answer": "geschlossen", "explanation": "Modalverb + Partizip II + werden."},
-    {"sentence": "Die Rechnung kann online ___ werden.", "options": ["bezahlt", "bezahlen", "bezahlte"], "answer": "bezahlt", "explanation": "Passiv braucht das Partizip II."},
-    {"sentence": "Hier darf nicht geraucht ___.", "options": ["werden", "wird", "worden"], "answer": "werden", "explanation": "Nach dem Modalverb steht „werden“."},
-    {"sentence": "Die Aufgaben ___ bis Freitag erledigt werden.", "options": ["müssen", "muss", "musst"], "answer": "müssen", "explanation": "Plural: die Aufgaben müssen."},
-    {"sentence": "Der Antrag soll heute ___.", "options": ["geprüft werden", "prüfen werden", "geprüft wird"], "answer": "geprüft werden", "explanation": "Partizip II + werden."}
+    {"sentence": "Das Fenster muss ___ werden.", "options": ["geschlossen", "schließen", "schloss"], "answer": "geschlossen", "explanation": "Modalverb + Partizip II + werden.", "explanationAr": "فعل مساعد ثم Partizip II ثم werden."},
+    {"sentence": "Das Auto kann morgen ___ werden.", "options": ["repariert", "reparieren", "reparierte"], "answer": "repariert", "explanation": "Passiv braucht das Partizip II.", "explanationAr": "المبني للمجهول يحتاج Partizip II."},
+    {"sentence": "Die Tür darf nicht geöffnet ___.", "options": ["werden", "wird", "worden"], "answer": "werden", "explanation": "Nach dem Modalverb steht „werden“.", "explanationAr": "بعد الفعل المساعد تأتي werden."},
+    {"sentence": "Die Aufgaben ___ bis Freitag erledigt werden.", "options": ["müssen", "muss", "musst"], "answer": "müssen", "explanation": "Plural: die Aufgaben müssen.", "explanationAr": "الفاعل جمع: müssen."},
+    {"sentence": "Der Antrag soll heute ___.", "options": ["geprüft werden", "prüfen werden", "geprüft wird"], "answer": "geprüft werden", "explanation": "Partizip II + werden.", "explanationAr": "Partizip II ثم werden."}
   ]
 }
