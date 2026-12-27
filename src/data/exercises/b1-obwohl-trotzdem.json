@@ -3,7 +3,7 @@
   "title": "Obwohl und trotzdem",
   "description": "Drücke Gegensätze mit Nebensatz und Hauptsatz aus.",
   "rule": "„Obwohl“ leitet einen Nebensatz ein; das Verb steht am Ende. „Trotzdem“ steht im Hauptsatz und das Verb bleibt auf Position 2.",
-  "tip": "Nach „obwohl“ kommt das Verb ans Ende; nach „trotzdem“ folgt das Verb direkt.",
+  "tip": "Nach „obwohl“ kommt das Verb ans Ende; nach „trotzdem“ folgt das Verb direkt.", "ruleAr": "obwohl تبدأ جملة فرعية وفعلها في الآخر. أما trotzdem فتأتي في الجملة الرئيسية ويبقى الفعل في المرتبة الثانية.", "tipAr": "بعد obwohl الفعل في الآخر، وبعد trotzdem يأتي الفعل مباشرة.",
   "questions": [
     {
       "sentence": "___ es regnet, gehen wir spazieren.",
@@ -13,7 +13,7 @@
         "Deshalb"
       ],
       "answer": "Obwohl",
-      "explanation": "„Obwohl“ leitet den Gegensatz als Nebensatz ein."
+      "explanation": "„Obwohl“ leitet den Gegensatz als Nebensatz ein.", "explanationAr": "obwohl تعبر عن التناقض في جملة فرعية."
     },
     {
       "sentence": "Es regnet. ___ gehen wir spazieren.",
@@ -23,7 +23,7 @@
         "Weil"
       ],
       "answer": "Trotzdem",
-      "explanation": "„Trotzdem“ steht hier auf Position 1 im Hauptsatz."
+      "explanation": "„Trotzdem“ steht hier auf Position 1 im Hauptsatz.", "explanationAr": "trotzdem في المرتبة الأولى."
     },
     {
       "sentence": "Obwohl er krank ___, arbeitet er.",
@@ -33,7 +33,7 @@
         "warum"
       ],
       "answer": "ist",
-      "explanation": "Im obwohl-Nebensatz steht das Verb am Ende."
+      "explanation": "Im obwohl-Nebensatz steht das Verb am Ende.", "explanationAr": "في جملة obwohl الفعل في الآخر."
     },
     {
       "sentence": "Sie hat wenig Zeit. Trotzdem ___ sie uns.",
@@ -43,7 +43,7 @@
         "besuchen"
       ],
       "answer": "besucht",
-      "explanation": "Nach „trotzdem“ auf Position 1 folgt das Verb auf Position 2."
+      "explanation": "Nach „trotzdem“ auf Position 1 folgt das Verb auf Position 2.", "explanationAr": "بعد trotzdem يأتي الفعل."
     },
     {
       "sentence": "Obwohl ich müde bin, ___ ich weiter.",
@@ -53,12 +53,12 @@
         "lernen"
       ],
       "answer": "lerne",
-      "explanation": "Nach dem Nebensatz steht das Verb im Hauptsatz auf Position 2."
+      "explanation": "Nach dem Nebensatz steht das Verb im Hauptsatz auf Position 2.", "explanationAr": "بعد الجملة الفرعية يأتي فعل الجملة الرئيسية."
     },
-    {"sentence": "___ er krank ist, arbeitet er.", "options": ["Obwohl", "Trotzdem", "Deshalb"], "answer": "Obwohl", "explanation": "„Obwohl“ leitet einen Nebensatz ein."},
-    {"sentence": "Er ist krank. ___ arbeitet er.", "options": ["Trotzdem", "Obwohl", "Weil"], "answer": "Trotzdem", "explanation": "Nach „trotzdem“ folgt das Verb."},
-    {"sentence": "Sie geht spazieren, ___ es kalt ist.", "options": ["obwohl", "trotzdem", "deshalb"], "answer": "obwohl", "explanation": "Das Verb steht am Ende: „obwohl“."},
-    {"sentence": "Ich habe viel gelernt. ___ war die Prüfung schwer.", "options": ["Trotzdem", "Obwohl", "Dass"], "answer": "Trotzdem", "explanation": "Ein Gegensatz im Hauptsatz: „trotzdem“."},
-    {"sentence": "Obwohl ich müde bin, ___ ich nicht.", "options": ["schlafe", "ich schlafe", "schlafen"], "answer": "schlafe", "explanation": "Nach dem Nebensatz steht zuerst das Verb."}
+    {"sentence": "___ er krank ist, arbeitet er.", "options": ["Obwohl", "Trotzdem", "Deshalb"], "answer": "Obwohl", "explanation": "„Obwohl“ leitet einen Nebensatz ein.", "explanationAr": "obwohl تبدأ جملة فرعية."},
+    {"sentence": "Er ist krank. ___ arbeitet er.", "options": ["Trotzdem", "Obwohl", "Weil"], "answer": "Trotzdem", "explanation": "Nach „trotzdem“ folgt das Verb.", "explanationAr": "بعد trotzdem يأتي الفعل."},
+    {"sentence": "Sie geht spazieren, ___ es kalt ist.", "options": ["obwohl", "trotzdem", "deshalb"], "answer": "obwohl", "explanation": "Das Verb steht am Ende: „obwohl“.", "explanationAr": "الفعل في الآخر: obwohl."},
+    {"sentence": "Ich habe viel gelernt. ___ war die Prüfung schwer.", "options": ["Trotzdem", "Obwohl", "Dass"], "answer": "Trotzdem", "explanation": "Ein Gegensatz im Hauptsatz: „trotzdem“.", "explanationAr": "تناقض في جملة رئيسية: trotzdem."},
+    {"sentence": "Obwohl ich müde bin, ___ ich nicht.", "options": ["schlafe", "ich schlafe", "schlafen"], "answer": "schlafe", "explanation": "Nach dem Nebensatz steht zuerst das Verb.", "explanationAr": "بعد الجملة الفرعية يأتي الفعل أولا."}
   ]
 }

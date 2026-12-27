@@ -3,7 +3,7 @@
   "title": "Indirekte Fragen",
   "description": "Bilde höfliche Fragen mit Fragewort oder ob.",
   "rule": "In indirekten Fragen steht das konjugierte Verb am Ende. Ja/Nein-Fragen werden mit „ob“ eingeleitet.",
-  "tip": "Nach „Ich möchte wissen“ folgt ein Nebensatz.",
+  "tip": "Nach „Ich möchte wissen“ folgt ein Nebensatz.", "ruleAr": "في السؤال غير المباشر يأتي الفعل المصرف في الآخر. وأسئلة نعم أو لا تبدأ بـ ob.", "tipAr": "بعد Ich möchte wissen تأتي جملة فرعية.",
   "questions": [
     {
       "sentence": "Wo der Bahnhof ___, weiß ich nicht.",
@@ -13,13 +13,13 @@
         "sein"
       ],
       "answer": "ist",
-      "explanation": "Das Verb steht am Ende der indirekten Frage."
+      "explanation": "Das Verb steht am Ende der indirekten Frage.", "explanationAr": "الفعل في آخر السؤال غير المباشر."
     },
     {
       "sentence": "Ich möchte wissen, ___ du Zeit hast.",
       "options": ["ob", "wer", "was"],
       "answer": "ob",
-      "explanation": "Bei einer Ja/Nein-Frage verwendet man „ob“."
+      "explanation": "Bei einer Ja/Nein-Frage verwendet man „ob“.", "explanationAr": "سؤال نعم أو لا: ob."
     },
     {
       "sentence": "Weißt du, wann der Zug ___?",
@@ -29,7 +29,7 @@
         "abfahren"
       ],
       "answer": "abfährt",
-      "explanation": "Das trennbare Verb bleibt im Nebensatz zusammen."
+      "explanation": "Das trennbare Verb bleibt im Nebensatz zusammen.", "explanationAr": "الفعل المنفصل يبقى متصلا في الجملة الفرعية."
     },
     {
       "sentence": "Erklären Sie mir, warum der Kurs ___.",
@@ -39,7 +39,7 @@
         "ausfallen"
       ],
       "answer": "ausfällt",
-      "explanation": "Das trennbare Verb steht am Ende des Nebensatzes."
+      "explanation": "Das trennbare Verb steht am Ende des Nebensatzes.", "explanationAr": "الفعل المنفصل يأتي متصلا في الآخر."
     },
     {
       "sentence": "Ich frage mich, wie lange die Fahrt ___.",
@@ -49,12 +49,12 @@
         "dauern"
       ],
       "answer": "dauert",
-      "explanation": "Das Verb „dauert“ steht am Ende."
+      "explanation": "Das Verb „dauert“ steht am Ende.", "explanationAr": "الفعل dauert في الآخر."
     },
-    {"sentence": "Weißt du, ___ er wohnt?", "options": ["wo", "wer", "was"], "answer": "wo", "explanation": "Gefragt wird nach dem Ort."},
-    {"sentence": "Ich frage mich, ___ sie kommt.", "options": ["ob", "wer", "was"], "answer": "ob", "explanation": "Ja/Nein-Frage: „ob“."},
-    {"sentence": "Kannst du mir sagen, wie spät ___?", "options": ["es ist", "ist es", "es sein"], "answer": "es ist", "explanation": "Das Verb steht am Ende."},
-    {"sentence": "Er will wissen, warum du Deutsch ___.", "options": ["lernst", "lernen", "du lernst"], "answer": "lernst", "explanation": "Das Verb passt zu „du“ und steht am Ende."},
-    {"sentence": "Ich weiß nicht, ___ das Buch gehört.", "options": ["wem", "wer", "wen"], "answer": "wem", "explanation": "„gehören“ verlangt den Dativ."}
+    {"sentence": "Weißt du, ___ er wohnt?", "options": ["wo", "wer", "was"], "answer": "wo", "explanation": "Gefragt wird nach dem Ort.", "explanationAr": "السؤال عن المكان."},
+    {"sentence": "Ich frage mich, ___ sie kommt.", "options": ["ob", "wer", "was"], "answer": "ob", "explanation": "Ja/Nein-Frage: „ob“.", "explanationAr": "سؤال نعم أو لا: ob."},
+    {"sentence": "Kannst du mir sagen, wie spät ___?", "options": ["es ist", "ist es", "es sein"], "answer": "es ist", "explanation": "Das Verb steht am Ende.", "explanationAr": "الفعل في آخر الجملة."},
+    {"sentence": "Er will wissen, warum du Deutsch ___.", "options": ["lernst", "lernen", "du lernst"], "answer": "lernst", "explanation": "Das Verb passt zu „du“ und steht am Ende.", "explanationAr": "الفعل يتبع du ويأتي في الآخر."},
+    {"sentence": "Ich weiß nicht, ___ das Buch gehört.", "options": ["wem", "wer", "wen"], "answer": "wem", "explanation": "„gehören“ verlangt den Dativ.", "explanationAr": "gehören يتطلب Dativ."}
   ]
 }

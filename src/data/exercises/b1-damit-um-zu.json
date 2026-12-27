@@ -3,7 +3,7 @@
   "title": "Damit oder um … zu",
   "description": "Formuliere Ziele und Absichten mit passenden Konstruktionen.",
   "rule": "„Um … zu“ passt normalerweise bei gleichem Subjekt. „Damit“ wird verwendet, wenn die Subjekte unterschiedlich sind.",
-  "tip": "Vergleiche die Subjekte in beiden Teilsätzen.",
+  "tip": "Vergleiche die Subjekte in beiden Teilsätzen.", "ruleAr": "نستعمل um … zu عندما يكون الفاعل نفسه، وdamit عندما يختلف الفاعل.", "tipAr": "قارن الفاعل في الجملتين.",
   "questions": [
     {
       "sentence": "Ich lerne viel, ___ die Prüfung zu bestehen.",
@@ -13,7 +13,7 @@
         "weil"
       ],
       "answer": "um",
-      "explanation": "Das Subjekt bleibt „ich“; deshalb passt „um … zu“."
+      "explanation": "Das Subjekt bleibt „ich“; deshalb passt „um … zu“.", "explanationAr": "الفاعل نفسه (ich): um … zu."
     },
     {
       "sentence": "Ich spreche langsam, ___ du mich verstehst.",
@@ -23,7 +23,7 @@
         "obwohl"
       ],
       "answer": "damit",
-      "explanation": "Die Subjekte sind verschieden: ich spreche, du verstehst."
+      "explanation": "Die Subjekte sind verschieden: ich spreche, du verstehst.", "explanationAr": "الفاعلان مختلفان: ich وdu."
     },
     {
       "sentence": "Sie spart Geld, ___ ein Auto zu kaufen.",
@@ -33,7 +33,7 @@
         "dass"
       ],
       "answer": "um",
-      "explanation": "Das Subjekt bleibt „sie“."
+      "explanation": "Das Subjekt bleibt „sie“.", "explanationAr": "الفاعل نفسه: sie."
     },
     {
       "sentence": "Der Lehrer erklärt es, ___ alle es verstehen.",
@@ -43,7 +43,7 @@
         "weil"
       ],
       "answer": "damit",
-      "explanation": "Lehrer und Lernende sind unterschiedliche Subjekte."
+      "explanation": "Lehrer und Lernende sind unterschiedliche Subjekte.", "explanationAr": "المعلم والمتعلمون فاعلان مختلفان."
     },
     {
       "sentence": "Wir fahren früh los, ___ pünktlich anzukommen.",
@@ -53,12 +53,12 @@
         "ob"
       ],
       "answer": "um",
-      "explanation": "Das Subjekt ist in beiden Handlungen „wir“."
+      "explanation": "Das Subjekt ist in beiden Handlungen „wir“.", "explanationAr": "الفاعل في الفعلين هو wir."
     },
-    {"sentence": "Er spart Geld, ___ ein Auto zu kaufen.", "options": ["um", "damit", "für"], "answer": "um", "explanation": "um … zu + Infinitiv."},
-    {"sentence": "Ich rufe an, ___ du Bescheid weißt.", "options": ["damit", "um", "zu"], "answer": "damit", "explanation": "Neues Subjekt: „damit“."},
-    {"sentence": "Sie lernt Deutsch, um in Berlin ___ studieren.", "options": ["zu", "um", "für"], "answer": "zu", "explanation": "um … zu + Infinitiv."},
-    {"sentence": "Wir fahren früh los, ___ wir nicht zu spät kommen.", "options": ["damit", "um", "zu"], "answer": "damit", "explanation": "Mit eigenem Subjekt steht „damit“."},
-    {"sentence": "Er geht in die Küche, um Tee ___.", "options": ["zu kochen", "kochen", "kocht"], "answer": "zu kochen", "explanation": "Nach „um“ steht „zu“ + Infinitiv."}
+    {"sentence": "Er spart Geld, ___ ein Auto zu kaufen.", "options": ["um", "damit", "für"], "answer": "um", "explanation": "um … zu + Infinitiv.", "explanationAr": "um … zu ثم المصدر."},
+    {"sentence": "Ich rufe an, ___ du Bescheid weißt.", "options": ["damit", "um", "zu"], "answer": "damit", "explanation": "Neues Subjekt: „damit“.", "explanationAr": "فاعل جديد: damit."},
+    {"sentence": "Sie lernt Deutsch, um in Berlin ___ studieren.", "options": ["zu", "um", "für"], "answer": "zu", "explanation": "um … zu + Infinitiv.", "explanationAr": "um … zu ثم المصدر."},
+    {"sentence": "Wir fahren früh los, ___ wir nicht zu spät kommen.", "options": ["damit", "um", "zu"], "answer": "damit", "explanation": "Mit eigenem Subjekt steht „damit“.", "explanationAr": "لكل جملة فاعلها: damit."},
+    {"sentence": "Er geht in die Küche, um Tee ___.", "options": ["zu kochen", "kochen", "kocht"], "answer": "zu kochen", "explanation": "Nach „um“ steht „zu“ + Infinitiv.", "explanationAr": "بعد um يأتي zu ثم المصدر."}
   ]
 }

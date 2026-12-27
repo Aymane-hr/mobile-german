@@ -3,7 +3,7 @@
   "title": "Plusquamperfekt",
   "description": "Beschreibe, was vor einem anderen Ereignis passiert war.",
   "rule": "Das Plusquamperfekt bildet man mit „hatte“ oder „war“ im Präteritum und dem Partizip II.",
-  "tip": "Bei Verben der Bewegung steht häufig „sein“.",
+  "tip": "Bei Verben der Bewegung steht häufig „sein“.", "ruleAr": "يتكون Plusquamperfekt من hatte أو war مع Partizip II، ويعبر عن حدث وقع قبل حدث آخر في الماضي.", "tipAr": "أفعال الحركة غالبا مع sein.",
   "questions": [
     {
       "sentence": "Als ich ankam, ___ der Film schon ___.",
@@ -13,7 +13,7 @@
         "hat … begonnen"
       ],
       "answer": "hatte … begonnen",
-      "explanation": "„Beginnen“ bildet das Plusquamperfekt mit „hatte“ + Partizip II."
+      "explanation": "„Beginnen“ bildet das Plusquamperfekt mit „hatte“ + Partizip II.", "explanationAr": "beginnen يأخذ hatte."
     },
     {
       "sentence": "Sie war müde, weil sie schlecht ___.",
@@ -23,7 +23,7 @@
         "schlafen hatte"
       ],
       "answer": "geschlafen hatte",
-      "explanation": "Im Nebensatz steht „hatte“ am Ende."
+      "explanation": "Im Nebensatz steht „hatte“ am Ende.", "explanationAr": "في الجملة الفرعية تأتي hatte في الآخر."
     },
     {
       "sentence": "Nachdem wir gegessen ___, gingen wir los.",
@@ -33,7 +33,7 @@
         "waren"
       ],
       "answer": "hatten",
-      "explanation": "„Essen“ bildet das Plusquamperfekt mit „hatten“."
+      "explanation": "„Essen“ bildet das Plusquamperfekt mit „hatten“.", "explanationAr": "essen يأخذ hatten."
     },
     {
       "sentence": "Als ich kam, ___ er schon nach Hause gegangen.",
@@ -43,7 +43,7 @@
         "ist"
       ],
       "answer": "war",
-      "explanation": "„Gehen“ bildet das Plusquamperfekt mit „war“."
+      "explanation": "„Gehen“ bildet das Plusquamperfekt mit „war“.", "explanationAr": "gehen يأخذ war."
     },
     {
       "sentence": "Ich konnte nicht zahlen, weil ich Geld ___.",
@@ -53,12 +53,12 @@
         "vergesse"
       ],
       "answer": "vergessen hatte",
-      "explanation": "Im Nebensatz steht die Verbgruppe am Ende."
+      "explanation": "Im Nebensatz steht die Verbgruppe am Ende.", "explanationAr": "في الجملة الفرعية المجموعة الفعلية في الآخر."
     },
-    {"sentence": "Nachdem er gegessen ___, ging er schlafen.", "options": ["hatte", "hat", "wird"], "answer": "hatte", "explanation": "Vorher passiert: Plusquamperfekt mit „hatte“."},
-    {"sentence": "Als wir ankamen, ___ der Zug schon abgefahren.", "options": ["war", "hatte", "wird"], "answer": "war", "explanation": "„Abfahren“ braucht „sein“."},
-    {"sentence": "Sie hatte den Brief ___, bevor er anrief.", "options": ["gelesen", "lesen", "las"], "answer": "gelesen", "explanation": "Plusquamperfekt: hatte + Partizip II."},
-    {"sentence": "Nachdem sie angekommen ___, rief sie mich an.", "options": ["war", "hatte", "wurde"], "answer": "war", "explanation": "„Ankommen“ braucht „sein“."},
-    {"sentence": "Ich ___ das nie gesehen, bevor ich nach Berlin kam.", "options": ["hatte", "war", "wurde"], "answer": "hatte", "explanation": "„Sehen“ braucht „haben“."}
+    {"sentence": "Nachdem er gegessen ___, ging er schlafen.", "options": ["hatte", "hat", "wird"], "answer": "hatte", "explanation": "Vorher passiert: Plusquamperfekt mit „hatte“.", "explanationAr": "حدث سابق: hatte."},
+    {"sentence": "Als wir ankamen, ___ der Zug schon abgefahren.", "options": ["war", "hatte", "wird"], "answer": "war", "explanation": "„Abfahren“ braucht „sein“.", "explanationAr": "abfahren يأخذ sein."},
+    {"sentence": "Sie hatte den Brief ___, bevor er anrief.", "options": ["gelesen", "lesen", "las"], "answer": "gelesen", "explanation": "Plusquamperfekt: hatte + Partizip II.", "explanationAr": "hatte مع Partizip II."},
+    {"sentence": "Nachdem sie angekommen ___, rief sie mich an.", "options": ["war", "hatte", "wurde"], "answer": "war", "explanation": "„Ankommen“ braucht „sein“.", "explanationAr": "ankommen يأخذ sein."},
+    {"sentence": "Ich ___ das nie gesehen, bevor ich nach Berlin kam.", "options": ["hatte", "war", "wurde"], "answer": "hatte", "explanation": "„Sehen“ braucht „haben“.", "explanationAr": "sehen يأخذ haben."}
   ]
 }

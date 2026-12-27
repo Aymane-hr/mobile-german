@@ -3,67 +3,67 @@
   "title": "Infinitiv mit zu und Infinitivgruppen",
   "description": "Übe Infinitivgruppen mit zu, um ... zu, ohne ... zu und statt ... zu sowie Sätze ohne zu.",
   "rule": "Viele Infinitive stehen mit „zu“; in Infinitivgruppen steht „zu“ vor dem Infinitiv. Zweckangaben können mit „um ... zu“, fehlende Handlungen mit „ohne ... zu“ und Alternativen mit „statt ... zu“ gebildet werden. Nach Modalverben und einigen Verben wie „lassen“ steht der Infinitiv ohne „zu“.",
-  "tip": "Prüfe, ob ein Modalverb oder „lassen“ den Infinitiv begleitet. Bei einer Zweckangabe stehen „um“ und „zu“ um die Wortgruppe; bei „ohne“ und „statt“ steht „zu“ direkt vor dem Infinitiv.",
+  "tip": "Prüfe, ob ein Modalverb oder „lassen“ den Infinitiv begleitet. Bei einer Zweckangabe stehen „um“ und „zu“ um die Wortgruppe; bei „ohne“ und „statt“ steht „zu“ direkt vor dem Infinitiv.", "ruleAr": "كثير من المصادر تأتي مع zu، مثل um … zu وohne … zu وstatt … zu. أما بعد الأفعال المساعدة وlassen فيأتي المصدر بلا zu.", "tipAr": "ابحث هل يوجد فعل مساعد أو lassen قبل أن تضع zu.",
   "questions": [
     {
       "sentence": "Ich hoffe, ___ .",
       "options": ["die Prüfung zu bestehen", "die Prüfung bestehen", "zu die Prüfung bestehen"],
       "answer": "die Prüfung zu bestehen",
-      "explanation": "Auf „hoffen“ kann eine Infinitivgruppe mit „zu“ folgen. Bei einem einfachen Verb steht „zu“ direkt davor."
+      "explanation": "Auf „hoffen“ kann eine Infinitivgruppe mit „zu“ folgen. Bei einem einfachen Verb steht „zu“ direkt davor.", "explanationAr": "بعد hoffen تأتي جملة مصدرية مع zu."
     },
     {
       "sentence": "Sie lernt jeden Abend, um ___ .",
       "options": ["die Prüfung zu bestehen", "die Prüfung bestehen", "zu die Prüfung bestehen"],
       "answer": "die Prüfung zu bestehen",
-      "explanation": "„Um ... zu“ bezeichnet hier den Zweck. „Zu“ steht vor dem Infinitiv „bestehen“."
+      "explanation": "„Um ... zu“ bezeichnet hier den Zweck. „Zu“ steht vor dem Infinitiv „bestehen“.", "explanationAr": "um … zu تعبر عن الغرض."
     },
     {
       "sentence": "Er verließ das Haus, ohne ___ .",
       "options": ["sich zu verabschieden", "sich verabschieden", "zu sich verabschieden"],
       "answer": "sich zu verabschieden",
-      "explanation": "„Ohne ... zu“ beschreibt eine Handlung, die nicht stattfindet. Das „zu“ steht vor dem Infinitiv „verabschieden“."
+      "explanation": "„Ohne ... zu“ beschreibt eine Handlung, die nicht stattfindet. Das „zu“ steht vor dem Infinitiv „verabschieden“.", "explanationAr": "ohne … zu فعل لم يحدث."
     },
     {
       "sentence": "Statt ___, nahm sie ein Taxi.",
       "options": ["auf den Bus zu warten", "auf den Bus warten", "zu auf den Bus warten"],
       "answer": "auf den Bus zu warten",
-      "explanation": "„Statt ... zu“ leitet hier eine alternative Handlung ein. „Zu“ steht vor dem Infinitiv „warten“."
+      "explanation": "„Statt ... zu“ leitet hier eine alternative Handlung ein. „Zu“ steht vor dem Infinitiv „warten“.", "explanationAr": "statt … zu فعل بديل."
     },
     {
       "sentence": "Wir müssen morgen früh ___ .",
       "options": ["aufstehen", "aufzustehen", "zu aufstehen"],
       "answer": "aufstehen",
-      "explanation": "Nach dem Modalverb „müssen“ steht der Infinitiv ohne „zu“ am Satzende."
+      "explanation": "Nach dem Modalverb „müssen“ steht der Infinitiv ohne „zu“ am Satzende.", "explanationAr": "بعد müssen المصدر بلا zu."
     },
     {
       "sentence": "Der Techniker lässt den Computer ___ .",
       "options": ["reparieren", "zu reparieren", "repariert"],
       "answer": "reparieren",
-      "explanation": "Nach „lassen“ steht in dieser Konstruktion der Infinitiv ohne „zu“: „lässt ... reparieren“."
+      "explanation": "Nach „lassen“ steht in dieser Konstruktion der Infinitiv ohne „zu“: „lässt ... reparieren“.", "explanationAr": "بعد lassen المصدر بلا zu."
     },
     {
       "sentence": "Mara hat vergessen, ___ .",
       "options": ["die Tür abzuschließen", "die Tür abschließen", "die Tür zu abschließen"],
       "answer": "die Tür abzuschließen",
-      "explanation": "Auf „vergessen“ kann eine Infinitivgruppe mit „zu“ folgen. Bei trennbaren Verben steht „zu“ zwischen Vorsilbe und Verbstamm."
+      "explanation": "Auf „vergessen“ kann eine Infinitivgruppe mit „zu“ folgen. Bei trennbaren Verben steht „zu“ zwischen Vorsilbe und Verbstamm.", "explanationAr": "في الفعل المنفصل تأتي zu بين البادئة والجذر."
     },
     {
       "sentence": "Paul ging in die Küche, um ___ .",
       "options": ["einen Kaffee zu machen", "einen Kaffee machen", "zu einen Kaffee machen"],
       "answer": "einen Kaffee zu machen",
-      "explanation": "„Um ... zu“ nennt den Zweck des Gangs. „Zu“ steht vor dem Infinitiv „machen“."
+      "explanation": "„Um ... zu“ nennt den Zweck des Gangs. „Zu“ steht vor dem Infinitiv „machen“.", "explanationAr": "um … zu تبين الغرض."
     },
     {
       "sentence": "Die Kinder spielen draußen, ohne ___ .",
       "options": ["laut zu sein", "laut sein", "zu laut sein"],
       "answer": "laut zu sein",
-      "explanation": "„Ohne ... zu“ bildet eine Infinitivgruppe. „Zu“ steht vor „sein“; das Adjektiv „laut“ steht davor."
+      "explanation": "„Ohne ... zu“ bildet eine Infinitivgruppe. „Zu“ steht vor „sein“; das Adjektiv „laut“ steht davor.", "explanationAr": "ohne … zu مع sein، والصفة قبلها."
     },
     {
       "sentence": "Ich versuche, den Text ___ .",
       "options": ["zu verstehen", "verstehen", "zu verstanden"],
       "answer": "zu verstehen",
-      "explanation": "Auf „versuchen“ folgt hier eine Infinitivgruppe mit „zu“: „zu verstehen“."
+      "explanation": "Auf „versuchen“ folgt hier eine Infinitivgruppe mit „zu“: „zu verstehen“.", "explanationAr": "بعد versuchen نستعمل zu."
     }
   ]
 }
