@@ -67,14 +67,17 @@ const learningResourceSchema = {
         <p>{exercise.description}</p>
       </header>
 
+      {exercise.ruleAr && <button type="button" class="level-link" data-ar-toggle aria-pressed="false">الشرح بالعربية</button>}
       <section class="rule-card" aria-label="Grammatik-Tipp">
         <div>
           <h2>Die Regel</h2>
           <p>{exercise.rule}</p>
+          {exercise.ruleAr && <p class="arabic" lang="ar" dir="rtl">{exercise.ruleAr}</p>}
         </div>
         <div>
           <h2>Merktipp</h2>
           <p>{exercise.tip}</p>
+          {exercise.tipAr && <p class="arabic" lang="ar" dir="rtl">{exercise.tipAr}</p>}
         </div>
       </section>
 
@@ -97,4 +100,17 @@ const learningResourceSchema = {
       </section>
     </div>
   </main>
+  <script>
+    const toggle = document.querySelector<HTMLButtonElement>("[data-ar-toggle]");
+    const show = (on: boolean) => {
+      document.documentElement.classList.toggle("show-ar", on);
+      toggle?.setAttribute("aria-pressed", String(on));
+    };
+    try { show(localStorage.getItem("dk-arabic") === "1"); } catch {}
+    toggle?.addEventListener("click", () => {
+      const on = !document.documentElement.classList.contains("show-ar");
+      show(on);
+      try { localStorage.setItem("dk-arabic", on ? "1" : "0"); } catch {}
+    });
+  </script>
 </BaseLayout>

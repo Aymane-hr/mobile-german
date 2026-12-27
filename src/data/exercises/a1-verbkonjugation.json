@@ -3,67 +3,67 @@
   "title": "Verben im Präsens konjugieren",
   "description": "Übe regelmäßige Verben und häufige unregelmäßige Verben wie fahren, lesen, sprechen, essen, sein und haben.",
   "rule": "Im Präsens bekommt das Verb eine Endung passend zum Subjekt: ich oft -e, du -st, er/sie/es -t, wir -en und ihr -t. Bei einigen Verben ändert sich zusätzlich der Stammvokal, zum Beispiel fahren – du fährst.",
-  "tip": "Bestimme zuerst das Subjekt. Prüfe danach, ob das Verb für du oder er/sie/es einen Stammvokalwechsel hat.",
+  "tip": "Bestimme zuerst das Subjekt. Prüfe danach, ob das Verb für du oder er/sie/es einen Stammvokalwechsel hat.", "ruleAr": "في المضارع يأخذ الفعل نهاية حسب الفاعل: ich غالبا e، وdu st، وer/sie/es t، وwir en، وihr t. بعض الأفعال يتغير فيها حرف العلة أيضا.", "tipAr": "حدد الفاعل أولا، ثم تأكد هل يتغير حرف العلة مع du أو er/sie/es.",
   "questions": [
     {
       "sentence": "Ich ___ jeden Morgen Deutsch.",
       "options": ["lerne", "lernst", "lernt"],
       "answer": "lerne",
-      "explanation": "Bei „ich“ erhält das regelmäßige Verb „lernen“ die Endung -e: ich lerne."
+      "explanation": "Bei „ich“ erhält das regelmäßige Verb „lernen“ die Endung -e: ich lerne.", "explanationAr": "مع ich يأخذ lernen النهاية e: ich lerne."
     },
     {
       "sentence": "Du ___ heute mit dem Bus zur Arbeit.",
       "options": ["fahre", "fährst", "fahrt"],
       "answer": "fährst",
-      "explanation": "Bei „fahren“ wechselt a bei „du“ zu ä. Die Endung ist -st: du fährst."
+      "explanation": "Bei „fahren“ wechselt a bei „du“ zu ä. Die Endung ist -st: du fährst.", "explanationAr": "في fahren تصير a مع du حرف ä: du fährst."
     },
     {
       "sentence": "Mila ___ jeden Abend ein Buch.",
       "options": ["lese", "liest", "lesen"],
       "answer": "liest",
-      "explanation": "„Mila“ entspricht „sie“. Bei „lesen“ wechselt e in der 3. Person Singular zu ie: sie liest."
+      "explanation": "„Mila“ entspricht „sie“. Bei „lesen“ wechselt e in der 3. Person Singular zu ie: sie liest.", "explanationAr": "Mila تعني sie، وفي lesen تصير e حرف ie: liest."
     },
     {
       "sentence": "Du ___ sehr leise.",
       "options": ["spreche", "sprichst", "sprecht"],
       "answer": "sprichst",
-      "explanation": "Bei „sprechen“ wechselt e bei „du“ zu i. Die richtige Form lautet „du sprichst“."
+      "explanation": "Bei „sprechen“ wechselt e bei „du“ zu i. Die richtige Form lautet „du sprichst“.", "explanationAr": "في sprechen تصير e مع du حرف i: du sprichst."
     },
     {
       "sentence": "Der Junge ___ gern Pizza.",
       "options": ["esse", "isst", "essen"],
       "answer": "isst",
-      "explanation": "„Der Junge“ entspricht „er“. Bei „essen“ wechselt e in der 3. Person Singular zu i: er isst."
+      "explanation": "„Der Junge“ entspricht „er“. Bei „essen“ wechselt e in der 3. Person Singular zu i: er isst.", "explanationAr": "في essen تصير e مع er حرف i: er isst."
     },
     {
       "sentence": "Wir ___ heute sehr müde.",
       "options": ["bin", "sind", "seid"],
       "answer": "sind",
-      "explanation": "Das Verb „sein“ hat unregelmäßige Formen. Zu „wir“ gehört „sind“."
+      "explanation": "Das Verb „sein“ hat unregelmäßige Formen. Zu „wir“ gehört „sind“.", "explanationAr": "sein فعل شاذ، ومع wir نقول sind."
     },
     {
       "sentence": "Du ___ einen Bruder.",
       "options": ["habe", "hast", "hat"],
       "answer": "hast",
-      "explanation": "Das Verb „haben“ wird unregelmäßig konjugiert: ich habe, du hast, er oder sie hat."
+      "explanation": "Das Verb „haben“ wird unregelmäßig konjugiert: ich habe, du hast, er oder sie hat.", "explanationAr": "haben فعل شاذ: ich habe, du hast, er hat."
     },
     {
       "sentence": "Meine Eltern ___ am Wochenende nach Wien.",
       "options": ["fährt", "fahren", "fahrt"],
       "answer": "fahren",
-      "explanation": "„Meine Eltern“ ist Plural und entspricht „sie“. Bei „fahren“ bleibt a in der 3. Person Plural unverändert: sie fahren."
+      "explanation": "„Meine Eltern“ ist Plural und entspricht „sie“. Bei „fahren“ bleibt a in der 3. Person Plural unverändert: sie fahren.", "explanationAr": "Meine Eltern جمع، ولا تتغير a: fahren."
     },
     {
       "sentence": "Er ___ das Schild an der Tür.",
       "options": ["liest", "lest", "lesen"],
       "answer": "liest",
-      "explanation": "„Er“ steht in der 3. Person Singular. Das Verb „lesen“ erhält den Stammvokalwechsel e zu ie: er liest."
+      "explanation": "„Er“ steht in der 3. Person Singular. Das Verb „lesen“ erhält den Stammvokalwechsel e zu ie: er liest.", "explanationAr": "مع er تصير e في lesen حرف ie: liest."
     },
     {
       "sentence": "Wir ___ am Samstag unsere Freunde.",
       "options": ["besuche", "besucht", "besuchen"],
       "answer": "besuchen",
-      "explanation": "Bei „wir“ hat das regelmäßige Verb „besuchen“ die Endung -en: wir besuchen."
+      "explanation": "Bei „wir“ hat das regelmäßige Verb „besuchen“ die Endung -en: wir besuchen.", "explanationAr": "مع wir النهاية en: besuchen."
     }
   ]
 }

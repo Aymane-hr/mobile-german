@@ -3,7 +3,7 @@
   "title": "Trennbare Verben im Präsens",
   "description": "Übe aufstehen, einkaufen, anrufen und weitere Alltagsverben.",
   "rule": "Bei trennbaren Verben steht das konjugierte Verb auf Position 2 und die Vorsilbe am Satzende.",
-  "tip": "Die Vorsilbe wandert im Hauptsatz ans Ende.",
+  "tip": "Die Vorsilbe wandert im Hauptsatz ans Ende.", "ruleAr": "في الأفعال المنفصلة يأتي الفعل المصرف في المرتبة الثانية، والبادئة في آخر الجملة.", "tipAr": "في الجملة الرئيسية تذهب البادئة إلى الآخر.",
   "questions": [
     {
       "sentence": "Ich ___ um sechs Uhr ___.",
@@ -13,7 +13,7 @@
         "steht … auf"
       ],
       "answer": "stehe … auf",
-      "explanation": "„Aufstehen“ wird im Hauptsatz getrennt."
+      "explanation": "„Aufstehen“ wird im Hauptsatz getrennt.", "explanationAr": "aufstehen ينفصل في الجملة الرئيسية."
     },
     {
       "sentence": "Sie ___ ihre Mutter ___.",
@@ -23,7 +23,7 @@
         "rufen … an"
       ],
       "answer": "ruft … an",
-      "explanation": "Bei „sie“ heißt es „ruft … an“."
+      "explanation": "Bei „sie“ heißt es „ruft … an“.", "explanationAr": "مع sie (هي) نقول ruft … an."
     },
     {
       "sentence": "Wir ___ am Samstag ___.",
@@ -33,7 +33,7 @@
         "kauft … ein"
       ],
       "answer": "kaufen … ein",
-      "explanation": "„Einkaufen“ wird in „kaufen“ und „ein“ getrennt."
+      "explanation": "„Einkaufen“ wird in „kaufen“ und „ein“ getrennt.", "explanationAr": "einkaufen ينقسم إلى kaufen وein."
     },
     {
       "sentence": "Der Film ___ um 20 Uhr ___.",
@@ -43,7 +43,7 @@
         "fangen … an"
       ],
       "answer": "fängt … an",
-      "explanation": "„Anfangen“ wird getrennt: „fängt … an“."
+      "explanation": "„Anfangen“ wird getrennt: „fängt … an“.", "explanationAr": "anfangen ينفصل: fängt … an."
     },
     {
       "sentence": "Wann ___ du ___?",
@@ -53,7 +53,7 @@
         "kommt … zurück"
       ],
       "answer": "kommst … zurück",
-      "explanation": "Bei „du“ lautet die Form „kommst“."
+      "explanation": "Bei „du“ lautet die Form „kommst“.", "explanationAr": "مع du الصيغة kommst."
     }
   ]
 }

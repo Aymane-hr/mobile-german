@@ -3,7 +3,7 @@
   "title": "W-Fragen: Wer, was, wo und wann?",
   "description": "Übe Fragewörter für Gespräche im Alltag.",
   "rule": "W-Fragen beginnen mit einem Fragewort; das konjugierte Verb steht normalerweise auf Position 2.",
-  "tip": "Wähle das Fragewort passend zur gesuchten Information.",
+  "tip": "Wähle das Fragewort passend zur gesuchten Information.", "ruleAr": "أسئلة W تبدأ بأداة استفهام، ويأتي الفعل المصرف عادة في المرتبة الثانية.", "tipAr": "اختر أداة الاستفهام حسب المعلومة التي تبحث عنها.",
   "questions": [
     {
       "sentence": "___ heißt du?",
@@ -13,7 +13,7 @@
         "Wann"
       ],
       "answer": "Wie",
-      "explanation": "„Wie“ fragt nach dem Namen."
+      "explanation": "„Wie“ fragt nach dem Namen.", "explanationAr": "Wie تسأل عن الاسم."
     },
     {
       "sentence": "___ wohnst du? – In Fès.",
@@ -23,7 +23,7 @@
         "Was"
       ],
       "answer": "Wo",
-      "explanation": "„Wo“ fragt nach einem Ort."
+      "explanation": "„Wo“ fragt nach einem Ort.", "explanationAr": "Wo تسأل عن المكان."
     },
     {
       "sentence": "___ beginnt der Kurs? – Um neun Uhr.",
@@ -33,7 +33,7 @@
         "Wie"
       ],
       "answer": "Wann",
-      "explanation": "„Wann“ fragt nach der Zeit."
+      "explanation": "„Wann“ fragt nach der Zeit.", "explanationAr": "Wann تسأل عن الوقت."
     },
     {
       "sentence": "___ lernst du Deutsch? – Für meine Arbeit.",
@@ -43,7 +43,7 @@
         "Wer"
       ],
       "answer": "Warum",
-      "explanation": "„Warum“ fragt nach einem Grund."
+      "explanation": "„Warum“ fragt nach einem Grund.", "explanationAr": "Warum تسأل عن السبب."
     },
     {
       "sentence": "___ ist das? – Mein Bruder.",
@@ -53,7 +53,7 @@
         "Wie viel"
       ],
       "answer": "Wer",
-      "explanation": "„Wer“ fragt nach einer Person."
+      "explanation": "„Wer“ fragt nach einer Person.", "explanationAr": "Wer تسأل عن الشخص."
     }
   ]
 }

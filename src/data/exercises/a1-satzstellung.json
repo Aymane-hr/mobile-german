@@ -3,7 +3,7 @@
   "title": "Satzstellung: Verb auf Position 2",
   "description": "Trainiere die Wortstellung in deutschen Hauptsätzen.",
   "rule": "Im Aussagesatz steht das konjugierte Verb auf Position 2. Beginnt der Satz mit einer Zeitangabe, folgt danach das Verb und dann das Subjekt.",
-  "tip": "Zähle Satzteile: Heute (1) lerne (2) ich Deutsch.",
+  "tip": "Zähle Satzteile: Heute (1) lerne (2) ich Deutsch.", "ruleAr": "في الجملة الخبرية يأتي الفعل المصرف في المرتبة الثانية. إذا بدأت الجملة بظرف زمان، يأتي بعده الفعل ثم الفاعل.", "tipAr": "عد أجزاء الجملة: Heute (1) lerne (2) ich Deutsch.",
   "questions": [
     {
       "sentence": "Heute ___ ich Deutsch.",
@@ -13,7 +13,7 @@
         "lernen"
       ],
       "answer": "lerne",
-      "explanation": "Nach der Zeitangabe steht das Verb auf Position 2."
+      "explanation": "Nach der Zeitangabe steht das Verb auf Position 2.", "explanationAr": "بعد ظرف الزمان يأتي الفعل في المرتبة الثانية."
     },
     {
       "sentence": "Am Wochenende ___ wir Freunde.",
@@ -23,7 +23,7 @@
         "besucht"
       ],
       "answer": "besuchen",
-      "explanation": "Das Verb folgt direkt auf die Zeitangabe."
+      "explanation": "Das Verb folgt direkt auf die Zeitangabe.", "explanationAr": "الفعل يتبع ظرف الزمان مباشرة."
     },
     {
       "sentence": "Meine Schwester ___ in Fès.",
@@ -33,7 +33,7 @@
         "arbeitest"
       ],
       "answer": "arbeitet",
-      "explanation": "Bei „meine Schwester“ verwendet man „arbeitet“."
+      "explanation": "Bei „meine Schwester“ verwendet man „arbeitet“.", "explanationAr": "مع meine Schwester نقول arbeitet."
     },
     {
       "sentence": "Um acht Uhr ___ der Zug ab.",
@@ -43,7 +43,7 @@
         "fährst"
       ],
       "answer": "fährt",
-      "explanation": "Das Verb steht nach der vorangestellten Zeitangabe."
+      "explanation": "Das Verb steht nach der vorangestellten Zeitangabe.", "explanationAr": "الفعل يأتي بعد عبارة الزمان المقدمة."
     },
     {
       "sentence": "Morgen ___ mein Vater nach Rabat.",
@@ -53,7 +53,7 @@
         "fahren"
       ],
       "answer": "fährt",
-      "explanation": "Bei „mein Vater“ lautet die Form „fährt“."
+      "explanation": "Bei „mein Vater“ lautet die Form „fährt“.", "explanationAr": "مع mein Vater الصيغة هي fährt."
     }
   ]
 }

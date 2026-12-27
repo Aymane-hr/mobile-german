@@ -3,6 +3,7 @@ export type ExerciseQuestion = {
   options: string[];
   answer: string;
   explanation: string;
+  explanationAr?: string;
 };
 
 export type Exercise = {
@@ -11,5 +12,7 @@ export type Exercise = {
   description: string;
   rule: string;
   tip: string;
+  ruleAr?: string;
+  tipAr?: string;
   questions: ExerciseQuestion[];
 };

@@ -3,67 +3,67 @@
   "title": "Possessivartikel: mein, dein, sein und mehr",
   "description": "Übe Possessivartikel im Nominativ und Akkusativ mit kurzen Sätzen aus dem Alltag.",
   "rule": "Possessivartikel zeigen, wem etwas gehört. Ihre Endungen richten sich nach dem grammatischen Geschlecht und dem Kasus des Nomens: zum Beispiel mein Bruder (Nominativ) und meinen Bruder (Akkusativ).",
-  "tip": "Bestimme zuerst den Besitzer und danach Kasus und Geschlecht des Nomens. Im Akkusativ bekommt ein maskulines Nomen die Endung -en, zum Beispiel meinen Bruder.",
+  "tip": "Bestimme zuerst den Besitzer und danach Kasus und Geschlecht des Nomens. Im Akkusativ bekommt ein maskulines Nomen die Endung -en, zum Beispiel meinen Bruder.", "ruleAr": "أدوات الملكية تبين لمن الشيء، ونهايتها تتبع جنس الاسم وحالته: mein Bruder ثم meinen Bruder.", "tipAr": "حدد المالك أولا، ثم حالة الاسم وجنسه. المذكر في Akkusativ يأخذ النهاية en.",
   "questions": [
     {
       "sentence": "Das ist ___ Bruder. (ich)",
       "options": ["mein", "meinen", "meine"],
       "answer": "mein",
-      "explanation": "„Bruder“ steht als Nomen in einer Aussage mit „sein“ im Nominativ. Maskulin im Nominativ heißt es „mein Bruder“."
+      "explanation": "„Bruder“ steht als Nomen in einer Aussage mit „sein“ im Nominativ. Maskulin im Nominativ heißt es „mein Bruder“.", "explanationAr": "Bruder مذكر في Nominativ: mein Bruder."
     },
     {
       "sentence": "___ Schwester wohnt in Köln. (du)",
       "options": ["Dein", "Deine", "Deinen"],
       "answer": "Deine",
-      "explanation": "„Schwester“ ist feminin und hier das Subjekt im Nominativ. Deshalb lautet der Possessivartikel „deine“."
+      "explanation": "„Schwester“ ist feminin und hier das Subjekt im Nominativ. Deshalb lautet der Possessivartikel „deine“.", "explanationAr": "Schwester مؤنث وهي الفاعل: deine."
     },
     {
       "sentence": "Wir besuchen ___ Onkel Karl am Sonntag. (wir)",
       "options": ["unser", "unseren", "unsere"],
       "answer": "unseren",
-      "explanation": "„Onkel“ ist maskulin und das direkte Objekt zu „besuchen“, also Akkusativ. Daher heißt es „unseren Onkel“."
+      "explanation": "„Onkel“ ist maskulin und das direkte Objekt zu „besuchen“, also Akkusativ. Daher heißt es „unseren Onkel“.", "explanationAr": "Onkel مذكر ومفعول به: unseren Onkel."
     },
     {
       "sentence": "Ich sehe ___ Tasche neben der Tür. (du)",
       "options": ["dein", "deine", "deinen"],
       "answer": "deine",
-      "explanation": "„Tasche“ ist feminin und steht im Akkusativ. Bei einem femininen Nomen lautet die Form „deine Tasche“."
+      "explanation": "„Tasche“ ist feminin und steht im Akkusativ. Bei einem femininen Nomen lautet die Form „deine Tasche“.", "explanationAr": "Tasche مؤنث في Akkusativ: deine Tasche."
     },
     {
       "sentence": "Lukas sucht ___ Rucksack. (er)",
       "options": ["sein", "seinen", "seine"],
       "answer": "seinen",
-      "explanation": "„Rucksack“ ist hier maskulin und Akkusativobjekt zu „sucht“. Die passende Form ist „seinen Rucksack“."
+      "explanation": "„Rucksack“ ist hier maskulin und Akkusativobjekt zu „sucht“. Die passende Form ist „seinen Rucksack“.", "explanationAr": "Rucksack مذكر ومفعول به: seinen Rucksack."
     },
     {
       "sentence": "Lena besucht ___ Eltern am Wochenende. (sie)",
       "options": ["ihr", "ihren", "ihre"],
       "answer": "ihre",
-      "explanation": "„Eltern“ steht im Plural und ist Akkusativobjekt. Der Possessivartikel lautet im Plural „ihre“."
+      "explanation": "„Eltern“ steht im Plural und ist Akkusativobjekt. Der Possessivartikel lautet im Plural „ihre“.", "explanationAr": "Eltern جمع ومفعول به: ihre."
     },
     {
       "sentence": "___ Hund schläft im Garten. (wir)",
       "options": ["Unser", "Unseren", "Unsere"],
       "answer": "Unser",
-      "explanation": "„Hund“ ist maskulin und das Subjekt im Nominativ. Deshalb heißt es „unser Hund“."
+      "explanation": "„Hund“ ist maskulin und das Subjekt im Nominativ. Deshalb heißt es „unser Hund“.", "explanationAr": "Hund مذكر وهو الفاعل: unser Hund."
     },
     {
       "sentence": "Anna hat Glück: ___ Fahrrad ist neu. (sie)",
       "options": ["Ihr", "Ihren", "Ihre"],
       "answer": "Ihr",
-      "explanation": "„Fahrrad“ ist neutral und das Subjekt im Nominativ. Der Possessivartikel von Anna lautet „ihr Fahrrad“."
+      "explanation": "„Fahrrad“ ist neutral und das Subjekt im Nominativ. Der Possessivartikel von Anna lautet „ihr Fahrrad“.", "explanationAr": "Fahrrad محايد وهو الفاعل: ihr Fahrrad، أي دراجة Anna."
     },
     {
       "sentence": "Paul nimmt ___ Mantel mit. (er)",
       "options": ["sein", "seinen", "seine"],
       "answer": "seinen",
-      "explanation": "„Mantel“ ist maskulin und Akkusativobjekt zu „nimmt“. Deshalb bekommt „sein“ die Endung -en: „seinen Mantel“."
+      "explanation": "„Mantel“ ist maskulin und Akkusativobjekt zu „nimmt“. Deshalb bekommt „sein“ die Endung -en: „seinen Mantel“.", "explanationAr": "Mantel مذكر ومفعول به، فتأخذ sein النهاية en: seinen."
     },
     {
       "sentence": "Das ist ___ Wohnung. (sie: Anna)",
       "options": ["ihr", "ihre", "ihren"],
       "answer": "ihre",
-      "explanation": "„Wohnung“ ist feminin. In dieser Aussage steht das Nomen im Nominativ, daher lautet die Form „ihre Wohnung“."
+      "explanation": "„Wohnung“ ist feminin. In dieser Aussage steht das Nomen im Nominativ, daher lautet die Form „ihre Wohnung“.", "explanationAr": "Wohnung مؤنث في Nominativ: ihre Wohnung."
     }
   ]
 }

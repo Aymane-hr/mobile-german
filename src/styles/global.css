@@ -956,3 +956,18 @@ a:focus-visible {
 .option-button.is-incorrect::before {
   content: "✗ ";
 }
+
+.arabic {
+  display: none;
+  margin-top: 8px;
+  line-height: 1.8;
+}
+
+.show-ar .arabic {
+  display: block;
+}
+
+.level-link[data-ar-toggle] {
+  margin-bottom: 14px;
+  cursor: pointer;
+}

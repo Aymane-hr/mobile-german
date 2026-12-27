@@ -3,7 +3,7 @@
   "title": "Uhrzeit und Tageszeiten",
   "description": "Wiederhole Uhrzeiten und typische Zeitangaben.",
   "rule": "Vor einer genauen Uhrzeit steht „um“. Tageszeiten verwendet man oft mit „am“; die feste Form lautet „in der Nacht“.",
-  "tip": "Merke: um + Uhrzeit, am + Tageszeit.",
+  "tip": "Merke: um + Uhrzeit, am + Tageszeit.", "ruleAr": "قبل الساعة المحددة نستعمل um. أوقات اليوم غالبا مع am، لكن نقول in der Nacht.", "tipAr": "تذكر: um مع الساعة، وam مع وقت اليوم.",
   "questions": [
     {
       "sentence": "Der Zug fährt ___ 7 Uhr ab.",
@@ -13,7 +13,7 @@
         "in"
       ],
       "answer": "um",
-      "explanation": "Vor einer konkreten Uhrzeit steht „um“."
+      "explanation": "Vor einer konkreten Uhrzeit steht „um“.", "explanationAr": "قبل ساعة محددة تأتي um."
     },
     {
       "sentence": "Ich trinke ___ Morgen Kaffee.",
@@ -23,7 +23,7 @@
         "in"
       ],
       "answer": "am",
-      "explanation": "Es heißt „am Morgen“."
+      "explanation": "Es heißt „am Morgen“.", "explanationAr": "نقول am Morgen."
     },
     {
       "sentence": "Der Film beginnt ___ Abend.",
@@ -33,7 +33,7 @@
         "zu"
       ],
       "answer": "am",
-      "explanation": "Es heißt „am Abend“."
+      "explanation": "Es heißt „am Abend“.", "explanationAr": "نقول am Abend."
     },
     {
       "sentence": "Wir schlafen ___ der Nacht.",
@@ -43,7 +43,7 @@
         "um"
       ],
       "answer": "in",
-      "explanation": "Die feste Verbindung lautet „in der Nacht“."
+      "explanation": "Die feste Verbindung lautet „in der Nacht“.", "explanationAr": "العبارة الثابتة هي in der Nacht."
     },
     {
       "sentence": "Der Termin ist ___ Montag.",
@@ -53,7 +53,7 @@
         "in"
       ],
       "answer": "am",
-      "explanation": "Bei Wochentagen verwendet man „am“."
+      "explanation": "Bei Wochentagen verwendet man „am“.", "explanationAr": "مع أيام الأسبوع نستعمل am."
     }
   ]
 }

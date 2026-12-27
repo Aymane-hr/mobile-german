@@ -3,37 +3,37 @@
   "title": "Der, die oder das? Bestimmte Artikel",
   "description": "Übe die bestimmten Artikel der, die und das mit einfachen Wörtern aus dem Alltag.",
   "rule": "Im Deutschen hat jedes Nomen ein grammatisches Geschlecht. Lerne neue Nomen am besten immer zusammen mit ihrem Artikel: der Tisch, die Lampe, das Buch.",
-  "tip": "Achte auf die Endung: Nomen auf -ung, -heit und -keit sind meistens feminin.",
+  "tip": "Achte auf die Endung: Nomen auf -ung, -heit und -keit sind meistens feminin.", "ruleAr": "لكل اسم في الألمانية جنس نحوي. احفظ الاسم دائما مع أداته: der Tisch، die Lampe، das Buch.", "tipAr": "انتبه لنهاية الكلمة: الأسماء المنتهية بـ ung وheit وkeit مؤنثة غالبا.",
   "questions": [
     {
       "sentence": "___ Apfel ist rot.",
       "options": ["Der", "Die", "Das"],
       "answer": "Der",
-      "explanation": "Apfel ist maskulin. Deshalb heißt es: der Apfel."
+      "explanation": "Apfel ist maskulin. Deshalb heißt es: der Apfel.", "explanationAr": "Apfel مذكر: der Apfel."
     },
     {
       "sentence": "___ Lampe steht auf dem Tisch.",
       "options": ["Der", "Die", "Das"],
       "answer": "Die",
-      "explanation": "Lampe ist feminin. Der richtige Artikel ist die."
+      "explanation": "Lampe ist feminin. Der richtige Artikel ist die.", "explanationAr": "Lampe مؤنث، وأداتها die."
     },
     {
       "sentence": "___ Kind spielt im Garten.",
       "options": ["Der", "Die", "Das"],
       "answer": "Das",
-      "explanation": "Kind ist neutrum. Deshalb sagt man: das Kind."
+      "explanation": "Kind ist neutrum. Deshalb sagt man: das Kind.", "explanationAr": "Kind محايد: das Kind."
     },
     {
       "sentence": "___ Lehrer kommt heute aus Berlin.",
       "options": ["Der", "Die", "Das"],
       "answer": "Der",
-      "explanation": "Lehrer ist maskulin. Der bestimmte Artikel lautet der."
+      "explanation": "Lehrer ist maskulin. Der bestimmte Artikel lautet der.", "explanationAr": "Lehrer مذكر، وأداة التعريف der."
     },
     {
       "sentence": "___ Zeitung liegt neben der Tür.",
       "options": ["Der", "Die", "Das"],
       "answer": "Die",
-      "explanation": "Nomen auf -ung sind feminin: die Zeitung."
+      "explanation": "Nomen auf -ung sind feminin: die Zeitung.", "explanationAr": "الأسماء المنتهية بـ ung مؤنثة: die Zeitung."
     }
   ]
 }

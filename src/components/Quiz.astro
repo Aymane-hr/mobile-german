@@ -45,7 +45,7 @@ const { exercise, slug, nextSlug } = Astro.props;
           <button class="option-button" type="button" data-option={option}>{option}</button>
         ))}
       </div>
-      <p class="explanation" data-explanation hidden>{question.explanation}</p>
+      <p class="explanation" data-explanation hidden>{question.explanation}{question.explanationAr && <span class="arabic" lang="ar" dir="rtl">{question.explanationAr}</span>}</p>
     </article>
   ))}
 
